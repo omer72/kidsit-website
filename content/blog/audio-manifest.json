@@ -109,6 +109,16 @@
     "voice": "EXAVITQu4vr4xnSDxMaL",
     "generatedAt": "2026-11-19T09:44:25.049Z"
   },
+  "he/hadrachat-horim-online": {
+    "src": "https://kzkqlmkjzjrtpqmf.public.blob.vercel-storage.com/blog-audio/he/hadrachat-horim-online-28f21319.mp3",
+    "duration": 466,
+    "bytes": 3725941,
+    "hash": "28f213191e7256ab3ec426ef74017072",
+    "provider": "elevenlabs",
+    "model": "eleven_v4",
+    "voice": "EXAVITQu4vr4xnSDxMaL",
+    "generatedAt": "2026-12-01T08:47:35.067Z"
+  },
   "he/hetkefei-zaam-gil-3": {
     "src": "https://kzkqlmkjzjrtpqmf.public.blob.vercel-storage.com/blog-audio/he/hetkefei-zaam-gil-3-2cd29e14.mp3",
     "duration": 436,

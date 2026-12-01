@@ -716,5 +716,42 @@
       "supports": "15 בינואר 2025. להגיד מה אנחנו עושים כדי לעזור לילד לעמוד בגבול, ולהגיד מה כן מותר.",
       "checkedAt": "2026-11-26T17:50:00+02:00"
     }
+  ],
+  "hadrachat-horim-online": [
+    {
+      "title": "מחיר הדרכת הורים",
+      "publisher": "מידרג",
+      "url": "https://www.midrag.co.il/Content/Price/21684",
+      "supports": "פגישת הדרכה פרטית, אונליין או בקליניקה, נמשכת בדרך כלל 45–60 דקות; הדרכה אונליין לרוב באותו טווח מחיר כמו פגישה בקליניקה, בעוד פגישה בבית לרוב יקרה יותר או כוללת תוספת נסיעות.",
+      "checkedAt": "2026-11-19T10:30:00+02:00"
+    },
+    {
+      "title": "כל שירות — הורים",
+      "publisher": "כל שירות",
+      "url": "https://www.kolsherut.org.il/parents",
+      "supports": "אפשר לסנן המלצות למדריכת הורים פרטית גם לפי אזור, כולל מדריכות שאין להן סניף קרוב לכל אזור בארץ.",
+      "checkedAt": "2026-11-02T14:20:00+02:00"
+    },
+    {
+      "title": "The Effects of Online Behavioral Parenting Interventions on Child Outcomes, Parenting Ability and Parent Outcomes: A Systematic Review and Meta-analysis",
+      "publisher": "McAloon & Armstrong (2024), Clinical Child and Family Psychology Review, 27(2), 523–549",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11222219/",
+      "supports": "מטא-אנליזה של 14 מחקרים פרוספקטיביים על תוכניות הורות מקוונות מונחות-עצמי (self-directed, כמו Triple P Online). מסקנת התקציר: יכולת ההורים לפתח קשר הורה-ילד אופטימלי ולווסת רגשות ייתכן שלא באה לידי ביטוי מספק בתוכן התוכנית. בפתיח מצוטט מחקר קודם (Florean et al., 2020) שמצא אפקט בינוני על התנהגות הילד ללא קשר לאופן המסירה (מקוון/פנים אל פנים). נבדק רק החלק הראשון (כ-40,000 מתוך כ-156,000 תווים); לא אומתו ערכי אפקט מספריים ספציפיים, ולכן לא צוטטו.",
+      "checkedAt": "2026-11-30T21:10:00+02:00"
+    },
+    {
+      "title": "How to Prepare for a Telehealth Appointment",
+      "publisher": "Healthline (נכתב על ידי Heather Hobbs, נבדק רפואית על ידי Meredith Goodwin, MD)",
+      "url": "https://www.healthline.com/health/how-to-prepare-for-telehealth-appointment",
+      "supports": "11 ביוני 2025. המלצות כלליות להכנה לפגישת וידאו: מקום שקט ופרטי עם תאורה טובה, קרוב לנתב האינטרנט; בדיקת מצלמה/מיקרופון/אוזניות מראש; התחברות כ-10-15 דקות לפני השעה הקבועה כדי לבדוק שמע ווידאו; נייר ועט להערות; לדעת למי לפנות אם החיבור נופל.",
+      "checkedAt": "2026-11-30T21:15:00+02:00"
+    },
+    {
+      "title": "מוקדי סיוע לעזרה ראשונה נפשית",
+      "publisher": "משרד הבריאות — בנפש בריאה",
+      "url": "https://me.health.gov.il/mental-health/therapy-rehabilitation/crisis-support/first-aid/",
+      "supports": "מוקדים טלפוניים פעילים כל שעות היממה, כולל ער\"ן בטלפון 1201, ומוקדי התמיכה הנפשית של קופות החולים.",
+      "checkedAt": "2026-11-02T14:20:00+02:00"
+    }
   ]
 }

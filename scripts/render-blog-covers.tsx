@@ -58,6 +58,10 @@ const COVERS: Record<string, { dir: TextDir; lines: string[] }> = {
     dir: "ltr",
     lines: ["What to Say Instead of Threats", "Swap “If You Don't…” for Words That Work"],
   },
+  "he/hadrachat-horim-online": {
+    dir: "rtl",
+    lines: ["הדרכת הורים אונליין ובזום", "איך זה עובד ולמי זה מתאים"],
+  },
 };
 
 const AFFECTED = ["he/preida-bagan", "he/kibui-masach"];
