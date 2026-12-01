@@ -11,6 +11,7 @@ import {
   hasMetaConsent,
   isMetaPixelLoaded,
   metaConsentAllowsPixel,
+  metaStoreClickLead,
   shouldTrackMetaRouteChange,
 } from "./meta-pixel";
 
@@ -273,4 +274,17 @@ test("route PageView skips the first path and anything without consent or a live
   assert.equal(metaConsentAllowsPixel(expired, now), false);
   const onTheLine = { ...fresh, ts: new Date(now - CONSENT_MAX_AGE_MS).toISOString() };
   assert.equal(metaConsentAllowsPixel(onTheLine, now), true);
+});
+
+test("store-click Lead fires only with consent and a loaded pixel, with the right store name", () => {
+  const ready = { store: { kind: "apple" as const, page: "home" }, analyticsConsent: true, pixelLoaded: true };
+  assert.deepEqual(metaStoreClickLead(ready), { content_name: "app_store", content_category: "home" });
+  assert.deepEqual(metaStoreClickLead({ ...ready, store: { kind: "play" as const, page: "blog-index" } }), {
+    content_name: "google_play",
+    content_category: "blog-index",
+  });
+
+  assert.equal(metaStoreClickLead({ ...ready, analyticsConsent: false }), null);
+  assert.equal(metaStoreClickLead({ ...ready, pixelLoaded: false }), null);
+  assert.equal(metaStoreClickLead({ ...ready, store: null }), null);
 });
