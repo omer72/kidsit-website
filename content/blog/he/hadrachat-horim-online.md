@@ -103,7 +103,7 @@ age_range: 0-6
 
 ## להתחיל עכשיו
 
-רוצים תשובה מיידית לרגע הקשה עצמו, גם כשאין עזר מבחוץ? נסו את Kidsit. 3 תשובות ההדרכה הראשונות בחינם, בלי חשבון ובלי הגבלת מספר ילדים. אחרי זה, הדרכה חדשה דורשת Premium. [App Store](https://apps.apple.com/us/app/parent-coach-ai-kidsit/id6769443099) · [Google Play](https://play.google.com/store/apps/details?id=ai.kidsit.app) · [לאתר בעברית](https://kidsit.ai/he).
+רוצים תשובה מיידית לרגע הקשה עצמו, גם כשאין עזר מבחוץ? נסו את שלוש תשובות ההדרכה הראשונות בחינם ב-Kidsit, בלי חשבון ובלי הגבלת מספר ילדים. אחרי זה, הדרכה חדשה דורשת Premium. [App Store](https://apps.apple.com/us/app/parent-coach-ai-kidsit/id6769443099) · [Google Play](https://play.google.com/store/apps/details?id=ai.kidsit.app) · [לאתר בעברית](https://kidsit.ai/he).
 
 ואם החלטתם על הדרכה, הצ׳קליסט ב[עמוד הראשי](/he/blog/hadrachat-horim) יעזור בשיחת ההיכרות. אפשר לעשות את שניהם: מדריכה לתהליך, וכלי AI לרגע עצמו.
 
