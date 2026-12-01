@@ -3,6 +3,7 @@
 import { useEffect } from "react";
 import { clickId, firstTouch, type Touch } from "@/lib/attribution";
 import { readConsent } from "@/lib/consent";
+import { hasMetaConsent, isMetaPixelLoaded, metaStoreClickLead } from "@/lib/meta-pixel";
 import { storeHrefFor, storeLinkFromData } from "@/lib/store-links";
 
 const SELECTOR = "a[data-store]";
@@ -57,31 +58,54 @@ export function StoreAttribution() {
       const a = (e.target as Element | null)?.closest?.(SELECTOR) as HTMLAnchorElement | null;
       if (!a) return;
       const parsed = rebuild(a, touch); // href is final before the browser follows it
-      if (!parsed || typeof window.gtag !== "function" || !readConsent()?.analytics) return;
-      const id = clickId(touch);
-      try {
-        const params: Record<string, string | number | undefined> = {
-          store: parsed.kind === "apple" ? "app_store" : "google_play",
-          source: touch.source,
-          page: parsed.link.page,
-          lang: parsed.link.lang,
-          placement: parsed.link.placement,
-          link_medium: parsed.link.medium,
-          paid: touch.paid ? 1 : 0,
-          utm_source: touch.utm_source,
-          utm_medium: touch.utm_medium,
-          utm_campaign: touch.utm_campaign,
-          utm_content: touch.utm_content,
-          has_gclid: touch.gclid ? 1 : 0,
-          has_fbclid: touch.fbclid ? 1 : 0,
-          has_ttclid: touch.ttclid ? 1 : 0,
-          click_id_type: id?.type,
-          click_id: id?.value,
-        };
-        for (const k of Object.keys(params)) if (params[k] === undefined) delete params[k];
-        window.gtag("event", "store_click", { ...params, transport_type: "beacon" });
-      } catch {
-        /* never block the click */
+      if (!parsed) return;
+      const consent = readConsent();
+
+      if (typeof window.gtag === "function" && consent?.analytics) {
+        const id = clickId(touch);
+        try {
+          const params: Record<string, string | number | undefined> = {
+            store: parsed.kind === "apple" ? "app_store" : "google_play",
+            source: touch.source,
+            page: parsed.link.page,
+            lang: parsed.link.lang,
+            placement: parsed.link.placement,
+            link_medium: parsed.link.medium,
+            paid: touch.paid ? 1 : 0,
+            utm_source: touch.utm_source,
+            utm_medium: touch.utm_medium,
+            utm_campaign: touch.utm_campaign,
+            utm_content: touch.utm_content,
+            has_gclid: touch.gclid ? 1 : 0,
+            has_fbclid: touch.fbclid ? 1 : 0,
+            has_ttclid: touch.ttclid ? 1 : 0,
+            click_id_type: id?.type,
+            click_id: id?.value,
+          };
+          for (const k of Object.keys(params)) if (params[k] === undefined) delete params[k];
+          window.gtag("event", "store_click", { ...params, transport_type: "beacon" });
+        } catch {
+          /* never block the click */
+        }
+      }
+
+      // Meta Lead: same consent rule as the pixel itself, and only once it is actually loaded
+      // (never queue it pre-consent, and never load fbevents.js on its account).
+      const grantedFlag = window.__kidsitMetaGranted;
+      const leadPayload = metaStoreClickLead({
+        store: { kind: parsed.kind, page: parsed.link.page },
+        analyticsConsent: hasMetaConsent({
+          grantedFlag: typeof grantedFlag === "boolean" ? grantedFlag : undefined,
+          stored: consent,
+        }),
+        pixelLoaded: isMetaPixelLoaded(window.fbq),
+      });
+      if (leadPayload) {
+        try {
+          window.fbq!("track", "Lead", leadPayload);
+        } catch {
+          /* never block the click */
+        }
       }
     };
     document.addEventListener("click", onClick, true);

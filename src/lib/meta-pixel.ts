@@ -64,3 +64,23 @@ export function shouldTrackMetaRouteChange(input: {
   if (input.isFirstObservedPath || input.samePath) return false;
   return input.analyticsConsent && input.pixelLoaded;
 }
+
+export type MetaPixelLeadPayload = { content_name: "app_store" | "google_play"; content_category: string };
+
+/**
+ * Lead event payload for a store-link (App Store / Google Play) click, or null when it must not
+ * fire: not a store link, no analytics consent, or fbevents.js not loaded yet (never queue it
+ * pre-consent). content_category is the link's page token: stable and already on the data
+ * attributes, unlike ct which varies per visitor/campaign.
+ */
+export function metaStoreClickLead(input: {
+  store: { kind: "apple" | "play"; page: string } | null;
+  analyticsConsent: boolean;
+  pixelLoaded: boolean;
+}): MetaPixelLeadPayload | null {
+  if (!input.store || !input.analyticsConsent || !input.pixelLoaded) return null;
+  return {
+    content_name: input.store.kind === "apple" ? "app_store" : "google_play",
+    content_category: input.store.page,
+  };
+}
