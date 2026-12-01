@@ -133,7 +133,7 @@ Child Mind Institute מתארת רצף שלבים: רגיעה, טריגר, אי�
 
 ## להתחיל עכשיו
 
-רוצים דרך פשוטה לתעד רגעים קשים, לזהות דפוסים בין אירועים ולקבל עזרה רגועה כשצריך? נסו את Kidsit. 3 תשובות ההדרכה הראשונות בחינם, בלי חשבון ובלי הגבלת מספר ילדים. אחרי זה, הדרכה חדשה דורשת Premium. [App Store](https://apps.apple.com/us/app/parent-coach-ai-kidsit/id6769443099) · [Google Play](https://play.google.com/store/apps/details?id=ai.kidsit.app) · [לאתר בעברית](https://kidsit.ai/he).
+רוצים דרך פשוטה לתעד רגעים קשים, לזהות דפוסים בין אירועים ולקבל עזרה רגועה כשצריך? נסו את שלוש תשובות ההדרכה הראשונות בחינם ב-Kidsit, בלי חשבון ובלי הגבלת מספר ילדים. אחרי זה, הדרכה חדשה דורשת Premium. [App Store](https://apps.apple.com/us/app/parent-coach-ai-kidsit/id6769443099) · [Google Play](https://play.google.com/store/apps/details?id=ai.kidsit.app) · [לאתר בעברית](https://kidsit.ai/he).
 
 ---
 

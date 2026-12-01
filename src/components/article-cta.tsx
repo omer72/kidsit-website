@@ -8,7 +8,7 @@ export const CTA_MARKER = "<!-- cta -->";
 const COPY = {
   he: {
     title: "רוצים משפט לרגע הזה, לילד שלכם?",
-    body: "החזיקו את המיקרופון וספרו מה קרה. Kidsit תבנה לכם תוכנית קצרה. 3 תשובות ההדרכה הראשונות בחינם.",
+    body: "החזיקו את המיקרופון וספרו מה קרה. Kidsit תבנה לכם תוכנית קצרה. נסו את שלוש תשובות ההדרכה הראשונות בחינם.",
   },
   en: {
     title: "Want the sentence for this moment, for your own child?",

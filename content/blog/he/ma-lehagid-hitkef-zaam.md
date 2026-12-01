@@ -174,7 +174,7 @@ age_range: 2-6
 
 Busy single mom1 כתבה ב־App Store שהעצות מעשיות וזמינות בדיוק כשצריך אותן. OzzyL10 הוסיף שהאפליקציה עוזרת גם ברגע עצמו וגם להבין את התמונה שמאחורי ההתנהגות. זה בדיוק הגשר בין רשימת משפטים כללית לבין המילים שמתאימות *לילד שלכם* הערב.
 
-3 תשובות ההדרכה הראשונות בחינם, בלי חשבון ובלי הגבלת מספר ילדים. אחרי זה, הדרכה חדשה דורשת Premium. [App Store](https://apps.apple.com/us/app/parent-coach-ai-kidsit/id6769443099) · [Google Play](https://play.google.com/store/apps/details?id=ai.kidsit.app) · [לאתר בעברית](https://kidsit.ai/he)
+נסו את שלוש תשובות ההדרכה הראשונות בחינם ב-Kidsit, בלי חשבון ובלי הגבלת מספר ילדים. אחרי זה, הדרכה חדשה דורשת Premium. [App Store](https://apps.apple.com/us/app/parent-coach-ai-kidsit/id6769443099) · [Google Play](https://play.google.com/store/apps/details?id=ai.kidsit.app) · [לאתר בעברית](https://kidsit.ai/he)
 
 ---
 
