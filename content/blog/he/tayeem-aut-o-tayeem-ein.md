@@ -168,7 +168,7 @@ age_range: 2-7
 
 מספרים בקול או בהקלדה מה קורה, למשל «הרביץ לאחות ואני לא יודע/ת אם לשלוח לחדר». כשהגישה פעילה, תוך כ־10 שניות מגיעה תוכנית: סיכום, למה זה כנראה קורה, שלוש פעולות עם מילים, ומשפט לפני השינה. הרגע נשמר בטלפון. סיכום יומי או שבועי מחושב במכשיר, והוא אינו בלעדי ל-Premium.
 
-3 תשובות ההדרכה הראשונות בחינם, בלי חשבון ובלי הגבלת מספר ילדים. אחרי זה, הדרכה חדשה דורשת Premium. זה לא טיפול ולא הדרכת הורים אנושית. [Kidsit מול ChatGPT](/he/blog/kidsit-vs-chatgpt) · [מה זה מאמן הורות AI](/he/blog/maan-horut-ai).
+נסו את שלוש תשובות ההדרכה הראשונות בחינם ב-Kidsit, בלי חשבון ובלי הגבלת מספר ילדים. אחרי זה, הדרכה חדשה דורשת Premium. זה לא טיפול ולא הדרכת הורים אנושית. [Kidsit מול ChatGPT](/he/blog/kidsit-vs-chatgpt) · [מה זה מאמן הורות AI](/he/blog/maan-horut-ai).
 
 [App Store](https://apps.apple.com/us/app/parent-coach-ai-kidsit/id6769443099) · [Google Play](https://play.google.com/store/apps/details?id=ai.kidsit.app) · [לאתר בעברית](https://kidsit.ai/he)
 
