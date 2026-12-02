@@ -10,18 +10,8 @@
 
 BEGIN;
 
-DO $$
-DECLARE c record;
-BEGIN
-  FOR c IN
-    SELECT conname FROM pg_constraint
-    WHERE conrelid = 'funnel_counts'::regclass
-      AND contype = 'c'
-      AND pg_get_constraintdef(oid) LIKE '%step IN%'
-  LOOP
-    EXECUTE format('ALTER TABLE funnel_counts DROP CONSTRAINT %I', c.conname);
-  END LOOP;
-END $$;
+-- Postgres stores the CHECK as `step = ANY (ARRAY[...])`, so drop it by name.
+ALTER TABLE funnel_counts DROP CONSTRAINT IF EXISTS funnel_counts_step_check;
 
 ALTER TABLE funnel_counts
   ADD CONSTRAINT funnel_counts_step_check
