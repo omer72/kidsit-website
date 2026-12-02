@@ -16,7 +16,7 @@ test("no rows → zeros and dashes, never invented numbers", () => {
   const d = buildFunnelData([], NOW);
   assert.equal(d.fetchedAt, NOW.toISOString());
   assert.deepEqual(d.totals.map((t) => t.value), ["0", "0", "0", "0"]);
-  assert.equal(d.tables[0].rows.length, 8);
+  assert.equal(d.tables[0].rows.length, 9);
   assert.deepEqual(d.tables[0].rows[0], [FUNNEL_STEP_LABELS.onboarding_done, "0", "—", "0", "0"]);
   assert.deepEqual(d.tables[1].rows, []);
   assert.deepEqual(d.tables[2].rows, []);
@@ -50,6 +50,19 @@ test("steps are summed across platforms and sources, with a share of the first s
     ["google-play", "12", "5", "0"],
     ["kidsit.ai", "8", "6", "2"],
   ]);
+});
+
+test("review_requested has its own row and label", () => {
+  const d = buildFunnelData(
+    [
+      { step: "onboarding_done", platform: "ios", source: "", app_version: "", n: 10 },
+      { step: "review_requested", platform: "ios", source: "", app_version: "", n: 3 },
+      { step: "review_requested", platform: "android", source: "", app_version: "", n: 1 },
+    ],
+    NOW,
+  );
+  const byLabel = new Map(d.tables[0].rows.map((r) => [r[0], r.slice(1)]));
+  assert.deepEqual(byLabel.get(FUNNEL_STEP_LABELS.review_requested), ["4", "40%", "3", "1"]);
 });
 
 test("paywall entry table: counts per entry, and the rest of paywall_shown shown as not reported", () => {
