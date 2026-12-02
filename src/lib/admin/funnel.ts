@@ -15,6 +15,7 @@ export const FUNNEL_STEP_LABELS: Record<FunnelStep, string> = {
   paywall_shown: "ראו את מסך המנוי",
   paywall_dismissed: "סגרו את מסך המנוי",
   purchase: "התחילו ניסיון או מנוי",
+  review_requested: "התבקשו לדרג באפליקציה",
 };
 
 export const FUNNEL_ENTRY_LABELS: Record<FunnelEntry, string> = {
@@ -32,6 +33,7 @@ export const FUNNEL_STEP_LABELS_EN: Record<FunnelStep, string> = {
   paywall_shown: "Saw the paywall",
   paywall_dismissed: "Dismissed the paywall",
   purchase: "Started a trial or subscription",
+  review_requested: "Asked for an in-app rating",
 };
 
 export const FUNNEL_ENTRY_LABELS_EN: Record<FunnelEntry, string> = {

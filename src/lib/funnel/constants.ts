@@ -8,6 +8,7 @@ export const FUNNEL_STEPS = [
   "paywall_shown",
   "paywall_dismissed",
   "purchase",
+  "review_requested",
 ] as const;
 
 export type FunnelStep = (typeof FUNNEL_STEPS)[number];
