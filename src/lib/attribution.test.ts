@@ -10,6 +10,7 @@ test("utm_source normalization", () => {
     ["chatgpt.com", "ai-chatgpt"], ["ChatGPT", "ai-chatgpt"], ["chat.openai.com", "ai-chatgpt"], ["https://chatgpt.com/", "ai-chatgpt"],
     ["perplexity", "ai-perplexity"], ["perplexity.ai", "ai-perplexity"], ["gemini", "ai-gemini"], ["gemini.google.com", "ai-gemini"],
     ["copilot", "ai-copilot"], ["copilot.microsoft.com", "ai-copilot"], ["claude", "ai-claude"], ["claude.ai", "ai-claude"],
+    ["grok", "ai-grok"], ["Grok", "ai-grok"], ["grok.com", "ai-grok"], ["https://grok.com/", "ai-grok"], ["x.ai", "ai-grok"],
     ["google", "google"], ["fb", "facebook"], ["m.facebook.com", "facebook"], ["ig", "instagram"], ["tiktok", "tiktok"],
     ["My Newsletter!", "my-newsletter"], ["!!!", "other"],
   ]) assert.equal(normalizeSource(raw), want, raw);
@@ -18,13 +19,23 @@ test("utm_source normalization", () => {
 test("referrer host mapping", () => {
   for (const [r, want] of [
     ["https://chatgpt.com/", "ai-chatgpt"], ["https://chat.openai.com/c/1", "ai-chatgpt"], ["https://www.perplexity.ai/search", "ai-perplexity"],
-    ["https://gemini.google.com/app", "ai-gemini"], ["https://copilot.microsoft.com/", "ai-copilot"], ["https://claude.ai/chat/1", "ai-claude"],
+    ["https://gemini.google.com/app", "ai-gemini"], ["https://copilot.microsoft.com/", "ai-copilot"], ["https://claude.ai/chat/1", "ai-claude"], ["https://grok.com/", "ai-grok"], ["https://www.grok.com/chat", "ai-grok"],
+    ["https://x.ai/", "referral"],
     ["https://www.google.com/", "google"], ["https://www.google.co.il/", "google"], ["https://www.bing.com/search?q=x", "bing"],
     ["https://l.facebook.com/l.php?u=x", "facebook"], ["https://m.facebook.com/", "facebook"], ["https://l.instagram.com/", "instagram"],
     ["https://www.tiktok.com/", "tiktok"], ["https://kidsit.ai/en", "direct"], ["https://www.kidsit.ai/he/blog", "direct"],
     ["", "direct"], ["not a url", "direct"], ["https://news.example.org/a", "referral"],
   ]) assert.equal(sourceFromReferrer(r, site), want, r);
   assert.equal(sourceFromReferrer("http://localhost:3108/he", "localhost:3108"), "direct");
+});
+
+test("grok: utm_source and grok.com referrer map to ai-grok; x.ai referrer stays referral", () => {
+  assert.equal(at("?utm_source=grok").source, "ai-grok");
+  assert.equal(at("?utm_source=grok.com").source, "ai-grok");
+  assert.equal(at("?utm_source=x.ai").source, "ai-grok");
+  assert.equal(at("", "https://grok.com/c/1").source, "ai-grok");
+  assert.equal(at("", "https://x.ai/").source, "referral");
+  assert.equal(at("?utm_source=grok", "https://www.google.com/").source, "ai-grok");
 });
 
 test("precedence: utm_source > click id > referrer > direct", () => {

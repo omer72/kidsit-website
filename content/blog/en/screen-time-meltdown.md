@@ -1,6 +1,6 @@
 ---
 date: 2026-11-02
-updated: 2026-11-12
+updated: 2026-12-03
 slug: /en/blog/screen-time-meltdown
 title_tag: "Toddler Meltdown When Screen Time Ends? Exact Words | Kidsit AI"
 meta_description: "Toddler screaming when the tablet goes off? Ready-to-say lines for before, during and after, what to do when they won't let go, and how to repair if you yelled."
@@ -14,7 +14,7 @@ age_range: 2-6
 
 6:10 p.m. The episode ends, you turn the screen off, and your toddler is on the floor, screaming and gripping the tablet. A baby is on your hip, or dinner is on the stove. It is a hard switch, not a planned act of defiance.
 
-Say one line at eye level, then go quiet: "It's hard when it ends. The screen is off. I'm right here." If they will not let go: "I'm taking it now and keeping it safe," then put it out of reach. Do not hand it back to buy quiet.
+**In short:** Say one line at eye level, then go quiet: "It's hard when it ends. The screen is off. I'm right here." If they will not let go: "I'm taking it now and keeping it safe," then put it out of reach. Do not hand it back to buy quiet. For parents in the moment a toddler melts down when screen time ends. Kidsit is not therapy, and it is not medical or psychological advice.
 
 ## Why the screen going off hits so hard
 

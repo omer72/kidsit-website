@@ -45,6 +45,10 @@ const en = {
     openMenu: "Open menu",
     closeMenu: "Close menu",
   },
+  inShort: {
+    heading: "Kidsit AI in short",
+    body: "Kidsit AI is an app that gives parents calm, practical guidance for the hard moments of the day. Hold the mic, tell the app what just happened, and get a short plan with words you can say right now. It works on iPhone and Android. The first 3 guidance answers are free, with no account and no limit on the number of children; after that, a new answer needs Premium. This site is in English and Hebrew. Kidsit AI is not therapy, not medical or psychological advice, and not a substitute for a human parent coach or a licensed professional.",
+  },
   hero: {
     h1a: "Calm help for the",
     h1Scribbled: "hard",
@@ -272,6 +276,10 @@ const he: Dict = {
     label: "ראשי",
     openMenu: "פתיחת תפריט",
     closeMenu: "סגירת תפריט",
+  },
+  inShort: {
+    heading: "Kidsit AI בקצרה",
+    body: "Kidsit AI היא אפליקציה שנותנת להורים הדרכה רגועה ומעשית לרגעים הקשים של היום. מחזיקים את המיקרופון, מספרים לאפליקציה מה קרה הרגע, ומקבלים תוכנית קצרה עם משפטים שאפשר להגיד כבר עכשיו. היא פועלת באייפון ובאנדרואיד. שלוש תשובות ההדרכה הראשונות ניתנות בחינם, בלי חשבון ובלי הגבלת מספר ילדים; אחרי זה, תשובה חדשה דורשת Premium. האתר בעברית ובאנגלית. Kidsit AI אינה תחליף לייעוץ מקצועי, רפואי או פסיכולוגי, והיא לא טיפול ולא ליווי הורים אישי.",
   },
   hero: {
     h1a: "עזרה רגועה לרגעים",

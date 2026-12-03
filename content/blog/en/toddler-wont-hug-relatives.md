@@ -1,6 +1,6 @@
 ---
 date: 2026-11-15
-updated: 2026-11-15
+updated: 2026-12-03
 slug: /en/blog/toddler-wont-hug-relatives
 title_tag: "Toddler Won't Hug Grandma? What to Say to Your Child (and to Grandma) | Kidsit AI"
 meta_description: "Toddler won't hug grandma? One line for your child, one for grandma, a one-minute prep before the visit, and what to do about bribes and tickling."
@@ -14,9 +14,7 @@ age_range: 2-7
 
 Grandma opens her arms, your toddler disappears behind your leg, and someone says "Don't be rude!" You're caught between a child who pulls away and a relative who is hurt.
 
-You don't have to make your child hug or kiss relatives. Offer a choice of greeting ("Wave or high-five?"), and if they need time, let them stay with you and say hi when ready. Tell the relative warmly and briefly: "He's warming up, give him ten minutes." Skip bribes, and stop tickling when your child says stop. Below are both lines, a one-minute prep, and what to do about bribes and tickling.
-
-> Kidsit is an AI app for the hard moment. It is not therapy, medical advice or a human parent coach.
+**In short:** You don't have to make your child hug or kiss relatives. Offer a choice of greeting ("Wave or high-five?"), and if they need time, let them stay with you and say hi when ready. Tell the relative warmly and briefly: "He's warming up, give him ten minutes." Skip bribes, and stop tickling when your child says stop. For parents caught between a toddler who pulls away and a relative who is hurt. Kidsit is an AI app for the hard moment; it is not therapy, medical advice or a human parent coach. Below are both lines, a one-minute prep, and what to do about bribes and tickling.
 
 ## Do you have to make them?
 

@@ -1,6 +1,6 @@
 ---
 date: 2026-11-26
-updated: 2026-11-26
+updated: 2026-12-03
 slug: /en/blog/instead-of-threats
 title_tag: 'What to Say Instead of Threats | Kidsit AI'
 meta_description: 'Threats work for a week, then stop. Four swaps (when/then, a real choice, "here's what I'll do", one small consequence). What to do if you already threatened.'
@@ -14,9 +14,7 @@ age_range: 2-6
 
 "If you don't put your shoes on, there's no park!" It worked last month. Now your child shrugs, and you hear yourself saying the same sentence again, only louder.
 
-Instead of "If you don't…, then…", say the same limit as a plan: "When your shoes are on, we'll go to the park." Offer a choice you're fine with ("By yourself, or should I help?"), or say what you'll do ("I'm turning the screen off now"). If you need a consequence, make it small, linked to the act, said once, and something you will actually do. Below: four swaps, a table you can screenshot, what to do if you already threatened, and the threats to drop for good.
-
-> Kidsit is an AI app for the hard moment. It is not therapy, medical advice or a human parent coach.
+**In short:** Instead of "If you don't…, then…", say the same limit as a plan: "When your shoes are on, we'll go to the park." Offer a choice you're fine with ("By yourself, or should I help?"), or say what you'll do ("I'm turning the screen off now"). If you need a consequence, make it small, linked to the act, said once, and something you will actually do. For parents who hear themselves threatening and want words that hold the same limit. Kidsit is an AI app for the hard moment; it is not therapy, medical advice or a human parent coach. Below: four swaps, a table you can screenshot, what to do if you already threatened, and the threats to drop for good.
 
 ## Why threats stop working
 

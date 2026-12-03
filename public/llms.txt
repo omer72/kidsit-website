@@ -1,0 +1,48 @@
+# Kidsit AI
+
+> Kidsit AI (kidsit.ai) is an AI app for hard parenting moments with young children. A parent presses and holds the mic (or types), says what just happened, and gets a short plan in about 10 seconds: a recap, a likely reason, three things to try (including a sentence to say out loud) and a line for bedtime. It runs on iPhone and Android, in English and Hebrew. The first 3 guidance answers are free, with no account; after that, new guidance needs Premium.
+
+Kidsit AI is not therapy, not medical or psychological advice, and not a human parent coach or parent-coaching service. It does not diagnose. Moments and child profiles are stored on the device; voice is transcribed transiently and not kept; no ads; nothing a parent says is used to train models. Not to be confused with kidsit.com or kidsit.de (babysitter and nanny marketplaces).
+
+Prices differ by store and country, so check the store listing. Articles are written by the Kidsit team; each shows its last-updated date and sources.
+
+## Start here
+- [Kidsit AI (English home)](https://kidsit.ai/en): what the app does, free tier and FAQ
+- [Kidsit AI (Hebrew home)](https://kidsit.ai/he): the same in Hebrew
+- [About Kidsit AI](https://kidsit.ai/en/about): who makes it, what it is and is not
+- [Editorial policy](https://kidsit.ai/en/editorial-policy): how articles are written and sourced
+- [Support](https://kidsit.ai/en/support): contact
+
+## Guides (English)
+- [Kidsit vs ChatGPT](https://kidsit.ai/en/blog/kidsit-vs-chatgpt): when each fits a hard moment
+- [Parent coaching: what it is and when to reach out](https://kidsit.ai/en/blog/parent-coaching): how coaching differs from therapy and from an app, with options in Israel
+- [How to prepare for a parent coaching or therapy session](https://kidsit.ai/en/blog/prepare-for-parent-coaching-session): what to note between sessions
+- [Time-out or time-in? What to say at ages 2-7](https://kidsit.ai/en/blog/time-out-vs-time-in)
+- [What to say instead of threats](https://kidsit.ai/en/blog/instead-of-threats)
+- [Toddler meltdown when screen time ends](https://kidsit.ai/en/blog/screen-time-meltdown)
+- [Toddler won't hug grandma: what to say](https://kidsit.ai/en/blog/toddler-wont-hug-relatives)
+
+## Guides (Hebrew)
+- [מאמן הורות AI: מה זה Kidsit](https://kidsit.ai/he/blog/maan-horut-ai): what an AI parenting tool is, and what Kidsit is
+- [הדרכת הורים: מה זה, כמה עולה ואיך בוחרים מדריכה](https://kidsit.ai/he/blog/hadrachat-horim): sourced overview of parent guidance options in Israel
+- [הדרכת הורים אונליין ובזום](https://kidsit.ai/he/blog/hadrachat-horim-online)
+- [Kidsit מול ChatGPT](https://kidsit.ai/he/blog/kidsit-vs-chatgpt)
+- [מה להגיד לילד בהתקף זעם](https://kidsit.ai/he/blog/ma-lehagid-hitkef-zaam)
+- [התקפי זעם בגיל 3](https://kidsit.ai/he/blog/hetkefei-zaam-gil-3)
+- [מלחמות שינה](https://kidsit.ai/he/blog/milchamot-shena)
+- [ילד מרביץ](https://kidsit.ai/he/blog/yeled-marbitz)
+- [ריבים בין אחים](https://kidsit.ai/he/blog/rivim-bein-achim)
+- [טיים אאוט או טיים אין לפעוט](https://kidsit.ai/he/blog/tayeem-aut-o-tayeem-ein)
+
+## Policies
+- [Privacy policy](https://kidsit.ai/en/privacy)
+- [Terms](https://kidsit.ai/en/terms)
+
+## Get the app
+- [App Store](https://apps.apple.com/us/app/parent-coach-ai-kidsit/id6769443099)
+- [Google Play](https://play.google.com/store/apps/details?id=ai.kidsit.app)
+
+## Optional
+- [Blog index (English)](https://kidsit.ai/en/blog)
+- [Blog index (Hebrew)](https://kidsit.ai/he/blog)
+- [Sitemap](https://kidsit.ai/sitemap.xml)

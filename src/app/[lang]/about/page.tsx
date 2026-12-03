@@ -26,6 +26,19 @@ export function generateMetadata({ params }: { params: { lang: Lang } }): Metada
 
 const link = "text-grape underline underline-offset-2";
 
+// About-only recap: same heading as the home card, but the body omits the intro's
+// opening sentence and the "site / blog / Kidsit team" line so the two don't repeat.
+const ABOUT_IN_SHORT: Record<Lang, { heading: string; body: string }> = {
+  en: {
+    heading: "Kidsit AI in short",
+    body: "Hold the mic, tell the app what just happened, and get a short plan with words you can say right now. It works on iPhone and Android. The first 3 guidance answers are free, with no account and no limit on the number of children; after that, a new answer needs Premium. This site is in English and Hebrew. Kidsit AI is not therapy, not medical or psychological advice, and not a substitute for a human parent coach or a licensed professional.",
+  },
+  he: {
+    heading: "Kidsit AI בקצרה",
+    body: "מחזיקים את המיקרופון, מספרים לאפליקציה מה קרה הרגע, ומקבלים תוכנית קצרה עם משפטים שאפשר להגיד כבר עכשיו. היא פועלת באייפון ובאנדרואיד. שלוש תשובות ההדרכה הראשונות ניתנות בחינם, בלי חשבון ובלי הגבלת מספר ילדים; אחרי זה, תשובה חדשה דורשת Premium. האתר בעברית ובאנגלית. Kidsit AI אינה תחליף לייעוץ מקצועי, רפואי או פסיכולוגי, והיא לא טיפול ולא ליווי הורים אישי.",
+  },
+};
+
 // Only facts that are already stated elsewhere on the site (home page, FAQ, footer, blog bylines). No names, no credentials.
 const DOCS: Record<Lang, (path: string) => LegalDoc> = {
   en: (base) => ({
@@ -103,5 +116,12 @@ const DOCS: Record<Lang, (path: string) => LegalDoc> = {
 };
 
 export default function AboutPage({ params }: { params: { lang: Lang } }) {
-  return <LegalPage lang={params.lang} path="/about" doc={DOCS[params.lang](`/${params.lang}`)} />;
+  const lang = params.lang;
+  return (
+    <LegalPage
+      lang={lang}
+      path="/about"
+      doc={{ ...DOCS[lang](`/${lang}`), inShort: ABOUT_IN_SHORT[lang] }}
+    />
+  );
 }
