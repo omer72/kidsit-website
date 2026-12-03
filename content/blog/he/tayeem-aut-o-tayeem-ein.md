@@ -81,7 +81,7 @@ age_range: 2-7
 5. **תיקון רק כששניהם רגועים.** «רוצה להביא לאח קרח, או להגיד שאתה מצטער?» בחירה, לא כפייה.
 6. **אם שניהם הרביצו:** «לפגוע לא בסדר, לאף אחד מכם.» ה-[CDC](https://www.cdc.gov/parenting-toddlers/time-out/steps.html) מתאר גם פסק זמן לשניהם, במקומות נפרדים, בלי לבחור צד.
 
-על המכה עצמה: [ילד מרביץ](/he/blog/yeled-marbitz). על המילים בשיא: [מה להגיד בהתקף זעם](/he/blog/ma-lehagid-hitkef-zaam). בחוץ: [התקף זעם בסופר](/he/blog/hitkef-zaam-super).
+על המכה עצמה: [ילד מרביץ](/he/blog/yeled-marbitz). על הריב בין האחים: [ריבים בין אחים: מתי להתערב ומה להגיד](/he/blog/rivim-bein-achim). על המילים בשיא: [מה להגיד בהתקף זעם](/he/blog/ma-lehagid-hitkef-zaam). בחוץ: [התקף זעם בסופר](/he/blog/hitkef-zaam-super).
 
 ## לפני ששולחים לחדר
 
