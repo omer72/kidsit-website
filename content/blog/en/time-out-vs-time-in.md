@@ -106,7 +106,7 @@ One or two minutes, and don't reopen the fight: "Today was hard with the anger. 
 
 ## How this page differs from other discipline pages
 
-This page covers the tool itself, not threat sentences like counting to three, [screen-time meltdowns](/en/blog/screen-time-meltdown), or [what parent coaching involves](/en/blog/parent-coaching).
+This page covers the tool itself, not threat sentences like counting to three, [screen-time meltdowns](/en/blog/screen-time-meltdown), or [what parent coaching involves](/en/blog/parent-coaching). For one specific family situation, see [a toddler who won't hug grandma](/en/blog/toddler-wont-hug-relatives).
 
 ## Where Kidsit fits
 

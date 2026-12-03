@@ -27,7 +27,7 @@ const en = {
   meta: {
     title: "Kidsit AI | Calm guidance for hard parenting moments",
     description:
-      "Whisper what just happened with your child. Get warm, science-backed guidance in about 10 seconds, without judgment and without lectures.",
+      "Kidsit AI is an AI app for hard parenting moments. Say what happened, get a short plan with words to say in about 10 seconds. First 3 answers free.",
   },
   nav: {
     links: [
@@ -259,7 +259,7 @@ const he: Dict = {
   meta: {
     title: "Kidsit AI | אפליקציית הדרכת הורים לרגעים הקשים, בקול",
     description:
-      "Kidsit היא אפליקציית הדרכת הורים מבוססת AI לרגע הקשה: מספרים בקול מה קרה ומקבלים תוכנית קצרה. היא לא טיפול ולא תחליף לאיש מקצוע מוסמך.",
+      "Kidsit AI היא אפליקציית AI לרגעים הקשים עם הילד: מספרים בקול מה קרה ומקבלים תוכנית קצרה עם משפטים מדויקים. 3 תשובות ראשונות בחינם. לא תחליף לאיש מקצוע.",
   },
   nav: {
     links: [

@@ -18,7 +18,7 @@ const COPY = {
   },
   en: {
     title: "Blog | Kidsit AI",
-    description: "Short guides for parents: screen-time meltdowns, tantrums, bedtime, and the other hard moments of the day.",
+    description: "Short guides for parents: tantrums, screen-time meltdowns, time-out vs time-in, threats, grandma visits, and what to say in the hard moments of the day.",
     h1: "Blog",
     intro: "Short guides for the hard moments of the day.",
   },
