@@ -3,7 +3,7 @@ date: 2026-11-10
 updated: 2026-11-12
 slug: /en/blog/prepare-for-parent-coaching-session
 title_tag: "How to Prepare for a Parent Coaching or Therapy Session: What to Note Between Sessions | Kidsit AI"
-meta_description: "The week fades before the session. A 4-line template for hard moments, what to bring to parent coaching or your child's therapist, and how to open the session."
+meta_description: "The week blurs before the session. A 4-line template for hard moments, what to bring to parent coaching or your child's therapist, and how to open."
 primary_query: "how to prepare for a parent coaching session"
 secondary_queries: ["what to tell your child's therapist", "behavior log for therapist", "behavior diary for parents", "how to track child behavior between therapy sessions", "what to bring to a child psychologist appointment"]
 topic: coaching-tools

@@ -104,6 +104,7 @@ You can use both. That is a suggestion for fitting the tool to the moment, not a
 - It is 6 p.m. and there is a meltdown on the floor. You need words now, hands full: Kidsit. If the spark was [the tablet going off](https://kidsit.ai/en/blog/screen-time-meltdown), start there.
 - It is 9:30 p.m. and you want to understand why bedtime keeps blowing up, then plan a calmer routine: ChatGPT, or a guide on the [Kidsit blog](https://kidsit.ai/en/blog).
 - You need an email to daycare about drop-offs: ChatGPT.
+- Heading to a family visit and the doorway gets tense: Kidsit. [What to say to your child and to grandma](/en/blog/toddler-wont-hug-relatives).
 
 Kidsit for the moment itself; ChatGPT when you have time to think, plan, or write.
 
@@ -111,7 +112,7 @@ Kidsit for the moment itself; ChatGPT when you have time to think, plan, or writ
 
 Neither ChatGPT nor Kidsit diagnoses a child. Neither is therapy. Neither knows your family the way a professional who meets you does.
 
-If you are worried about your child's safety, development, or health, or you are struggling yourself, talk to your pediatrician or a licensed professional. For a wider look at [which kind of help fits you](https://kidsit.ai/en/blog/parent-coaching), there is a separate guide.
+If you are worried about your child's safety, development, or health, or you are struggling yourself, talk to your pediatrician or a licensed professional. For a wider look at [which kind of help fits you](https://kidsit.ai/en/blog/parent-coaching), there is a separate guide. If you already see a coach or therapist, see [how to prepare for a parent coaching or therapy session](/en/blog/prepare-for-parent-coaching-session).
 
 Kidsit includes a fixed disclaimer and About notice that points to a pediatrician, a qualified professional, or emergency services. That is a static notice in the app. The AI is instructed to suggest a pediatrician or a qualified professional when a concern comes up, but it does not diagnose and cannot be relied on to catch every risk. This page is not saying Kidsit is "safer." If you need help, reach a person who can give it. In an emergency, contact local emergency services.
 

@@ -81,7 +81,7 @@ For the screen-off moment itself, there is a separate guide: [screen-time meltdo
 
 ## How this page differs from the other limits pages
 
-This page is narrow: it replaces the threat sentence itself. It does not re-teach how to set limits in general, and it is not about holding a "no" without negotiating. For time-out versus time-in there is a separate guide: [Time-out or time-in](/en/blog/time-out-vs-time-in).
+This page is narrow: it replaces the threat sentence itself. It does not re-teach how to set limits in general, and it is not about holding a "no" without negotiating. For time-out versus time-in there is a separate guide: [Time-out or time-in](/en/blog/time-out-vs-time-in). For one specific family situation, see [toddler won't hug grandma](/en/blog/toddler-wont-hug-relatives).
 
 ## Where Kidsit fits
 
@@ -110,6 +110,7 @@ Where to turn:
 - **Your child's pediatrician** (in Israel, through your HMO). Outside Israel: [find a pediatrician on HealthyChildren (AAP)](https://www.healthychildren.org/English/tips-tools/find-pediatrician/Pages/Pediatrician-Referral-Service.aspx).
 - **[Tipat Halav (Family Health Centers, Israel's Ministry of Health)](https://me.health.gov.il/en/parenting/raising-children/infant-and-child-development/tipat-halav/)** — development and parenting questions up to age 6.
 - **[Parent coaching](/en/blog/parent-coaching)** — which kind of help fits you.
+- **[How to prepare for a parent coaching session](/en/blog/prepare-for-parent-coaching-session)** — if you start working with a coach or therapist.
 - If you, the parent, are overwhelmed: **ERAN (Israel)**, emotional first aid by phone and online, anonymous. **1201**: [eran.org.il](https://www.eran.org.il/) · Parents' line **\*9061**: [ERAN for parents](https://www.eran.org.il/eran-for-the-community/parents/).
 - In an emergency, call your local emergency services.
 
