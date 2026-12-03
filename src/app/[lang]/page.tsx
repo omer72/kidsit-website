@@ -10,6 +10,7 @@ import { Faq } from "@/components/faq";
 import { Footer } from "@/components/footer";
 import type { Metadata } from "next";
 import { APP_STORE_URL, dictionaries, PLAY_STORE_URL, type Lang } from "@/dictionaries";
+import { EN_JSONLD_OFFERS, HE_JSONLD_OFFERS } from "@/lib/premium-prices";
 import { HOME_PAGE, smartBannerContent } from "@/lib/store-links";
 
 // Only /he and /en exist (params come from the [lang] layout); anything else is a 404, never a render with an unknown lang.
@@ -42,19 +43,9 @@ export default function Home({ params }: { params: { lang: Lang } }) {
         inLanguage: params.lang,
         featureList: [...t.features.cards.map((c) => c.title), t.summary.schemaFeature],
         downloadUrl: [APP_STORE_URL, PLAY_STORE_URL],
-        // Offers match the prices the page shows: Hebrew shows the Google Play Israel prices in ILS, English the US prices.
-        offers:
-          params.lang === "he"
-            ? [
-                { "@type": "Offer", price: "0", priceCurrency: "ILS", name: "Free" },
-                { "@type": "Offer", price: "175", priceCurrency: "ILS", name: "Premium yearly (Google Play, Israel)" },
-                { "@type": "Offer", price: "29.90", priceCurrency: "ILS", name: "Premium monthly (Google Play, Israel)" },
-              ]
-            : [
-                { "@type": "Offer", price: "0", priceCurrency: "USD", name: "Free" },
-                { "@type": "Offer", price: "59.99", priceCurrency: "USD", name: "Premium yearly" },
-                { "@type": "Offer", price: "9.99", priceCurrency: "USD", name: "Premium monthly" },
-              ],
+        // Offers match the prices the page shows: Hebrew lists Google Play Israel and App Store Israel,
+        // each labeled per store; English lists the US prices. No ratings, no trial.
+        offers: params.lang === "he" ? HE_JSONLD_OFFERS : EN_JSONLD_OFFERS,
         sameAs: [APP_STORE_URL, PLAY_STORE_URL],
       },
       {

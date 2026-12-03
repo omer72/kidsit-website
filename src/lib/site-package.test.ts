@@ -101,14 +101,27 @@ test("English articles never link to a Hebrew article without hreflang", () => {
   }
 });
 
-test("prices: Hebrew shows Play Israel prices labelled Google Play, never USD or an App Store ILS claim", () => {
+test("prices: Hebrew shows Play Israel and App Store Israel prices, each labelled per store", () => {
   const pricing = read("src/components/pricing.tsx");
-  assert.match(pricing, /he: \{ monthly: "₪29\.90", yearly: "₪175" \}/);
+  assert.match(pricing, /PREMIUM_PRICE\.he\.play\[period\]/);
+  assert.match(pricing, /PREMIUM_PRICE\.he\.appStore\[period\]/);
+  assert.match(pricing, /t\.storePlay/);
+  assert.match(pricing, /t\.storeApple/);
+  assert.match(pricing, /ב-\{row\.store\}/);
   const dict = read("src/dictionaries.ts");
-  const he = dict.slice(dict.indexOf("yearlyNote: \"חיוב שנתי"), dict.indexOf("yearlyNote: \"חיוב שנתי") + 600);
-  assert.match(he, /Google Play בישראל; ב-App Store המחיר המעודכן מוצג בחנות/);
+  const start = dict.indexOf('yearlyNote: "חיוב שנתי');
+  assert.notEqual(start, -1);
+  const he = dict.slice(start, start + 600);
+  assert.match(he, /yearlyNote: "חיוב שנתי אחרי 7 ימי ניסיון חינם למנויים חדשים\."/);
+  assert.match(he, /monthlyNote: "חיוב חודשי\."/);
+  assert.doesNotMatch(he, /המחיר המעודכן מוצג בחנות/);
   assert.doesNotMatch(dict, /זה \$5\.00 לחודש/);
-  assert.match(dict, /perYear: "לשנה ב-Google Play"/);
+  assert.match(he, /perMonth: "לחודש"/);
+  assert.match(he, /perYear: "לשנה"/);
+  const home = read("src/app/[lang]/page.tsx");
+  assert.match(home, /HE_JSONLD_OFFERS/);
+  assert.match(home, /EN_JSONLD_OFFERS/);
+  assert.doesNotMatch(home, /aggregateRating\s*:/);
 });
 
 test("/app smart link: iPhone → App Store, Android → Google Play, desktop → site; QR placement on both", async () => {

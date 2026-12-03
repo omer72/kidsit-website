@@ -6,16 +6,9 @@ import { useState } from "react";
 import { AnimatePresence } from "framer-motion";
 import { m, spring, useStagger, Reveal } from "./motion";
 import type { Dict, Lang } from "@/dictionaries";
+import { PREMIUM_PRICE } from "@/lib/premium-prices";
 import { HOME_PAGE } from "@/lib/store-links";
 import { StoreBadges } from "./store-badges";
-
-// English: the US prices. Hebrew: the Google Play Israel prices (₪29.90 / ₪175), labeled as Google Play in the dictionary
-// (perMonth/perYear and the notes). The App Store price in shekels is not verified and is deliberately not shown;
-// the note says the current price is shown in the store.
-const PREMIUM_PRICE: Record<Lang, { monthly: string; yearly: string }> = {
-  en: { monthly: "$9.99", yearly: "$59.99" },
-  he: { monthly: "₪29.90", yearly: "₪175" },
-};
 
 function BillingToggle({
   yearly,
@@ -115,20 +108,46 @@ export function Pricing({ t, lang }: { t: Dict["pricing"]; lang: Lang }) {
             </AnimatePresence>
             <h3 className="font-display text-xl font-semibold">{t.premium.name}</h3>
             <p className="mt-1 text-sm font-bold text-white/90">{t.premium.desc}</p>
-            <p className="mt-4" aria-live="polite">
-              <m.span
-                key={period}
-                className="inline-block font-display text-4xl font-semibold"
-                initial={{ y: 10, opacity: 0 }}
-                animate={{ y: 0, opacity: 1 }}
-                transition={{ duration: 0.25, ease: "easeOut" }}
-              >
-                {PREMIUM_PRICE[lang][period]}
-              </m.span>{" "}
-              <span className="font-bold text-white/90">
-                {yearly ? t.perYear : t.perMonth}
-              </span>
-            </p>
+            {lang === "he" ? (
+              <ul className="mt-4 space-y-3" aria-live="polite">
+                {(
+                  [
+                    { store: t.storePlay, price: PREMIUM_PRICE.he.play[period] },
+                    { store: t.storeApple, price: PREMIUM_PRICE.he.appStore[period] },
+                  ] as const
+                ).map((row) => (
+                  <li key={row.store} className="min-w-0">
+                    <m.span
+                      key={`${row.store}-${period}`}
+                      className="block font-display text-3xl font-semibold sm:text-4xl"
+                      initial={{ y: 10, opacity: 0 }}
+                      animate={{ y: 0, opacity: 1 }}
+                      transition={{ duration: 0.25, ease: "easeOut" }}
+                    >
+                      {row.price}
+                    </m.span>
+                    <span className="font-bold text-white/90">
+                      {yearly ? t.perYear : t.perMonth} ב-{row.store}
+                    </span>
+                  </li>
+                ))}
+              </ul>
+            ) : (
+              <p className="mt-4" aria-live="polite">
+                <m.span
+                  key={period}
+                  className="inline-block font-display text-4xl font-semibold"
+                  initial={{ y: 10, opacity: 0 }}
+                  animate={{ y: 0, opacity: 1 }}
+                  transition={{ duration: 0.25, ease: "easeOut" }}
+                >
+                  {PREMIUM_PRICE.en[period]}
+                </m.span>{" "}
+                <span className="font-bold text-white/90">
+                  {yearly ? t.perYear : t.perMonth}
+                </span>
+              </p>
+            )}
             <p className="mt-1 text-sm font-bold text-white/90" aria-live="polite">
               {yearly ? t.yearlyNote : t.monthlyNote}
             </p>
