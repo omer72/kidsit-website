@@ -42,3 +42,6 @@ next-env.d.ts
 /public/audio/blog/
 # local secrets (never commit)
 .env
+# Web Bot Auth private key (Ed25519). Public key is published at
+# /.well-known/http-message-signatures-directory; see src/app/.well-known/http-message-signatures-directory/route.ts.
+.secrets/

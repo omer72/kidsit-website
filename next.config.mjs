@@ -34,6 +34,29 @@ const nextConfig = {
           { key: "Cache-Control", value: "private, no-store" },
         ],
       },
+      {
+        // Site-wide agent-discovery Link header (RFC 8288). Per-page markdown twins are also
+        // exposed via each page's own Next.js metadata `alternates.types` <link> tag; this header
+        // additionally covers the root examples Ora's own docs quote (ard, index.md, sitemap, api-catalog).
+        source: "/((?!api/|admin/|marketing/).*)",
+        headers: [
+          {
+            key: "Link",
+            value:
+              '</.well-known/ard.json>; rel="ard", </index.md>; rel="alternate"; type="text/markdown", </sitemap.xml>; rel="sitemap", </.well-known/api-catalog>; rel="describedby"',
+          },
+        ],
+      },
+    ];
+  },
+  async rewrites() {
+    return [
+      // Blog post markdown twins: path+".md" per Ora's markdown-url-fallback example. A dedicated
+      // API route handles both languages (see src/app/api/agent/blog-md/route.ts); this can't be a
+      // sibling of the existing [slug] page because Next disallows two differently-named dynamic
+      // segments at the same route level.
+      { source: "/he/blog/:slug([^.]+).md", destination: "/api/agent/blog-md/he/:slug" },
+      { source: "/en/blog/:slug([^.]+).md", destination: "/api/agent/blog-md/en/:slug" },
     ];
   },
   async redirects() {
