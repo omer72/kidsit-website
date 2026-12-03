@@ -111,6 +111,31 @@ test("prices: Hebrew shows Play Israel prices labelled Google Play, never USD or
   assert.match(dict, /perYear: "לשנה ב-Google Play"/);
 });
 
+test("pricing copy does not promise an unverified 7-day trial", () => {
+  const dict = read("src/dictionaries.ts");
+  assert.match(dict, /yearlyNote: "That’s \$5\.00\/month, billed yearly\."/);
+  assert.match(
+    dict,
+    /yearlyNote: "חיוב שנתי\. המחיר ב-Google Play בישראל; ב-App Store המחיר המעודכן מוצג בחנות\."/,
+  );
+
+  const forbidden = /7-day(?:\s+free)?\s+trial|7 days?(?:\s+free)?\s+trial|7 ימי ניסיון|ניסיון חינם/i;
+  const walk = (dir: string, acc: string[] = []): string[] => {
+    for (const ent of readdirSync(dir, { withFileTypes: true })) {
+      if (ent.name === "admin" || ent.name === "node_modules") continue;
+      const path = `${dir}/${ent.name}`;
+      if (ent.isDirectory()) walk(path, acc);
+      else if (/\.(ts|tsx|md|js|jsx)$/.test(ent.name)) acc.push(path);
+    }
+    return acc;
+  };
+
+  for (const file of ["src/dictionaries.ts", ...walk("src/components"), ...walk("src/app"), ...walk("content")]) {
+    if (file.split("/").includes("admin")) continue;
+    assert.doesNotMatch(read(file), forbidden, file);
+  }
+});
+
 test("/app smart link: iPhone → App Store, Android → Google Play, desktop → site; QR placement on both", async () => {
   const { NextRequest } = await import("next/server");
   const { GET } = await import("../app/app/route");
