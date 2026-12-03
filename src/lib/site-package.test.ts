@@ -129,6 +129,17 @@ test("prices: Hebrew shows Play Israel and App Store Israel prices, each labelle
   assert.doesNotMatch(jsonld, /aggregateRating/);
 });
 
+test("pricing card copy clears the Nagish trigger column on mobile", () => {
+  const pricing = read("src/components/pricing.tsx");
+  // Physical margin-right (not padding-inline-end, which is the left side in RTL)
+  // shrinks the copy box out of the 60px + 10px bottom-right FAB column.
+  assert.equal([...pricing.matchAll(/max-md:mr-\[4\.5rem\]/g)].length, 2);
+  assert.match(pricing, /flex flex-1 flex-col max-md:mr-\[4\.5rem\]/);
+  assert.doesNotMatch(pricing, /max-md:me-\[4\.5rem\]|max-md:pe-\[4\.5rem\]/);
+  const layout = read("src/app/[lang]/layout.tsx");
+  assert.match(layout, /<NagishLi /);
+});
+
 test("pricing copy does not promise an unverified 7-day trial", () => {
   const dict = read("src/dictionaries.ts");
   assert.match(dict, /yearlyNote: "That’s \$5\.00\/month, billed yearly\."/);

@@ -73,6 +73,8 @@ export function Pricing({ t, lang }: { t: Dict["pricing"]; lang: Lang }) {
       >
         <m.div variants={child}>
           <article className="flex h-full flex-col rounded-3xl border-2 border-ink bg-white p-6 shadow-sticker">
+            {/* Physical right margin on phones keeps copy out of the fixed Nagish column (60px + 10px). */}
+            <div className="flex flex-1 flex-col max-md:mr-[4.5rem]">
             <h3 className="font-display text-xl font-semibold">{t.free.name}</h3>
             <p className="mt-1 text-sm font-bold text-ink-muted">{t.free.desc}</p>
             <p className="mt-4">
@@ -87,6 +89,7 @@ export function Pricing({ t, lang }: { t: Dict["pricing"]; lang: Lang }) {
                 </li>
               ))}
             </ul>
+            </div>
             <StoreBadges lang={lang} link={{ medium: "home", page: HOME_PAGE, placement: "pricing_free" }} clearNagish className="mt-6" />
           </article>
         </m.div>
@@ -106,6 +109,8 @@ export function Pricing({ t, lang }: { t: Dict["pricing"]; lang: Lang }) {
                 </m.span>
               )}
             </AnimatePresence>
+            {/* Physical right margin on phones keeps the App Store price row out of the fixed Nagish column (60px + 10px). */}
+            <div className="flex flex-1 flex-col max-md:mr-[4.5rem]">
             <h3 className="font-display text-xl font-semibold">{t.premium.name}</h3>
             <p className="mt-1 text-sm font-bold text-white/90">{t.premium.desc}</p>
             {lang === "he" ? (
@@ -159,6 +164,7 @@ export function Pricing({ t, lang }: { t: Dict["pricing"]; lang: Lang }) {
                 </li>
               ))}
             </ul>
+            </div>
             <StoreBadges lang={lang} link={{ medium: "home", page: HOME_PAGE, placement: "pricing_premium" }} clearNagish className="mt-6" />
           </article>
         </m.div>
