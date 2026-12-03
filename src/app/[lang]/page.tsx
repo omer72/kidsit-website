@@ -1,6 +1,7 @@
 import { MotionRoot } from "@/components/motion";
 import { Navbar } from "@/components/navbar";
 import { Hero } from "@/components/hero";
+import { InShort } from "@/components/in-short";
 import { Features } from "@/components/features";
 import { Summary } from "@/components/summary";
 import { Showcase } from "@/components/showcase";
@@ -73,6 +74,7 @@ export default function Home({ params }: { params: { lang: Lang } }) {
       <Navbar t={t.nav} />
       <main>
         <Hero t={t.hero} lang={params.lang} />
+        <InShort heading={t.inShort.heading} body={t.inShort.body} lang={params.lang} className="mx-auto max-w-6xl px-5 pb-8 sm:px-6 sm:pb-4" />
         <Features t={t.features} />
         <Summary t={t.summary} lang={params.lang} />
         <Showcase t={t.showcase} lang={params.lang} />

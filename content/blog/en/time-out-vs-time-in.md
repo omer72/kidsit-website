@@ -1,6 +1,6 @@
 ---
 date: 2026-11-21
-updated: 2026-11-21
+updated: 2026-12-03
 slug: /en/blog/time-out-vs-time-in
 title_tag: "Time-Out or Time-In? What to Say at Ages 2–7 | Kidsit AI"
 meta_description: "Time-out or time-in? What the AAP, CDC and others say, plus exact words for ages 2–3, 3–5 and 5–7, and what to do when your child hits a sibling."
@@ -14,7 +14,7 @@ age_range: 2-7
 
 It's 5:40 p.m. Your toddler just threw a toy, or hit a sibling, or is past the edge of screaming. You're holding a baby with one hand and typing "time out vs time in toddler" with the other, wondering if sending them to their room makes you a bad parent, or if not doing it does.
 
-Neither. Time-out is a short break from attention after a behavior that isn't okay, in a safe, quiet spot. Time-in means staying close, helping your child calm down, and naming the feeling before returning to the behavior. Under about age 3, start with redirection and staying close. If you use a time-out at all, keep it very short, consistent, and never in a scary room.
+**In short:** Neither. Time-out is a short break from attention after a behavior that isn't okay, in a safe, quiet spot. Time-in means staying close, helping your child calm down, and naming the feeling before returning to the behavior. Under about age 3, start with redirection and staying close. If you use a time-out at all, keep it very short, consistent, and never in a scary room. This page is for parents of children ages 2–7 in that hard moment. Kidsit is an AI app for the hard moment; it is not therapy, medical advice, or a human parent coach.
 
 > Kidsit is an AI app for the hard moment. It is not therapy, medical advice, or a human parent coach.
 

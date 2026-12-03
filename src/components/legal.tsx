@@ -1,10 +1,11 @@
 import Link from "next/link";
 import { Footer } from "./footer";
+import { InShort } from "./in-short";
 import { Navbar } from "./navbar";
 import { dictionaries, SUPPORT_EMAIL, type Lang } from "@/dictionaries";
 
 export type Section = { id: string; h: string; p: React.ReactNode };
-export type LegalDoc = { title: string; updated: string; intro: React.ReactNode; sections: Section[] };
+export type LegalDoc = { title: string; updated: string; intro: React.ReactNode; sections: Section[]; inShort?: { heading: string; body: string } };
 
 const UPDATED_LABEL: Record<Lang, string> = { en: "Last updated:", he: "עודכן לאחרונה:" };
 
@@ -28,6 +29,9 @@ export function LegalPage({ lang, path, doc, children }: { lang: Lang; path: str
           <p className="mt-2 text-sm font-bold text-ink-muted">
             {UPDATED_LABEL[lang]} {doc.updated}
           </p>
+          {doc.inShort ? (
+            <InShort heading={doc.inShort.heading} body={doc.inShort.body} lang={lang} className="mt-6" />
+          ) : null}
           <p className="mt-6 text-ink/85">{doc.intro}</p>
           {doc.sections.map((s) => (
             <section key={s.id} id={s.id} className="mt-8 scroll-mt-28">

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { LegalPage, mail, type LegalDoc } from "@/components/legal";
 import { ogFor } from "@/lib/seo";
-import type { Lang } from "@/dictionaries";
+import { dictionaries, type Lang } from "@/dictionaries";
 
 // Only /he and /en exist (params come from the [lang] layout); anything else is a 404.
 export const dynamicParams = false;
@@ -103,5 +103,12 @@ const DOCS: Record<Lang, (path: string) => LegalDoc> = {
 };
 
 export default function AboutPage({ params }: { params: { lang: Lang } }) {
-  return <LegalPage lang={params.lang} path="/about" doc={DOCS[params.lang](`/${params.lang}`)} />;
+  const lang = params.lang;
+  return (
+    <LegalPage
+      lang={lang}
+      path="/about"
+      doc={{ ...DOCS[lang](`/${lang}`), inShort: dictionaries[lang].inShort }}
+    />
+  );
 }
