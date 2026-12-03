@@ -31,6 +31,20 @@ test("route: the 1.0.14 app payloads pass validation (503 only because no databa
   }
 });
 
+test("route: the four new steps are accepted, and an unknown step is still a 400", async () => {
+  for (const step of ["trial_offer_shown", "trial_offer_accepted", "trial_offer_dismissed", "free_reminder_shown"]) {
+    const r = await post({ v: 1, step, platform: "ios", lang: "en", app_version: "1.0.19", source: "kidsit.ai" });
+    assert.equal(r.status, 503, step);
+    assert.equal(r.json.error, "funnel_storage_unconfigured");
+  }
+  const unknown = await post({ v: 1, step: "not_a_step", platform: "ios", lang: "en", app_version: "1.0.19" });
+  assert.equal(unknown.status, 400);
+  assert.ok(unknown.json.issues?.some((i) => i.path === "step" && i.code === "invalid"));
+  const withEntry = await post({ v: 1, step: "trial_offer_accepted", entry: "first_moment" });
+  assert.equal(withEntry.status, 400);
+  assert.ok(withEntry.json.issues?.some((i) => i.path === "entry" && i.code === "not_allowed_for_step"));
+});
+
 test("route: entry on another step, a bad entry, or a bad version is a 400", async () => {
   const cases: [Record<string, unknown>, string, string][] = [
     [{ v: 1, step: "paywall_dismissed", entry: "settings" }, "entry", "not_allowed_for_step"],
