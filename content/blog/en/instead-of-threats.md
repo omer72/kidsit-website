@@ -16,8 +16,6 @@ age_range: 2-6
 
 **In short:** Instead of "If you don't…, then…", say the same limit as a plan: "When your shoes are on, we'll go to the park." Offer a choice you're fine with ("By yourself, or should I help?"), or say what you'll do ("I'm turning the screen off now"). If you need a consequence, make it small, linked to the act, said once, and something you will actually do. For parents who hear themselves threatening and want words that hold the same limit. Kidsit is an AI app for the hard moment; it is not therapy, medical advice or a human parent coach. Below: four swaps, a table you can screenshot, what to do if you already threatened, and the threats to drop for good.
 
-> Kidsit is an AI app for the hard moment. It is not therapy, medical advice or a human parent coach.
-
 ## Why threats stop working
 
 A threat puts the focus on the punishment, not on what to do now. The [CDC's "Tips for Giving Directions"](https://www.cdc.gov/parenting-toddlers/directions/good-directions.html) (30 April 2026) says to tell the child what to do, not just what to stop.

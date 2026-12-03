@@ -16,8 +16,6 @@ Grandma opens her arms, your toddler disappears behind your leg, and someone say
 
 **In short:** You don't have to make your child hug or kiss relatives. Offer a choice of greeting ("Wave or high-five?"), and if they need time, let them stay with you and say hi when ready. Tell the relative warmly and briefly: "He's warming up, give him ten minutes." Skip bribes, and stop tickling when your child says stop. For parents caught between a toddler who pulls away and a relative who is hurt. Kidsit is an AI app for the hard moment; it is not therapy, medical advice or a human parent coach. Below are both lines, a one-minute prep, and what to do about bribes and tickling.
 
-> Kidsit is an AI app for the hard moment. It is not therapy, medical advice or a human parent coach.
-
 ## Do you have to make them?
 
 No. [Raising Children Network](https://raisingchildren.net.au/school-age/connecting-communicating/tough-topics/sexual-consent-how-to-talk-with-children-teens) says young children can be told it's their body, and they can decide who hugs, kisses or tickles them — and that they can say no. [The Conversation](https://theconversation.com/why-you-shouldnt-force-the-kids-to-hug-granny-at-christmas-108059) (20 December 2018) and a pediatrician writing in [Psychology Today](https://www.psychologytoday.com/us/blog/the-well-child/202512/doctors-orders-your-kids-dont-have-to-hug-anyone) (December 2025) agree: don't force it, and offer another way to say hello.

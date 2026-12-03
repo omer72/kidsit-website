@@ -16,8 +16,6 @@ It's 5:40 p.m. Your toddler just threw a toy, or hit a sibling, or is past the e
 
 **In short:** Neither. Time-out is a short break from attention after a behavior that isn't okay, in a safe, quiet spot. Time-in means staying close, helping your child calm down, and naming the feeling before returning to the behavior. Under about age 3, start with redirection and staying close. If you use a time-out at all, keep it very short, consistent, and never in a scary room. This page is for parents of children ages 2–7 in that hard moment. Kidsit is an AI app for the hard moment; it is not therapy, medical advice, or a human parent coach.
 
-> Kidsit is an AI app for the hard moment. It is not therapy, medical advice, or a human parent coach.
-
 ## What's the difference?
 
 Neither tool is a "winner." Each has a place, and sources that support careful use of both.
