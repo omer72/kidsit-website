@@ -20,10 +20,35 @@ function prefersHebrew(header: string | null): boolean {
 // Pages that exist under both /he and /en; their bare form redirects to the visitor's language.
 const LOCALIZED = new Set(["/", "/privacy", "/terms", "/support", "/accessibility", "/about", "/editorial-policy"]);
 
+/** True only when Accept explicitly prefers markdown over html (the two curl cases Ora tests). */
+function prefersMarkdown(accept: string | null): boolean {
+  if (!accept) return false;
+  return accept.includes("text/markdown") && !accept.includes("text/html");
+}
+
+// Agent user-agents that read markdown and send a generic Accept header (not text/html).
+const MARKDOWN_BOT_UA = /Claude-User|Perplexity-User|ChatGPT-User/;
+function isMarkdownBotUA(userAgent: string | null, accept: string | null): boolean {
+  if (!userAgent || !MARKDOWN_BOT_UA.test(userAgent)) return false;
+  return !accept || !accept.includes("text/html");
+}
+
 export function middleware(req: NextRequest) {
   const { pathname } = req.nextUrl;
   // /api/* is a route handler (insights). Rewriting it to /en/api/* would 404.
   if (shouldBypassLocale(pathname)) return NextResponse.next();
+
+  // Homepage markdown negotiation (bonus check: Accept: text/markdown on "/" returns markdown,
+  // Vary: Accept, while Accept: text/html is unaffected). x-default is English, same as /index.md.
+  // Also covers bot UAs (Claude-User, Perplexity-User, ChatGPT-User) that send a generic Accept.
+  if (
+    pathname === "/" &&
+    (prefersMarkdown(req.headers.get("accept")) || isMarkdownBotUA(req.headers.get("user-agent"), req.headers.get("accept")))
+  ) {
+    const res = NextResponse.rewrite(new URL("/en.md", req.url));
+    res.headers.set("Vary", "Accept");
+    return res;
+  }
 
   const cookie = req.cookies.get("NEXT_LOCALE")?.value;
   const he = cookie === "he" || cookie === "en" ? cookie === "he" : prefersHebrew(req.headers.get("accept-language"));

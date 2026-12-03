@@ -20,6 +20,13 @@ export const dynamicParams = false;
 // Per-page iOS Smart App Banner (the layout sets the generic one): app-argument = this page, ct = <lang>-home-banner.
 export function generateMetadata({ params }: { params: { lang: Lang } }): Metadata {
   return {
+    // generateMetadata's `alternates` replaces the layout's (Next does not deep-merge per-key),
+    // so canonical/languages must be repeated here alongside the new markdown type.
+    alternates: {
+      canonical: `/${params.lang}`,
+      languages: { en: "/en", he: "/he", "x-default": "/en" },
+      types: { "text/markdown": `https://kidsit.ai/${params.lang}.md` },
+    },
     other: {
       "apple-itunes-app": smartBannerContent(
         { medium: "home", lang: params.lang, page: HOME_PAGE, placement: "banner" },

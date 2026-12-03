@@ -46,7 +46,10 @@ export function generateMetadata({ params }: { params: { lang: Lang; slug: strin
     title: post.titleTag,
     description: post.description,
     ...ogFor(params.lang, post.titleTag, post.description, `/blog/${post.slug}`, "article", image),
-    alternates: postLanguageAlternates(params.lang, post.slug, post.path),
+    alternates: {
+      ...postLanguageAlternates(params.lang, post.slug, post.path),
+      types: { "text/markdown": `https://kidsit.ai${post.path}.md` },
+    },
     // iOS Smart App Banner for this page: app-argument = the page URL, affiliate-data = pt + ct (<lang>-<slug>-banner).
     other: {
       "apple-itunes-app": smartBannerContent(

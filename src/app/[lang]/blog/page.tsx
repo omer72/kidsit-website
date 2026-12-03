@@ -36,7 +36,7 @@ export function generateMetadata({ params }: { params: { lang: Lang } }): Metada
     title: copy.title,
     description: copy.description,
     ...ogFor(params.lang, copy.title, copy.description, "/blog"),
-    alternates: blogIndexAlternates(params.lang),
+    alternates: { ...blogIndexAlternates(params.lang), types: { "text/markdown": `https://kidsit.ai/${params.lang}/blog.md` } },
     other: {
       "apple-itunes-app": smartBannerContent(
         { medium: "blog", lang: params.lang, page: BLOG_INDEX_PAGE, placement: "banner" },
