@@ -127,13 +127,12 @@ test("offers use the verified price constants and no other prices", () => {
       ["Free", p.freeIls.price, p.freeIls.priceCurrency, null],
       ["Premium monthly (Google Play, Israel)", p.playIlMonthly.price, p.playIlMonthly.priceCurrency, PLAY_STORE_URL],
       ["Premium yearly (Google Play, Israel)", p.playIlYearly.price, p.playIlYearly.priceCurrency, PLAY_STORE_URL],
+      ["Premium monthly (App Store, Israel)", p.appleIlMonthly.price, p.appleIlMonthly.priceCurrency, APP_STORE_URL],
+      ["Premium yearly (App Store, Israel)", p.appleIlYearly.price, p.appleIlYearly.priceCurrency, APP_STORE_URL],
     ],
   );
-  assert.equal(
-    heOffers.some((o) => (o.url ?? "").includes("apps.apple.com")),
-    false,
-    "App Store ILS is unknown and must be omitted",
-  );
+  assert.equal(p.appleIlMonthly.price, "34.90");
+  assert.equal(p.appleIlYearly.price, "199.90");
 
   assert.deepEqual(
     enOffers.map((o) => [o.name, o.price, o.priceCurrency, o.url ?? null]),
@@ -146,9 +145,10 @@ test("offers use the verified price constants and no other prices", () => {
     ],
   );
 
-  const pricing = read("src/components/pricing.tsx");
-  assert.match(pricing, /en: \{ monthly: "\$9\.99", yearly: "\$59\.99" \}/);
-  assert.match(pricing, /he: \{ monthly: "₪29\.90", yearly: "₪175" \}/);
+  const prices = read("src/lib/premium-prices.ts");
+  assert.match(prices, /en: \{ monthly: "\$9\.99", yearly: "\$59\.99" \}/);
+  assert.match(prices, /play: \{ monthly: "₪29\.90", yearly: "₪175" \}/);
+  assert.match(prices, /appStore: \{ monthly: "₪34\.90", yearly: "₪199\.90" \}/);
   assert.equal(p.appleUsdMonthly.price, "9.99");
   assert.equal(p.appleUsdYearly.price, "59.99");
   assert.equal(p.playIlMonthly.price, "29.90");

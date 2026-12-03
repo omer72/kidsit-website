@@ -13,12 +13,14 @@ export const APP_ID = `${SITE}/#app`;
 export const APP_LOGO_URL = `${SITE}/icon-512.png`;
 export const APP_SCREENSHOTS = [`${SITE}/app-response.png`, `${SITE}/app-history.png`] as const;
 
-/** Verified prices only. App Store ILS is unknown and is not included. */
+/** Verified prices only. Hebrew includes Google Play Israel and App Store Israel (₪34.90 / ₪199.90, verified 2026-12-03). */
 export const HOME_OFFER_PRICES = {
   freeIls: { price: "0", priceCurrency: "ILS" },
   freeUsd: { price: "0", priceCurrency: "USD" },
   playIlMonthly: { price: "29.90", priceCurrency: "ILS" },
   playIlYearly: { price: "175", priceCurrency: "ILS" },
+  appleIlMonthly: { price: "34.90", priceCurrency: "ILS" },
+  appleIlYearly: { price: "199.90", priceCurrency: "ILS" },
   appleUsdMonthly: { price: "9.99", priceCurrency: "USD" },
   appleUsdYearly: { price: "59.99", priceCurrency: "USD" },
   playUsMonthly: { price: "9.99", priceCurrency: "USD" },
@@ -65,6 +67,8 @@ function homeOffers(lang: Lang) {
       },
       paidOffer("Premium monthly (Google Play, Israel)", PLAY_STORE_URL, p.playIlMonthly.price, p.playIlMonthly.priceCurrency, "MON"),
       paidOffer("Premium yearly (Google Play, Israel)", PLAY_STORE_URL, p.playIlYearly.price, p.playIlYearly.priceCurrency, "ANN"),
+      paidOffer("Premium monthly (App Store, Israel)", APP_STORE_URL, p.appleIlMonthly.price, p.appleIlMonthly.priceCurrency, "MON"),
+      paidOffer("Premium yearly (App Store, Israel)", APP_STORE_URL, p.appleIlYearly.price, p.appleIlYearly.priceCurrency, "ANN"),
     ];
   }
   return [
