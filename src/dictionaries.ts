@@ -18,6 +18,15 @@ export const PLAY_STORE_URL = "https://play.google.com/store/apps/details?id=ai.
 
 export type FaqItem = { q: string; a: string; link?: { label: string; href: string } };
 
+/** A home-page parent quote. hideSource: byline is only the name (no App Store source or “translated” note). */
+export type SocialQuote = {
+  quote: string;
+  name: string;
+  role: string;
+  initials: string;
+  hideSource?: boolean;
+};
+
 const en = {
   dir: "ltr" as "ltr" | "rtl",
   stores: {
@@ -157,7 +166,7 @@ const en = {
         role: "Brilliant.",
         initials: "J",
       },
-    ],
+    ] as SocialQuote[],
   },
   pricing: {
     heading: "Your first 3 guidance answers are free.",
@@ -368,6 +377,15 @@ const he: Dict = {
     sourceLabel: "ביקורת ב-App Store",
     translatedNote: "תורגם מאנגלית",
     quotes: [
+      {
+        // WhatsApp message from a parent; child's first name replaced with «הבת שלי» / «היא».
+        quote:
+          "היום השתמשתי באפליקציה עם הבת שלי, והיא עזרה לי.\n\nהיה לי משבר מגפיים.\n\nתקשיב, זה ממש עוזר!!!\n\nהבת שלי שאלה אותי עם מי אני מדברת וכעסה, ואז אחרי שפעלתי לפי השלבים הכל הסתדר והיא הלכה לבית הספר. האמפתיה ממש ממש עבדה, זה שהבנתי אותה, כי לפני כן כל מה שאמרתי רק החמיר.\n\nפעם שנייה שאני מתייעצת עם האפליקציה והיא עוזרת לי.",
+        name: "אמא, משתמשת באפליקציה",
+        role: "",
+        initials: "א",
+        hideSource: true,
+      },
       {
         quote:
           "האפליקציה לא רק אמרה לי מה לעשות ברגע עצמו, היא עזרה לי להבין את התמונה הגדולה שמאחורי ההתנהגות. ממליץ בחום לכל הורה שמחפש תמיכה ואסטרטגיות שעובדות.",
