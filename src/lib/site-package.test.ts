@@ -112,7 +112,7 @@ test("prices: Hebrew shows Play Israel and App Store Israel prices, each labelle
   const start = dict.indexOf('yearlyNote: "חיוב שנתי');
   assert.notEqual(start, -1);
   const he = dict.slice(start, start + 600);
-  assert.match(he, /yearlyNote: "חיוב שנתי אחרי 7 ימי ניסיון חינם למנויים חדשים\."/);
+  assert.match(he, /yearlyNote: "חיוב שנתי\."/);
   assert.match(he, /monthlyNote: "חיוב חודשי\."/);
   assert.doesNotMatch(he, /המחיר המעודכן מוצג בחנות/);
   assert.doesNotMatch(dict, /זה \$5\.00 לחודש/);
