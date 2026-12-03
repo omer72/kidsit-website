@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
+import { FUNNEL_STEPS } from "../funnel/constants";
 import { FUNNEL_PROVIDER, FUNNEL_STEP_LABELS, buildFunnelData } from "./funnel";
 import { EXTRA_PROVIDERS, STATS_PROVIDERS, providerById, runProvider } from "./providers";
 
@@ -16,7 +17,7 @@ test("no rows → zeros and dashes, never invented numbers", () => {
   const d = buildFunnelData([], NOW);
   assert.equal(d.fetchedAt, NOW.toISOString());
   assert.deepEqual(d.totals.map((t) => t.value), ["0", "0", "0", "0"]);
-  assert.equal(d.tables[0].rows.length, 9);
+  assert.equal(d.tables[0].rows.length, FUNNEL_STEPS.length);
   assert.deepEqual(d.tables[0].rows[0], [FUNNEL_STEP_LABELS.onboarding_done, "0", "—", "0", "0"]);
   assert.deepEqual(d.tables[1].rows, []);
   assert.deepEqual(d.tables[2].rows, []);
@@ -50,6 +51,43 @@ test("steps are summed across platforms and sources, with a share of the first s
     ["google-play", "12", "5", "0"],
     ["kidsit.ai", "8", "6", "2"],
   ]);
+});
+
+test("trial offer steps sit next to the paywall, and the free reminder sits with answer usage", () => {
+  const d = buildFunnelData(
+    [
+      { step: "onboarding_done", platform: "ios", source: "", app_version: "", n: 10 },
+      { step: "answer_received", platform: "ios", source: "", app_version: "", n: 8 },
+      { step: "free_reminder_shown", platform: "android", source: "", app_version: "", n: 4 },
+      { step: "trial_offer_shown", platform: "ios", source: "", app_version: "", n: 6 },
+      { step: "trial_offer_accepted", platform: "ios", source: "", app_version: "", n: 2 },
+      { step: "trial_offer_dismissed", platform: "android", source: "", app_version: "", n: 3 },
+    ],
+    NOW,
+  );
+  const labels = d.tables[0].rows.map((r) => r[0]);
+  const at = (step: keyof typeof FUNNEL_STEP_LABELS) => labels.indexOf(FUNNEL_STEP_LABELS[step]);
+  assert.ok(at("moment_rated") < at("free_reminder_shown") && at("free_reminder_shown") < at("trial_offer_shown"));
+  assert.ok(at("trial_offer_shown") < at("trial_offer_accepted") && at("trial_offer_accepted") < at("trial_offer_dismissed"));
+  assert.equal(at("trial_offer_dismissed") + 1, at("paywall_shown"));
+  const byLabel = new Map(d.tables[0].rows.map((r) => [r[0], r.slice(1)]));
+  assert.deepEqual(byLabel.get(FUNNEL_STEP_LABELS.free_reminder_shown), ["4", "40%", "0", "4"]);
+  assert.deepEqual(byLabel.get(FUNNEL_STEP_LABELS.trial_offer_shown), ["6", "60%", "6", "0"]);
+  assert.deepEqual(byLabel.get(FUNNEL_STEP_LABELS.trial_offer_accepted), ["2", "20%", "2", "0"]);
+  assert.deepEqual(byLabel.get(FUNNEL_STEP_LABELS.trial_offer_dismissed), ["3", "30%", "0", "3"]);
+
+  const versioned = buildFunnelData(
+    [
+      { step: "onboarding_done", platform: "ios", source: "", app_version: "1.0.19", n: 10 },
+      { step: "free_reminder_shown", platform: "ios", source: "", app_version: "1.0.19", n: 4 },
+      { step: "trial_offer_shown", platform: "ios", source: "", app_version: "1.0.19", n: 6 },
+    ],
+    NOW,
+  );
+  const versionLabels = versioned.tables[1].rows.map((r) => r[0]);
+  const versionAt = (step: keyof typeof FUNNEL_STEP_LABELS) => versionLabels.indexOf(FUNNEL_STEP_LABELS[step]);
+  assert.ok(versionAt("answer_received") < versionAt("free_reminder_shown") && versionAt("free_reminder_shown") < versionAt("trial_offer_shown"));
+  assert.equal(versionAt("trial_offer_dismissed") + 1, versionAt("paywall_shown"));
 });
 
 test("review_requested has its own row and label", () => {
