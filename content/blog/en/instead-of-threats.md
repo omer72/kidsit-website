@@ -1,6 +1,6 @@
 ---
 date: 2026-11-26
-updated: 2026-11-26
+updated: 2026-12-03
 slug: /en/blog/instead-of-threats
 title_tag: 'What to Say Instead of Threats | Kidsit AI'
 meta_description: 'Threats work for a week, then stop. Four swaps (when/then, a real choice, "here's what I'll do", one small consequence). What to do if you already threatened.'
@@ -14,9 +14,7 @@ age_range: 2-6
 
 "If you don't put your shoes on, there's no park!" It worked last month. Now your child shrugs, and you hear yourself saying the same sentence again, only louder.
 
-Instead of "If you don't…, then…", say the same limit as a plan: "When your shoes are on, we'll go to the park." Offer a choice you're fine with ("By yourself, or should I help?"), or say what you'll do ("I'm turning the screen off now"). If you need a consequence, make it small, linked to the act, said once, and something you will actually do. Below: four swaps, a table you can screenshot, what to do if you already threatened, and the threats to drop for good.
-
-> Kidsit is an AI app for the hard moment. It is not therapy, medical advice or a human parent coach.
+**In short:** Instead of "If you don't…, then…", say the same limit as a plan: "When your shoes are on, we'll go to the park." Offer a choice you're fine with ("By yourself, or should I help?"), or say what you'll do ("I'm turning the screen off now"). If you need a consequence, make it small, linked to the act, said once, and something you will actually do. For parents who hear themselves threatening and want words that hold the same limit. Kidsit is an AI app for the hard moment; it is not therapy, medical advice or a human parent coach. Below: four swaps, a table you can screenshot, what to do if you already threatened, and the threats to drop for good.
 
 ## Why threats stop working
 
@@ -81,7 +79,7 @@ For the screen-off moment itself, there is a separate guide: [screen-time meltdo
 
 ## How this page differs from the other limits pages
 
-This page is narrow: it replaces the threat sentence itself. It does not re-teach how to set limits in general, and it is not about holding a "no" without negotiating. For time-out versus time-in there is a separate guide: [Time-out or time-in](/en/blog/time-out-vs-time-in).
+This page is narrow: it replaces the threat sentence itself. It does not re-teach how to set limits in general, and it is not about holding a "no" without negotiating. For time-out versus time-in there is a separate guide: [Time-out or time-in](/en/blog/time-out-vs-time-in). For one specific family situation, see [toddler won't hug grandma](/en/blog/toddler-wont-hug-relatives).
 
 ## Where Kidsit fits
 
@@ -110,6 +108,7 @@ Where to turn:
 - **Your child's pediatrician** (in Israel, through your HMO). Outside Israel: [find a pediatrician on HealthyChildren (AAP)](https://www.healthychildren.org/English/tips-tools/find-pediatrician/Pages/Pediatrician-Referral-Service.aspx).
 - **[Tipat Halav (Family Health Centers, Israel's Ministry of Health)](https://me.health.gov.il/en/parenting/raising-children/infant-and-child-development/tipat-halav/)** — development and parenting questions up to age 6.
 - **[Parent coaching](/en/blog/parent-coaching)** — which kind of help fits you.
+- **[How to prepare for a parent coaching session](/en/blog/prepare-for-parent-coaching-session)** — if you start working with a coach or therapist.
 - If you, the parent, are overwhelmed: **ERAN (Israel)**, emotional first aid by phone and online, anonymous. **1201**: [eran.org.il](https://www.eran.org.il/) · Parents' line **\*9061**: [ERAN for parents](https://www.eran.org.il/eran-for-the-community/parents/).
 - In an emergency, call your local emergency services.
 

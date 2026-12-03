@@ -119,9 +119,36 @@ test("prices: Hebrew shows Play Israel and App Store Israel prices, each labelle
   assert.match(he, /perMonth: "לחודש"/);
   assert.match(he, /perYear: "לשנה"/);
   const home = read("src/app/[lang]/page.tsx");
-  assert.match(home, /HE_JSONLD_OFFERS/);
-  assert.match(home, /EN_JSONLD_OFFERS/);
+  assert.match(home, /homeJsonLd\(/);
   assert.doesNotMatch(home, /aggregateRating\s*:/);
+  const jsonld = read("src/lib/home-jsonld.ts");
+  assert.match(jsonld, /appleIlMonthly: \{ price: "34\.90", priceCurrency: "ILS" \}/);
+  assert.match(jsonld, /appleIlYearly: \{ price: "199\.90", priceCurrency: "ILS" \}/);
+  assert.match(jsonld, /Premium monthly \(App Store, Israel\)/);
+  assert.match(jsonld, /Premium yearly \(App Store, Israel\)/);
+  assert.doesNotMatch(jsonld, /aggregateRating/);
+});
+
+test("pricing copy does not promise an unverified 7-day trial", () => {
+  const dict = read("src/dictionaries.ts");
+  assert.match(dict, /yearlyNote: "That’s \$5\.00\/month, billed yearly\."/);
+  assert.match(dict, /yearlyNote: "חיוב שנתי\."/);
+
+  const forbidden = /7-day(?:\s+free)?\s+trial|7 days?(?:\s+free)?\s+trial|7 ימי ניסיון|ניסיון חינם/i;
+  const walk = (dir: string, acc: string[] = []): string[] => {
+    for (const ent of readdirSync(dir, { withFileTypes: true })) {
+      if (ent.name === "admin" || ent.name === "node_modules") continue;
+      const path = `${dir}/${ent.name}`;
+      if (ent.isDirectory()) walk(path, acc);
+      else if (/\.(ts|tsx|md|js|jsx)$/.test(ent.name)) acc.push(path);
+    }
+    return acc;
+  };
+
+  for (const file of ["src/dictionaries.ts", ...walk("src/components"), ...walk("src/app"), ...walk("content")]) {
+    if (file.split("/").includes("admin")) continue;
+    assert.doesNotMatch(read(file), forbidden, file);
+  }
 });
 
 test("/app smart link: iPhone → App Store, Android → Google Play, desktop → site; QR placement on both", async () => {

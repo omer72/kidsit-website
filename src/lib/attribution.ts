@@ -32,6 +32,7 @@ const AI_SOURCES: [RegExp, string][] = [
   [/^(gemini(\.google\.com)?|bard(\.google\.com)?)$/, "ai-gemini"],
   [/^(copilot(\.microsoft\.com)?|bing-?copilot)$/, "ai-copilot"],
   [/^(claude(\.ai)?|anthropic)$/, "ai-claude"],
+  [/^(grok(\.com)?|x\.ai)$/, "ai-grok"],
 ];
 const NAMED_SOURCES: [RegExp, string][] = [
   [/^(google|google\.[a-z.]+|adwords|google-?ads)$/, "google"],
@@ -47,6 +48,7 @@ const REFERRER_HOSTS: [RegExp, string][] = [
   [/^gemini\.google\.com$|^bard\.google\.com$/, "ai-gemini"],
   [/^copilot\.microsoft\.com$/, "ai-copilot"],
   [/(^|\.)claude\.ai$/, "ai-claude"],
+  [/(^|\.)grok\.com$/, "ai-grok"],
   [/(^|\.)google\.[a-z]{2,3}(\.[a-z]{2})?$/, "google"],
   [/(^|\.)bing\.com$/, "bing"],
   [/(^|\.)facebook\.com$|^fb\.me$/, "facebook"],

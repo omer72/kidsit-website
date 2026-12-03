@@ -1,6 +1,6 @@
 ---
 date: 2026-11-02
-updated: 2026-11-16
+updated: 2026-12-03
 slug: /en/blog/parent-coaching
 title_tag: "Parent Coaching: What It Is, When to Reach Out | Kidsit AI"
 meta_description: "What parent coaching is, how it differs from therapy, when to reach out, and which options exist in Israel, including at no cost. Kidsit is an AI tool, not parent coaching and not therapy."
@@ -171,8 +171,12 @@ Do not copy a phone number from here to somewhere else without opening the page.
     "a": "According to Midrag, a private session is you and the coach, or you, the child, and the coach: one meeting a week, about 50 minutes, in a clinic or on Zoom. The number of meetings is flexible, and some people look for a single meeting. A group workshop is described by them as a weekly meeting of about two hours, usually 4–10 meetings, with content set in advance. The process itself is described by them as usually two to three months. In the introductory conversation, ask what the goal is, roughly how many meetings are expected, and what happens between meetings."
   },
   {
-    "q": "Is online parent coaching different from meeting in person?",
-    "a": "According to Midrag, Zoom is one format within coaching, not a separate kind of service. According to their price page, the price of an online session is usually not different from a clinic session, though some coaches offer a discount for online meetings. A meeting in your home usually costs more or includes a travel surcharge. Choose according to convenience, privacy, and whether both parents can take part."
+    "q": "Where do you do parent coaching?",
+    "a": "With a private coach, in a clinic, on Zoom, and sometimes at home (according to Midrag, a meeting in your home usually costs more or includes a travel surcharge). You can also go through public services: the Ministry of Health's Tiponet (group Zoom meetings), parent coaching for Maccabi members in the upapp app, and the Keshet Early Childhood Center of the Tel Aviv-Yafo Municipality. On the Kol Sherut site you can see where each service operates. Each service has its own eligibility terms and cost, so read its page before you get in touch."
+  },
+  {
+    "q": "Can you do parent coaching online, on Zoom, or remotely, or only in person?",
+    "a": "You can also do it online, on Zoom, or remotely. According to Midrag, Zoom is one format within coaching, not a separate kind of service. According to their price page, the price of an online session is usually not different from a clinic session, though some coaches offer a discount for online meetings. A meeting in your home usually costs more or includes a travel surcharge. Tiponet, from the Ministry of Health, also takes place online, in group Zoom meetings. Choose according to convenience, privacy, and whether both parents can take part."
   },
   {
     "q": "What is parent coaching?",
@@ -197,6 +201,26 @@ Do not copy a phone number from here to somewhere else without opening the page.
   {
     "q": "How do you choose a good parent coach?",
     "a": "In the introductory conversation, ask about the training and the experience, whether there is a specialty in the child's age, which approach the work uses, what the goal is and roughly how many meetings, whether you meet in person or on Zoom, and what you do between meetings. According to Midrag, parent coaching does not require a license or a formal certificate, so the training and the fit matter. According to an article on Walla Health by Dr. Moran Influs Adler, updated January 7, 2024, clinical, developmental, and educational psychologists and clinical social workers who specialize in children hold a license from the Ministry of Health."
+  },
+  {
+    "q": "How do you find a recommended parent coach, and where can you read reviews?",
+    "a": "You can start with Midrag: it has a list of recommended parent coaches by city, and each one has a rating and reviews from previous clients (checked on 3 December 2026). A high rating is useful information, not a substitute for an introductory conversation. In that conversation you ask about training, experience with the child's age, which approach they use, and roughly how many meetings, because according to Midrag there is no license requirement or formal certificate for parent coaching."
+  },
+  {
+    "q": "What is a parent coach?",
+    "a": "A parent coach is a professional who works with the parents on a specific challenge, such as sleep, limits, or tantrums, and teaches tools and a way of acting for your home. According to Midrag, the role does not require a license or a formal certificate, so training, experience, and a specialty in the child's age are what you check in the introductory conversation."
+  },
+  {
+    "q": "What is the difference between parental counseling, parent guidance, and parent coaching?",
+    "a": "The names parental counseling (ייעוץ הורי or ייעוץ להורים), parent guidance (הנחיית הורים), and parent coaching (הדרכת הורים) are sometimes used for the same kind of service, and the name alone does not always make clear what is included. In this review we did not find one agreed definition that distinguishes them, so you ask each coach exactly what is included in their work. Some places do distinguish: at the Keshet Center of the Tel Aviv-Yafo Municipality, coaching of 15 meetings and short-term counseling of a few meetings are described separately (checked on 2 November 2026). In any case, it is worth checking how many meetings, which approach, and how much it costs. All of these are different from emotional or psychological therapy, which focuses on the child, the parent, or the family."
+  },
+  {
+    "q": "What is the difference between hadracha horit and hadrachat horim?",
+    "a": "There is no essential difference — they are two Hebrew names for the same service. Hadrachat horim (הדרכת הורים) is more common in everyday language, and hadracha horit (הדרכה הורית) is more common in professional and encyclopedic writing. Both describe a process in which the parents, not the child, learn structured tools for dealing with a parenting difficulty."
+  },
+  {
+    "q": "Is there parent coaching in Ra'anana, Kfar Saba, or central Israel?",
+    "a": "Yes, in several ways. The nationwide online services, the Ministry of Health's Tiponet and Maccabi's upapp, are available to residents of central Israel and the Sharon just as they are anywhere else in the country. For a private coach, you can filter reviews by city on Midrag or on the Kol Sherut site. We did not find a dedicated municipal service run by the municipalities of Ra'anana, Kfar Saba, or Hod Hasharon; anyone looking for an option like that should check directly with the welfare department or the social services in the municipality."
   }
 ]
 -->

@@ -1,9 +1,9 @@
 ---
 date: 2026-11-15
-updated: 2026-11-15
+updated: 2026-12-03
 slug: /en/blog/toddler-wont-hug-relatives
 title_tag: "Toddler Won't Hug Grandma? What to Say to Your Child (and to Grandma) | Kidsit AI"
-meta_description: "Your toddler hides when grandma opens her arms. One line for your child, one for grandma, a one-minute prep before the visit, and what to do about bribes and tickling."
+meta_description: "Toddler won't hug grandma? One line for your child, one for grandma, a one-minute prep before the visit, and what to do about bribes and tickling."
 primary_query: "toddler won't hug grandparents"
 secondary_queries: ["should I make my child hug relatives", "child doesn't want to kiss grandma", "kids forced hugs holidays", "how to tell grandparents my child doesn't want hugs", "toddler shy with relatives", "child won't say hello to family"]
 topic: boundaries-family
@@ -14,9 +14,7 @@ age_range: 2-7
 
 Grandma opens her arms, your toddler disappears behind your leg, and someone says "Don't be rude!" You're caught between a child who pulls away and a relative who is hurt.
 
-You don't have to make your child hug or kiss relatives. Offer a choice of greeting ("Wave or high-five?"), and if they need time, let them stay with you and say hi when ready. Tell the relative warmly and briefly: "He's warming up, give him ten minutes." Skip bribes, and stop tickling when your child says stop. Below are both lines, a one-minute prep, and what to do about bribes and tickling.
-
-> Kidsit is an AI app for the hard moment. It is not therapy, medical advice or a human parent coach.
+**In short:** You don't have to make your child hug or kiss relatives. Offer a choice of greeting ("Wave or high-five?"), and if they need time, let them stay with you and say hi when ready. Tell the relative warmly and briefly: "He's warming up, give him ten minutes." Skip bribes, and stop tickling when your child says stop. For parents caught between a toddler who pulls away and a relative who is hurt. Kidsit is an AI app for the hard moment; it is not therapy, medical advice or a human parent coach. Below are both lines, a one-minute prep, and what to do about bribes and tickling.
 
 ## Do you have to make them?
 
@@ -107,6 +105,7 @@ Where to turn:
 - **Your child's pediatrician** (in Israel, through your HMO). Outside Israel: [find a pediatrician on HealthyChildren (AAP)](https://www.healthychildren.org/English/tips-tools/find-pediatrician/Pages/Pediatrician-Referral-Service.aspx).
 - **[Tipat Halav (Family Health Centers, Israel's Ministry of Health)](https://me.health.gov.il/en/parenting/raising-children/infant-and-child-development/tipat-halav/)** — development and parenting questions up to age 6.
 - **[Parent coaching](/en/blog/parent-coaching)** — which kind of help fits you.
+- **[How to prepare for a parent coaching session](/en/blog/prepare-for-parent-coaching-session)** — if you start working with a coach or therapist.
 - If you, the parent, are overwhelmed: **ERAN (Israel)**, emotional first aid by phone and online, anonymous. **1201**: [eran.org.il](https://www.eran.org.il/) · Parents' line **\*9061**: [ERAN for parents](https://www.eran.org.il/eran-for-the-community/parents/).
 - In an emergency, call your local emergency services.
 
