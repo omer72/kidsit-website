@@ -1,5 +1,6 @@
 import { NextResponse, type NextRequest } from "next/server";
 import { shouldBypassLocale } from "@/lib/locale-bypass";
+import { notFoundMd } from "@/lib/not-found-copy";
 
 // Full Accept-Language parsing with q-values; "iw" is the legacy code for Hebrew.
 function prefersHebrew(header: string | null): boolean {
@@ -65,6 +66,14 @@ export function middleware(req: NextRequest) {
   const url = new URL(`/${he ? "he" : "en"}${path}`, req.url);
   url.search = req.nextUrl.search;
   if (LOCALIZED.has(pathname)) return NextResponse.redirect(url, 307);
+  // Markdown twin of the 404 (same negotiation as the homepage above) for an unknown bare path:
+  // an agent gets a markdown body instead of the HTML not-found page.
+  if (prefersMarkdown(req.headers.get("accept")) || isMarkdownBotUA(req.headers.get("user-agent"), req.headers.get("accept"))) {
+    return new NextResponse(notFoundMd(he ? "he" : "en"), {
+      status: 404,
+      headers: { "Content-Type": "text/markdown; charset=utf-8", Vary: "Accept" },
+    });
+  }
   // Anything else without a /he or /en prefix doesn't exist: render the localized 404 (status 404, URL unchanged)
   // inside the visitor's language layout instead of Next's bare default page.
   return NextResponse.rewrite(url);
