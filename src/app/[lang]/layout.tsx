@@ -7,6 +7,7 @@ import { Analytics } from "@/components/analytics";
 import { AndroidInstallBanner } from "@/components/android-install-banner";
 import { StoreAttribution } from "@/components/store-attribution";
 import { MetaPixelPageView } from "@/components/meta-pixel-pageview";
+import { WebMcp } from "@/components/webmcp";
 import { META_PIXEL_BOOTSTRAP } from "@/lib/meta-pixel-bootstrap";
 import { ogFor } from "@/lib/seo";
 import { appStoreId } from "@/lib/store-links";
@@ -58,6 +59,7 @@ export default async function RootLayout({
     // suppressHydrationWarning: the inline script below adds "js" before React hydrates
     <html lang={params.lang} dir={t.dir} className="scroll-smooth overflow-x-clip" suppressHydrationWarning>
       <head>
+        <link rel="ard" href="https://kidsit.ai/.well-known/ard.json" />
         <script
           dangerouslySetInnerHTML={{
             __html: "document.documentElement.classList.add('js')",
@@ -76,6 +78,7 @@ export default async function RootLayout({
         style={{ "--font-body": he ? "var(--font-rubik)" : "var(--font-nunito)" } as React.CSSProperties}
       >
         <AndroidInstallBanner lang={params.lang} />
+        <WebMcp />
         {children}
         <NagishLi lang={params.lang} />
         <CookieConsent lang={params.lang} />
