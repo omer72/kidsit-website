@@ -1,5 +1,6 @@
 import { NextResponse, type NextRequest } from "next/server";
 import { whatIsKidsit, searchBlog, getPricing, getAppLinks, contact } from "@/lib/agent-tools";
+import { AGENT_TOOLS, MCP_INSTRUCTIONS, TOOL_ALIASES, TOOL_NAMES } from "@/lib/agent-tools-meta";
 
 // Minimal, read-only MCP server over Streamable HTTP (single JSON response per request; no
 // session state, no SSE — simple enough that a stream isn't needed). No auth (there is nothing
@@ -12,63 +13,30 @@ type JsonRpcRequest = { jsonrpc?: string; id?: string | number | null; method: s
 
 const READ_ONLY = { readOnlyHint: true, destructiveHint: false, idempotentHint: true } as const;
 
-const TOOLS = [
-  {
-    name: "what_is_kidsit",
-    description: "Returns a short, neutral summary of what Kidsit AI is and isn't.",
-    inputSchema: { type: "object", properties: {}, additionalProperties: false },
-    annotations: { ...READ_ONLY, title: "What is Kidsit AI" },
-  },
-  {
-    name: "search_blog",
-    description: "Searches Kidsit's parenting blog by keyword.",
-    inputSchema: {
-      type: "object",
-      properties: {
-        query: { type: "string", description: "Keywords to search for." },
-        lang: { type: "string", enum: ["en", "he"], description: "Blog language." },
-      },
-      required: ["query"],
-      additionalProperties: false,
-    },
-    annotations: { ...READ_ONLY, title: "Search the Kidsit blog" },
-  },
-  {
-    name: "get_pricing",
-    description: "Returns Kidsit AI's current pricing plans.",
-    inputSchema: { type: "object", properties: {}, additionalProperties: false },
-    annotations: { ...READ_ONLY, title: "Get Kidsit pricing" },
-    _meta: { ui: { resourceUri: UI_RESOURCE_URI } },
-  },
-  {
-    name: "get_app_links",
-    description: "Returns the App Store and Google Play links for Kidsit AI.",
-    inputSchema: { type: "object", properties: {}, additionalProperties: false },
-    annotations: { ...READ_ONLY, title: "Get Kidsit app store links" },
-  },
-  {
-    name: "contact",
-    description: "Returns how to contact Kidsit AI support.",
-    inputSchema: { type: "object", properties: {}, additionalProperties: false },
-    annotations: { ...READ_ONLY, title: "Contact Kidsit support" },
-  },
-] as const;
+const TOOLS = AGENT_TOOLS.map(({ name, title, description, inputSchema, outputSchema }) => ({
+  name,
+  description,
+  inputSchema,
+  outputSchema,
+  annotations: { ...READ_ONLY, title },
+  ...(name === TOOL_NAMES.pricing ? { _meta: { ui: { resourceUri: UI_RESOURCE_URI } } } : {}),
+}));
 
 function textResult(value: unknown) {
   return { content: [{ type: "text", text: JSON.stringify(value) }], structuredContent: value };
 }
 
 function callTool(name: string, args: Record<string, unknown>) {
-  switch (name) {
-    case "what_is_kidsit":
+  switch (TOOL_ALIASES[name] ?? name) {
+    case TOOL_NAMES.overview:
       return textResult(whatIsKidsit());
-    case "search_blog":
+    case TOOL_NAMES.searchBlog:
       return textResult({ results: searchBlog(args.query, args.lang) });
-    case "get_pricing":
+    case TOOL_NAMES.pricing:
       return textResult(getPricing());
-    case "get_app_links":
+    case TOOL_NAMES.appLinks:
       return textResult(getAppLinks());
-    case "contact":
+    case TOOL_NAMES.support:
       return textResult(contact());
     default:
       return null;
@@ -119,7 +87,8 @@ export async function POST(req: NextRequest) {
     return rpcResult(id, {
       protocolVersion: PROTOCOL_VERSION,
       capabilities: { tools: {}, resources: {} },
-      serverInfo: { name: "ai.kidsit/mcp", version: "1.0.0" },
+      serverInfo: { name: "ai.kidsit/mcp", version: "1.1.0" },
+      instructions: MCP_INSTRUCTIONS,
     });
   }
 

@@ -92,6 +92,7 @@ function organization() {
     name: "Kidsit AI",
     alternateName: "Kidsit",
     url: SITE,
+    sameAs: [APP_STORE_URL, PLAY_STORE_URL],
     logo: {
       "@type": "ImageObject",
       url: APP_LOGO_URL,
