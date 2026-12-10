@@ -39,6 +39,8 @@ type El = ReactElement<{ children?: ReactNode; href?: string }>;
 
 const tagOf = (el: El) => (typeof el.type === "string" ? el.type : null);
 const squash = (s: string) => s.replace(/\s+/g, " ");
+// Plain YAML scalar unless it would be misparsed (": ", " #", or a leading indicator); then a JSON string, which YAML accepts.
+const yaml = (v: string) => (/: | #|^[-?:,[\]{}#&*!|>'"%@`]/.test(v) ? JSON.stringify(v) : v);
 
 function absolute(href: string, canonical: string): string {
   if (href.startsWith("/")) return `${SITE_URL}${href}`;
@@ -129,7 +131,7 @@ export function staticPageMd(lang: Lang, page: string): string | null {
   const { doc, description } = make(lang);
   const canonical = `${SITE_URL}/${lang}/${page}`;
   const parts = [
-    `---\ntitle: ${doc.title}\ndescription: ${description}\ncanonical: ${canonical}\nlast-updated: ${doc.updated}\n---`,
+    `---\ntitle: ${yaml(doc.title)}\ndescription: ${yaml(description)}\ncanonical: ${canonical}\nlast-updated: ${yaml(doc.updated)}\n---`,
     `# ${doc.title}`,
     `${UPDATED_LABEL[lang]} ${doc.updated}`,
   ];

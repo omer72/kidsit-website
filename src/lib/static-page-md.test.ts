@@ -36,4 +36,6 @@ test("links become absolute markdown links, mailto kept, cookie tables become GF
     assert.match(privacy, /\n\| .+ \|\n\| --- \| --- \| --- \| --- \| --- \|\n\| `kidsit-consent` \|/);
   }
   assert.match(staticPageMd("he", "about")!, /\n## Kidsit AI בקצרה\n/);
+  // A description containing ": " is quoted so the frontmatter stays valid YAML.
+  assert.match(staticPageMd("en", "accessibility")!, /\ndescription: "Accessibility statement for kidsit\.ai: [^"\n]*"\n/);
 });
