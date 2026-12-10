@@ -27,23 +27,6 @@ const nextConfig = {
           { key: "Cache-Control", value: "public, max-age=3600" },
         ],
       },
-      // Homepage markdown negotiation (src/middleware.ts rewrites "/" to /en.md). The Vary set in
-      // middleware and in the route handlers is lost on Vercel (prerendered output gets Next's own
-      // Vary), so it is set here too. The bot-UA variant also varies on User-Agent.
-      {
-        source: "/",
-        has: [{ type: "header", key: "accept", value: ".*text/markdown.*" }],
-        headers: [{ key: "Vary", value: "Accept" }],
-      },
-      {
-        source: "/",
-        has: [{ type: "header", key: "user-agent", value: ".*(Claude-User|Perplexity-User|ChatGPT-User).*" }],
-        headers: [{ key: "Vary", value: "Accept, User-Agent" }],
-      },
-      {
-        source: "/:twin(index|en).md",
-        headers: [{ key: "Vary", value: "Accept" }],
-      },
       {
         source: "/admin/:path*",
         headers: [
