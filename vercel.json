@@ -5,5 +5,21 @@
       "path": "/api/insights/purge",
       "schedule": "15 3 * * *"
     }
+  ],
+  "headers": [
+    {
+      "source": "/",
+      "has": [{ "type": "header", "key": "accept", "value": ".*text/markdown.*" }],
+      "headers": [{ "key": "Vary", "value": "Accept" }]
+    },
+    {
+      "source": "/",
+      "has": [{ "type": "header", "key": "user-agent", "value": ".*(Claude-User|Perplexity-User|ChatGPT-User).*" }],
+      "headers": [{ "key": "Vary", "value": "Accept, User-Agent" }]
+    },
+    {
+      "source": "/:twin(index|en).md",
+      "headers": [{ "key": "Vary", "value": "Accept" }]
+    }
   ]
 }
