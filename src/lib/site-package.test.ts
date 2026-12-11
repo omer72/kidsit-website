@@ -140,6 +140,36 @@ test("pricing card copy clears the Nagish trigger column on mobile", () => {
   assert.match(layout, /<NagishLi /);
 });
 
+test("Hebrew parent testimonial is on /he only, without the child's name or Review schema", () => {
+  const dict = read("src/dictionaries.ts");
+  const heStart = dict.indexOf('heading: "הורים ממליצים"');
+  const heEnd = dict.indexOf("pricing:", heStart);
+  assert.ok(heStart > 0 && heEnd > heStart);
+  const heSocial = dict.slice(heStart, heEnd);
+  const enStart = dict.indexOf('heading: "Loved by parents"');
+  const enEnd = dict.indexOf("pricing:", enStart);
+  const enSocial = dict.slice(enStart, enEnd);
+
+  assert.match(heSocial, /היום השתמשתי באפליקציה עם הבת שלי, והיא עזרה לי/);
+  assert.match(heSocial, /הבת שלי שאלה אותי עם מי אני מדברת/);
+  assert.match(heSocial, /אמא, משתמשת באפליקציה/);
+  assert.match(heSocial, /hideSource: true/);
+  assert.doesNotMatch(heSocial, /דין/);
+
+  assert.doesNotMatch(enSocial, /הבת שלי|אמא, משתמשת באפליקציה|היום השתמשתי באפליקציה/);
+  assert.doesNotMatch(enSocial, /דין/);
+  assert.equal([...enSocial.matchAll(/quote:/g)].length, 3);
+
+  const social = read("src/components/social-proof.tsx");
+  assert.match(social, /max-md:mr-\[4\.5rem\]/);
+  assert.doesNotMatch(social, /AggregateRating|itemType|application\/ld\+json|"Review"/);
+
+  const jsonld = read("src/lib/home-jsonld.ts");
+  const home = read("src/app/[lang]/page.tsx");
+  assert.doesNotMatch(jsonld, /AggregateRating|"@type":\s*"Review"|aggregateRating/);
+  assert.doesNotMatch(home, /AggregateRating|"@type":\s*"Review"|aggregateRating/);
+});
+
 test("pricing copy does not promise an unverified 7-day trial", () => {
   const dict = read("src/dictionaries.ts");
   assert.match(dict, /yearlyNote: "That’s \$5\.00\/month, billed yearly\."/);
