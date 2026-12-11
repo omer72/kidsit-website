@@ -3,12 +3,15 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
+    "predev": "tsx scripts/gen-home-md.ts",
     "dev": "next dev",
+    "prebuild": "tsx scripts/gen-home-md.ts",
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
     "blog:audio": "node --env-file-if-exists=.env.tts.local --import tsx scripts/generate-blog-audio.mjs",
-    "test": "tsx --test src/lib/insights/*.test.ts src/lib/funnel/*.test.ts src/lib/comments/*.test.ts src/lib/meta-pixel.test.ts src/lib/blog-covers.test.ts src/lib/blog-sources.test.ts src/lib/rtl-visual.test.ts src/lib/store-links.test.ts src/lib/attribution.test.ts src/lib/robots.test.ts src/lib/admin/*.test.ts src/lib/blog-audio*.test.ts src/lib/premium-prices.test.ts src/lib/site-package.test.ts src/lib/navbar-motion.test.ts src/lib/app-open.test.ts src/lib/home-jsonld.test.ts src/lib/agent-tools.test.ts src/lib/static-page-md.test.ts src/lib/not-found-copy.test.ts"
+    "pretest": "tsx scripts/gen-home-md.ts",
+    "test": "tsx --test src/lib/insights/*.test.ts src/lib/funnel/*.test.ts src/lib/comments/*.test.ts src/lib/meta-pixel.test.ts src/lib/blog-covers.test.ts src/lib/blog-sources.test.ts src/lib/rtl-visual.test.ts src/lib/store-links.test.ts src/lib/attribution.test.ts src/lib/robots.test.ts src/lib/admin/*.test.ts src/lib/blog-audio*.test.ts src/lib/premium-prices.test.ts src/lib/site-package.test.ts src/lib/navbar-motion.test.ts src/lib/app-open.test.ts src/lib/home-jsonld.test.ts src/lib/agent-tools.test.ts src/lib/static-page-md.test.ts src/lib/not-found-copy.test.ts src/lib/home-md-middleware.test.ts"
   },
   "dependencies": {
     "@neondatabase/serverless": "^1.2.0",
