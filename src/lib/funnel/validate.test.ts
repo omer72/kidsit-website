@@ -22,9 +22,20 @@ test("optional dimensions default to '' so they can sit in the primary key", () 
 
 test("every step in the closed list is accepted, nothing else", () => {
   for (const step of FUNNEL_STEPS) assert.equal(validateFunnelEvent({ v: 1, step }).ok, true, step);
-  for (const step of ["", "install", "Purchase", 3, null, undefined]) {
+  for (const step of ["", "install", "Purchase", "trial_started", "not_a_step", 3, null, undefined]) {
     assert.equal(validateFunnelEvent({ v: 1, step }).ok, false, String(step));
   }
+});
+
+test("the trial-offer and free-reminder steps are accepted like the existing ones", () => {
+  for (const step of ["trial_offer_shown", "trial_offer_accepted", "trial_offer_dismissed", "free_reminder_shown"] as const) {
+    const r = validateFunnelEvent({ v: 1, step, platform: "ios", lang: "he", app_version: "1.0.19", source: "kidsit.ai" });
+    assert.deepEqual(r, { ok: true, value: { step, platform: "ios", lang: "he", app_version: "1.0.19", source: "kidsit.ai", entry: "" } });
+    assert.ok(r.ok);
+    assert.deepEqual(funnelUpsertParams(r.value), [step, "ios", "he", "1.0.19", "kidsit.ai"]);
+  }
+  const unknown = validateFunnelEvent({ v: 1, step: "not_a_step", platform: "ios" });
+  assert.ok(!unknown.ok && unknown.issues.some((i) => i.path === "step" && i.code === "invalid"));
 });
 
 test("unknown fields are rejected, so an identifier cannot ride along", () => {
@@ -126,6 +137,21 @@ test("a paywall_shown with entry bumps both counters in one statement; without e
   assert.ok(old.ok);
   assert.equal(funnelUpsertParams(old.value).length, 5);
   assert.equal((FUNNEL_UPSERT_SQL.match(/\$\d/g) ?? []).length, 5);
+});
+
+test("007 widens the step CHECK to the same closed list and changes no rows", async () => {
+  const { readFileSync } = await import("node:fs");
+  const sql = readFileSync(new URL("../../../db/migrations/007_funnel_trial_offer_steps.sql", import.meta.url), "utf8");
+  const start = sql.indexOf("step IN (");
+  const check = sql.slice(start, sql.indexOf(")", start));
+  const listed = (check.match(/'([^']+)'/g) ?? []).map((token) => token.slice(1, -1));
+  assert.deepEqual(listed, [...FUNNEL_STEPS]);
+  for (const step of ["trial_offer_shown", "trial_offer_accepted", "trial_offer_dismissed", "free_reminder_shown"]) {
+    assert.ok(check.includes(`'${step}'`), step);
+  }
+  assert.equal(check.includes("'not_a_step'"), false);
+  assert.match(sql, /DROP CONSTRAINT IF EXISTS funnel_counts_step_check/);
+  assert.doesNotMatch(sql, /DROP TABLE|DELETE FROM|TRUNCATE|UPDATE funnel/i);
 });
 
 test("the migration accepts the same version shape and the same entries as the validator", async () => {
