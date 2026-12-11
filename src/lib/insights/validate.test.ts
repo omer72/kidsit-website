@@ -177,9 +177,7 @@ test("CORS allows the Capacitor origins and rejects other sites", () => {
 
 test("middleware excludes api from the locale rewrite", () => {
   const src = readFileSync(new URL("../../middleware.ts", import.meta.url), "utf8");
-  // The locale logic only runs on SITE_PATHS; the matcher (widened for ora's transmitter) still skips api/.
-  assert.match(src, /const SITE_PATHS = \/\^\\\/\(\?!_next\\\/\|api\\\/\|he\\\/\|he\$\|en\\\/\|en\$\|/);
-  assert.match(src, /"\/\(\(\?!_next\/\|api\/\|/);
+  assert.match(src, /\/\(\(\?!_next\/\|api\/\|he\/\|he\$\|en\/\|en\$\|/);
   assert.match(src, /shouldBypassLocale\(pathname\)/);
   const matcher = /^\/((?!_next\/|api\/|he\/|he$|en\/|en$|.*\.).*)$/;
   assert.equal(matcher.test("/api/insights"), false);
