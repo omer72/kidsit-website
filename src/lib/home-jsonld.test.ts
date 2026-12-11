@@ -111,8 +111,16 @@ test("no aggregateRating, review, invented trial, or Naama endorsement", () => {
       assert.equal("review" in obj, false);
       assert.equal("founder" in obj, false);
       assert.equal("softwareVersion" in obj, false);
-      assert.equal("sameAs" in obj, false);
+      // sameAs is allowed only on Organization, and only for the two official store listings.
+      if (obj["@type"] !== "Organization") assert.equal("sameAs" in obj, false);
     });
+  }
+});
+
+test("Organization.sameAs lists exactly the App Store and Google Play listings", () => {
+  for (const lang of ["en", "he"] as const) {
+    const org = node(lang, "Organization") as { sameAs?: unknown };
+    assert.deepEqual(org.sameAs, [APP_STORE_URL, PLAY_STORE_URL]);
   }
 });
 

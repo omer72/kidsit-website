@@ -21,7 +21,7 @@ export function agentsMd(): string {
     `- Ongoing, structured parent coaching: Kidsit can complement it, not replace it (see our ` +
     `[parent coaching guide](${SITE_URL}/en/blog/parent-coaching)).\n\n` +
     `## Machine-readable surfaces\n\n` +
-    `- WebMCP tools registered on every page: what_is_kidsit, search_blog, get_pricing, get_app_links, contact (all read-only).\n` +
+    `- WebMCP tools registered on every page: get_kidsit_overview, search_blog, get_pricing, get_app_links, get_support_contact (all read-only).\n` +
     `- MCP server (Streamable HTTP): ${SITE_URL}/api/mcp — discovery at ${SITE_URL}/.well-known/mcp and ${SITE_URL}/.well-known/mcp/server-card.json\n` +
     `- NLWeb-style search: ${SITE_URL}/ask?query=...\n` +
     `- Pricing: ${SITE_URL}/pricing.md\n` +

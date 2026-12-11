@@ -1,6 +1,7 @@
 import { NextResponse, type NextRequest } from "next/server";
 import { shouldBypassLocale } from "@/lib/locale-bypass";
 import { notFoundMd } from "@/lib/not-found-copy";
+import { HOME_MD_EN } from "@/generated/home-md";
 
 // Full Accept-Language parsing with q-values; "iw" is the legacy code for Hebrew.
 function prefersHebrew(header: string | null): boolean {
@@ -46,9 +47,11 @@ export function middleware(req: NextRequest) {
     pathname === "/" &&
     (prefersMarkdown(req.headers.get("accept")) || isMarkdownBotUA(req.headers.get("user-agent"), req.headers.get("accept")))
   ) {
-    const res = NextResponse.rewrite(new URL("/en.md", req.url));
-    res.headers.set("Vary", "Accept");
-    return res;
+    // Returned directly, not rewritten to /en.md: on Vercel a rewrite to a prerendered route
+    // gets Next's own Vary and loses Accept. Same body as /en.md, generated at build time.
+    return new NextResponse(HOME_MD_EN, {
+      headers: { "Content-Type": "text/markdown; charset=utf-8", "Cache-Control": "public, max-age=3600", Vary: "Accept" },
+    });
   }
 
   const cookie = req.cookies.get("NEXT_LOCALE")?.value;

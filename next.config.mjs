@@ -57,6 +57,11 @@ const nextConfig = {
       // segments at the same route level.
       { source: "/he/blog/:slug([^.]+).md", destination: "/api/agent/blog-md/he/:slug" },
       { source: "/en/blog/:slug([^.]+).md", destination: "/api/agent/blog-md/en/:slug" },
+      // Static page markdown twins (about, accessibility, editorial-policy, privacy, terms, support).
+      {
+        source: "/:lang(he|en)/:page(about|accessibility|editorial-policy|privacy|terms|support).md",
+        destination: "/api/agent/page-md/:lang/:page",
+      },
     ];
   },
   async redirects() {

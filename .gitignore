@@ -46,3 +46,6 @@ next-env.d.ts
 # /.well-known/http-message-signatures-directory; see src/app/.well-known/http-message-signatures-directory/route.ts.
 .secrets/
 .env*
+
+# generated at build time (scripts/gen-home-md.ts)
+/src/generated/
