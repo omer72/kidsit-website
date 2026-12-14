@@ -86,6 +86,8 @@ const SHARED_STORE_CAMPAIGN: Record<string, string> = {
   "toddler-wont-hug-relatives": "toddler-wont-hug-relatives",
   "bimkom-iyumim": "instead-of-threats",
   "instead-of-threats": "instead-of-threats",
+  "yeled-mitparek-bematanot": "toddler-meltdown-opening-presents",
+  "toddler-meltdown-opening-presents": "toddler-meltdown-opening-presents",
 };
 
 function sharedCampaign(page: string): string | undefined {

@@ -62,6 +62,14 @@ const COVERS: Record<string, { dir: TextDir; lines: string[] }> = {
     dir: "rtl",
     lines: ["הדרכת הורים אונליין ובזום", "איך זה עובד ולמי זה מתאים"],
   },
+  "he/yeled-mitparek-bematanot": {
+    dir: "rtl",
+    lines: ["הילד מתפרק בפתיחת מתנות?", "מה אומרים ברגע, לפני ואחרי"],
+  },
+  "en/toddler-meltdown-opening-presents": {
+    dir: "ltr",
+    lines: ["Meltdown Opening Presents?", "What to Say Before, During and After"],
+  },
 };
 
 const AFFECTED = ["he/preida-bagan", "he/kibui-masach"];
