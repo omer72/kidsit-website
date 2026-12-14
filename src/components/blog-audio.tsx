@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import type { Lang } from "@/dictionaries";
+import { isSpeechAbort, pickVoice, SPEECH_LANG, speechChunks } from "@/lib/blog-audio-speech";
 import { readConsent } from "@/lib/consent";
 
 /** Browser speech for posts without a generated file. Set to false if its quality is poor. */
@@ -11,8 +12,18 @@ const RATES = [1, 1.25, 1.5] as const;
 const RATE_KEY = "kidsit.blogAudioRate";
 
 const COPY = {
-  he: { rate: "מהירות הקראה", readAloud: "הקראה בקול", stop: "עצירת ההקראה" },
-  en: { rate: "Playback speed", readAloud: "Read aloud", stop: "Stop reading" },
+  he: {
+    rate: "מהירות הקראה",
+    readAloud: "הקראה בקול",
+    stop: "עצירת ההקראה",
+    unavailable: "הקראה בעברית לא זמינה בדפדפן הזה.",
+  },
+  en: {
+    rate: "Playback speed",
+    readAloud: "Read aloud",
+    stop: "Stop reading",
+    unavailable: "Read aloud isn't available in this browser.",
+  },
 } as const;
 
 function storedRate(): number {
@@ -38,8 +49,9 @@ type Props = { lang: Lang; slug: string; title: string; audio: { src: string; la
 
 /**
  * "Listen" under the post title: the generated MP3 with native controls and 1× / 1.25× / 1.5×, or,
- * when the post has no file yet, a small browser read-aloud button (only if the browser has a voice
- * for the page language).
+ * when the post has no file yet, a small browser read-aloud button. The button shows whenever the
+ * browser has speech synthesis at all; if it has no voice for the page language the browser's default
+ * is asked to read with lang="he-IL" / "en-US", and a short message replaces the button's action if it cannot.
  */
 export function BlogAudio({ lang, slug, title, audio }: Props) {
   if (audio) return <AudioPlayer lang={lang} slug={slug} src={audio.src} label={audio.label} />;
@@ -109,59 +121,86 @@ function AudioPlayer({ lang, slug, src, label }: { lang: Lang; slug: string; src
   );
 }
 
-function voiceFor(lang: Lang): SpeechSynthesisVoice | null {
-  const prefixes = lang === "he" ? ["he", "iw"] : ["en"];
-  return window.speechSynthesis.getVoices().find((v) => prefixes.some((p) => v.lang.toLowerCase().startsWith(p))) ?? null;
-}
+/** If the browser has no voice for the page language and nothing starts speaking within this time, say so. */
+const NO_VOICE_TIMEOUT_MS = 4000;
+
+type SpeechState = "idle" | "speaking" | "unavailable";
 
 function ReadAloud({ lang, title }: { lang: Lang; title: string }) {
-  const [voice, setVoice] = useState<SpeechSynthesisVoice | null>(null);
-  const [speaking, setSpeaking] = useState(false);
+  const [supported, setSupported] = useState(false);
+  const [state, setState] = useState<SpeechState>("idle");
+  const timer = useRef<number | undefined>(undefined);
   const ui = COPY[lang];
 
   useEffect(() => {
-    if (typeof window === "undefined" || !("speechSynthesis" in window)) return;
+    if (typeof window === "undefined" || !("speechSynthesis" in window) || typeof SpeechSynthesisUtterance === "undefined") return;
+    setSupported(true);
     const synth = window.speechSynthesis;
-    const update = () => setVoice(voiceFor(lang));
-    update();
-    synth.addEventListener("voiceschanged", update);
     return () => {
-      synth.removeEventListener("voiceschanged", update);
+      window.clearTimeout(timer.current);
       synth.cancel();
     };
   }, [lang]);
 
-  if (!voice) return null;
+  if (!supported) return null;
 
   const toggle = () => {
     const synth = window.speechSynthesis;
-    if (speaking) {
+    window.clearTimeout(timer.current);
+    if (state === "speaking") {
       synth.cancel();
-      setSpeaking(false);
+      setState("idle");
       return;
     }
-    // One utterance per paragraph: long utterances stop early in some browsers.
+    // Looked up on click: Android Chrome fills the voice list late, and may never fire voiceschanged.
+    const voice = pickVoice(synth.getVoices(), lang);
+    // One utterance per paragraph, long ones cut at sentence ends: long utterances stop early in some browsers.
     const body = (document.querySelector(".blog-prose") as HTMLElement | null)?.innerText ?? "";
-    const parts = [title, ...body.split(/\n+/)].map((p) => p.trim()).filter(Boolean);
+    const chunks = speechChunks([title, ...body.split(/\n+/)]);
+    let started = false;
+    let failed = false;
+    const fail = () => {
+      if (failed) return;
+      failed = true;
+      window.clearTimeout(timer.current);
+      synth.cancel();
+      setState("unavailable");
+    };
     synth.cancel();
-    parts.forEach((part, i) => {
+    chunks.forEach((part, i) => {
       const u = new SpeechSynthesisUtterance(part);
-      u.lang = lang === "he" ? "he-IL" : "en-US";
-      u.voice = voice;
-      if (i === parts.length - 1) u.onend = () => setSpeaking(false);
+      u.lang = SPEECH_LANG[lang];
+      if (voice) u.voice = voice;
+      u.onstart = () => {
+        started = true;
+        window.clearTimeout(timer.current);
+      };
+      u.onerror = (ev) => {
+        if (!isSpeechAbort(ev.error)) fail();
+      };
+      if (i === chunks.length - 1) u.onend = () => !failed && setState("idle");
       synth.speak(u);
     });
-    setSpeaking(true);
+    setState("speaking");
+    if (!voice) timer.current = window.setTimeout(() => !started && fail(), NO_VOICE_TIMEOUT_MS);
   };
 
   return (
-    <button
-      type="button"
-      onClick={toggle}
-      aria-pressed={speaking}
-      className="mt-4 inline-flex min-h-11 items-center rounded-full border-2 border-ink bg-white px-4 text-sm font-bold text-ink hover:bg-sunny"
-    >
-      {speaking ? ui.stop : ui.readAloud}
-    </button>
+    <div className="mt-4">
+      <button
+        type="button"
+        onClick={toggle}
+        disabled={state === "unavailable"}
+        aria-pressed={state === "speaking"}
+        className="inline-flex min-h-11 items-center rounded-full border-2 border-ink bg-white px-4 text-sm font-bold text-ink hover:bg-sunny disabled:cursor-not-allowed disabled:opacity-60 disabled:hover:bg-white"
+      >
+        {state === "speaking" ? ui.stop : ui.readAloud}
+      </button>
+      {state === "unavailable" && (
+        <p role="status" className="mt-2 text-sm text-ink-muted">
+          {ui.unavailable}
+        </p>
+      )}
+    </div>
   );
 }

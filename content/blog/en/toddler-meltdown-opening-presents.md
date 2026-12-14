@@ -196,7 +196,7 @@ Where to turn:
   },
   {
     "q": "Do I have to make my child say thank you?",
-    "a": "With young children, don't force it at the peak of the feeling. Say it for them (\"Thank you for thinking of us\"), and finish it later with a drawing, a voice message or a short call. Save the gratitude lesson for when they're calm, and practice ahead of time: \"All you have to do is say thank you, and you can tell me later what you really thought.\""
+    "a": "With young children, don't force it at the peak of the feeling. Say it for them (\"Thank you for thinking of us\"), and finish it later with a drawing, a voice message or a short call. Save the gratitude lesson for when they're calm, and practice ahead of time: \"All you have to do is say thank you, and you can tell me later.\""
   },
   {
     "q": "My child throws or rips the gift. What do I say?",
