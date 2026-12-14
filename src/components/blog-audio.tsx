@@ -133,7 +133,7 @@ function ReadAloud({ lang, title }: { lang: Lang; title: string }) {
   const ui = COPY[lang];
 
   useEffect(() => {
-    if (typeof window === "undefined" || !("speechSynthesis" in window) || typeof SpeechSynthesisUtterance === "undefined") return;
+    if (typeof window === "undefined" || !window.speechSynthesis || typeof SpeechSynthesisUtterance === "undefined") return;
     setSupported(true);
     const synth = window.speechSynthesis;
     return () => {
