@@ -155,7 +155,8 @@ function ReadAloud({ lang, title }: { lang: Lang; title: string }) {
     // Looked up on click: Android Chrome fills the voice list late, and may never fire voiceschanged.
     const voice = pickVoice(synth.getVoices(), lang);
     // One utterance per paragraph, long ones cut at sentence ends: long utterances stop early in some browsers.
-    const body = (document.querySelector(".blog-prose") as HTMLElement | null)?.innerText ?? "";
+    // The post body is rendered as several .blog-prose blocks (the call to action splits it), so read both (not the sources list).
+    const body = Array.from(document.querySelectorAll<HTMLElement>(".blog-prose:not(.blog-sources)"), (el) => el.innerText).join("\n");
     const chunks = speechChunks([title, ...body.split(/\n+/)]);
     let started = false;
     let failed = false;
