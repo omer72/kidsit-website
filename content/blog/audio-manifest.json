@@ -59,6 +59,16 @@
     "voice": "en-US-Chirp3-HD-Aoede",
     "generatedAt": "2026-11-21T21:19:13.245Z"
   },
+  "en/toddler-meltdown-opening-presents": {
+    "src": "https://kzkqlmkjzjrtpqmf.public.blob.vercel-storage.com/blog-audio/en/toddler-meltdown-opening-presents-95f8a48e.mp3",
+    "duration": 793,
+    "bytes": 6347171,
+    "hash": "95f8a48e927f224b27762f3ffb1a669c",
+    "provider": "google",
+    "model": "Chirp3-HD",
+    "voice": "en-US-Chirp3-HD-Aoede",
+    "generatedAt": "2026-12-14T11:27:28.869Z"
+  },
   "en/toddler-wont-hug-relatives": {
     "src": "https://kzkqlmkjzjrtpqmf.public.blob.vercel-storage.com/blog-audio/en/toddler-wont-hug-relatives-b208a839.mp3",
     "duration": 437,
@@ -278,5 +288,15 @@
     "model": "eleven_v4",
     "voice": "EXAVITQu4vr4xnSDxMaL",
     "generatedAt": "2026-11-12T14:48:42.662Z"
+  },
+  "he/yeled-mitparek-bematanot": {
+    "src": "https://kzkqlmkjzjrtpqmf.public.blob.vercel-storage.com/blog-audio/he/yeled-mitparek-bematanot-31986b9c.mp3",
+    "duration": 786,
+    "bytes": 6290537,
+    "hash": "31986b9cfab8bf4ca77a672a42cc4e9c",
+    "provider": "elevenlabs",
+    "model": "eleven_v4",
+    "voice": "EXAVITQu4vr4xnSDxMaL",
+    "generatedAt": "2026-12-14T11:25:23.535Z"
   }
 }
