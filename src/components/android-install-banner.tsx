@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { usePathname } from "next/navigation";
 import { dictionaries, type Lang } from "@/dictionaries";
 import { BLOG_INDEX_PAGE, HOME_PAGE, playStoreHref, storeLinkData, type StoreLink } from "@/lib/store-links";
@@ -31,30 +31,24 @@ export function bannerLink(pathname: string, lang: Lang): StoreLink | null {
  */
 export function AndroidInstallBanner({ lang }: { lang: Lang }) {
   const pathname = usePathname();
-  const [show, setShow] = useState(false);
-
-  useEffect(() => {
-    let closed = false;
-    try {
-      closed = window.sessionStorage.getItem(KEY) === "1";
-    } catch {
-      /* storage blocked: show it, closing still hides it for this page view */
-    }
-    setShow(/Android/i.test(navigator.userAgent) && !closed);
-  }, []);
+  const [closed, setClosed] = useState(false);
 
   const link = bannerLink(pathname ?? "", lang);
-  if (!show || !link) return null;
+  // Server-rendered and hidden by CSS unless the head script set html.android-banner before first paint
+  // (Android UA, not closed this session). Inserting it after hydration pushed the page down (CLS on mobile).
+  if (!link) return null;
   const t = COPY[lang];
   const labels = dictionaries[lang].stores;
   return (
-    <div role="region" aria-label={labels.playAlt} className="relative z-40 flex items-center gap-3 border-b-2 border-ink bg-sunny px-3 py-2 text-ink">
+    <div role="region" aria-label={labels.playAlt} hidden={closed}
+      className="android-install-banner relative z-40 items-center gap-3 border-b-2 border-ink bg-sunny px-3 py-2 text-ink">
       <button
         type="button"
         aria-label={t.close}
         className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full text-xl font-bold focus-visible:outline-2"
         onClick={() => {
-          setShow(false);
+          setClosed(true);
+          document.documentElement.classList.remove("android-banner");
           try {
             window.sessionStorage.setItem(KEY, "1");
           } catch {

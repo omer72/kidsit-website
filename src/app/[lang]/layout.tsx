@@ -1,5 +1,4 @@
 import type { Metadata, Viewport } from "next";
-import Script from "next/script";
 import { notFound } from "next/navigation";
 import { NagishLi } from "@/components/nagishli";
 import { CookieConsent } from "@/components/cookie-consent";
@@ -59,16 +58,19 @@ export default async function RootLayout({
     // suppressHydrationWarning: the inline script below adds "js" before React hydrates
     <html lang={params.lang} dir={t.dir} className="scroll-smooth overflow-x-clip" suppressHydrationWarning>
       <head>
-        <link rel="ard" href="https://kidsit.ai/.well-known/ard.json" />
+        <link rel="ard" href="/.well-known/ard.json" />
         <script
           dangerouslySetInnerHTML={{
             __html: "document.documentElement.classList.add('js')",
           }}
         />
         {/* Consent Mode v2 defaults denied before any Google tag; gtag.js loads only after accept (see Analytics). */}
-        <Script id="consent-defaults" strategy="beforeInteractive">{`(function(){window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=gtag;gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',functionality_storage:'denied',personalization_storage:'denied',security_storage:'granted',wait_for_update:500});})();`}</Script>
+        <script id="consent-defaults" dangerouslySetInnerHTML={{ __html: `(function(){window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=gtag;gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',functionality_storage:'denied',personalization_storage:'denied',security_storage:'granted',wait_for_update:500});})();` }} />
         {/* Show the prerendered consent banner from first paint when no valid choice is stored (v1, 12 months). */}
-        <Script id="consent-needed" strategy="beforeInteractive">{`try{var c=JSON.parse(localStorage.getItem('kidsit-consent')||'null');if(!c||c.v!==1||!c.ts||Date.now()-Date.parse(c.ts)>31536e6)document.documentElement.classList.add('consent-needed')}catch(e){document.documentElement.classList.add('consent-needed')}`}</Script>
+        <script id="consent-needed" dangerouslySetInnerHTML={{ __html: `try{var c=JSON.parse(localStorage.getItem('kidsit-consent')||'null');if(!c||c.v!==1||!c.ts||Date.now()-Date.parse(c.ts)>31536e6)document.documentElement.classList.add('consent-needed')}catch(e){document.documentElement.classList.add('consent-needed')}` }} />
+        {/* Android install banner: flag it before first paint (Android UA, not closed this session) so the
+            server-rendered banner is visible from the start instead of being inserted after hydration (CLS). */}
+        <script id="android-banner" dangerouslySetInnerHTML={{ __html: `try{var a=/Android/i.test(navigator.userAgent),c=false;try{c=sessionStorage.getItem('kidsit-android-banner-closed')==='1'}catch(e){}if(a&&!c)document.documentElement.classList.add('android-banner')}catch(e){}` }} />
         {/* Meta Pixel in <head> (plain script: next/script afterInteractive injects into body).
             The library is inserted only after analytics consent. No noscript image, which would send a hit before a choice. */}
         <script id="meta-pixel" dangerouslySetInnerHTML={{ __html: META_PIXEL_BOOTSTRAP }} />
