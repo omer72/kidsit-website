@@ -84,6 +84,11 @@ export default async function RootLayout({
         {children}
         <NagishLi lang={params.lang} />
         <CookieConsent lang={params.lang} />
+        {/* Blog install bar: publish the consent banner's height as --consent-h right after the banner is parsed,
+            before first paint, so the bar sits directly above the banner from the start (no jump from the 260px
+            fallback). Later size changes are tracked by a ResizeObserver; closing the banner is handled by the
+            consent-needed/consent-showing classes, which the bar's CSS requires. */}
+        <script id="consent-h" dangerouslySetInnerHTML={{ __html: `try{var d=document.documentElement,b=document.querySelector('.consent-banner');if(b){var m=function(){if(b.offsetHeight>0)d.style.setProperty('--consent-h',b.offsetHeight+'px')};m();if(window.ResizeObserver){new ResizeObserver(m).observe(b)}if(document.fonts&&document.fonts.ready){document.fonts.ready.then(m)}}}catch(e){}` }} />
         <Analytics />
         <StoreAttribution />
         <MetaPixelPageView />
