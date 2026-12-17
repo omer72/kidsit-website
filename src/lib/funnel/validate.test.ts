@@ -136,3 +136,30 @@ test("the migration accepts the same version shape and the same entries as the v
   assert.match(sql, /CREATE TABLE IF NOT EXISTS funnel_entry_counts/);
   assert.doesNotMatch(sql, /DROP TABLE|DELETE FROM|TRUNCATE|UPDATE funnel/i);
 });
+
+test("trial_started and subscription_started are accepted, without an entry", () => {
+  for (const step of ["trial_started", "subscription_started"]) {
+    assert.deepEqual(validateFunnelEvent({ v: 1, step, platform: "ios", lang: "he", app_version: "1.0.22", source: "instagram" }), {
+      ok: true,
+      value: { step, platform: "ios", lang: "he", app_version: "1.0.22", source: "instagram", entry: "" },
+    });
+    const withEntry = validateFunnelEvent({ v: 1, step, entry: "settings" });
+    assert.ok(!withEntry.ok && withEntry.issues.some((i) => i.path === "entry" && i.code === "not_allowed_for_step"), step);
+  }
+});
+
+test("008 accepts every step the validator accepts, and every step 006 and 007 accepted", async () => {
+  const { readFileSync } = await import("node:fs");
+  const read = (name: string) => readFileSync(new URL("../../../db/migrations/" + name, import.meta.url), "utf8");
+  const stepsIn = (sql: string) => {
+    const m = sql.match(/step IN \(([\s\S]*?)\)/);
+    assert.ok(m, "CHECK list not found");
+    return new Set(Array.from(m![1].matchAll(/'([a-z_]+)'/g), (x) => x[1]));
+  };
+  const m008 = stepsIn(read("008_funnel_money_steps.sql"));
+  for (const step of FUNNEL_STEPS) assert.ok(m008.has(step), step);
+  for (const step of Array.from(stepsIn(read("006_funnel_review_requested.sql")))) assert.ok(m008.has(step), "006: " + step);
+  // 007 lives on PR #87 (not merged); its list is copied here so 008 stays a superset of it.
+  for (const step of ["free_reminder_shown", "trial_offer_shown", "trial_offer_accepted", "trial_offer_dismissed"]) assert.ok(m008.has(step), "007: " + step);
+  assert.match(read("008_funnel_money_steps.sql"), /DROP CONSTRAINT IF EXISTS funnel_counts_step_check/);
+});

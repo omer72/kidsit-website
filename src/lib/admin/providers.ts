@@ -14,6 +14,8 @@ export type ProviderData = {
   tables: Table[];
   note?: string;
   link?: { href: string; label: string };
+  /** Raw 28-day counts by key, for cross-source checks on the page (the funnel's step counts). Not rendered. */
+  counts?: Record<string, number>;
 };
 export type ProviderResult =
   | { state: "not_connected"; missing: string[]; note?: string }

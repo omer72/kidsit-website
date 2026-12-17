@@ -4,7 +4,7 @@ import { FUNNEL_ENTRIES, FUNNEL_STEPS, type FunnelEntry, type FunnelStep } from 
 import { loadFunnelEntryRows, loadFunnelRows, type FunnelEntryRow, type FunnelRow } from "@/lib/funnel/db";
 import { ConfigError } from "./google-auth";
 import { localeOf, tr, type Lang } from "./lang";
-import type { ProviderData, StatsProvider } from "./providers";
+import type { ProviderData, StatsProvider, Table } from "./providers";
 
 export const FUNNEL_STEP_LABELS: Record<FunnelStep, string> = {
   onboarding_done: "סיימו את מסכי הפתיחה",
@@ -14,7 +14,9 @@ export const FUNNEL_STEP_LABELS: Record<FunnelStep, string> = {
   moment_rated: "דירגו תשובה",
   paywall_shown: "ראו את מסך המנוי",
   paywall_dismissed: "סגרו את מסך המנוי",
-  purchase: "התחילו ניסיון או מנוי",
+  purchase: "התחילו ניסיון או מנוי (גרסה 1.0.21 ומטה)",
+  trial_started: "התחילו ניסיון",
+  subscription_started: "התחילו מנוי בתשלום",
   review_requested: "התבקשו לדרג באפליקציה",
 };
 
@@ -32,7 +34,9 @@ export const FUNNEL_STEP_LABELS_EN: Record<FunnelStep, string> = {
   moment_rated: "Rated an answer",
   paywall_shown: "Saw the paywall",
   paywall_dismissed: "Dismissed the paywall",
-  purchase: "Started a trial or subscription",
+  purchase: "Started a trial or subscription (app 1.0.21 and older)",
+  trial_started: "Started a trial",
+  subscription_started: "Started a paid subscription",
   review_requested: "Asked for an in-app rating",
 };
 
@@ -206,7 +210,7 @@ export function buildFunnelData(rows: FunnelRow[], now = new Date(), entryRows: 
       source,
       started: steps.get("onboarding_done") ?? 0,
       answered: steps.get("answer_received") ?? 0,
-      purchased: steps.get("purchase") ?? 0,
+      purchased: (steps.get("purchase") ?? 0) + (steps.get("trial_started") ?? 0) + (steps.get("subscription_started") ?? 0),
     }))
     .filter((s) => s.started || s.answered || s.purchased)
     .sort((a, b) => b.started - a.started || b.answered - a.answered || a.source.localeCompare(b.source))
@@ -219,8 +223,11 @@ export function buildFunnelData(rows: FunnelRow[], now = new Date(), entryRows: 
       { label: L.onboarding_done, value: int(base) },
       { label: L.answer_received, value: int(count("answer_received")) },
       { label: L.paywall_shown, value: int(count("paywall_shown")) },
+      { label: L.trial_started, value: int(count("trial_started")) },
+      { label: L.subscription_started, value: int(count("subscription_started")) },
       { label: L.purchase, value: int(count("purchase")) },
     ],
+    counts: Object.fromEntries(FUNNEL_STEPS.map((s) => [s, count(s)])),
     tables: [
       {
         title: tr(lang, "משפך לפי שלב", "Funnel by step"),
@@ -243,7 +250,7 @@ export function buildFunnelData(rows: FunnelRow[], now = new Date(), entryRows: 
       versionFunnelTable(rows, lang),
       {
         title: tr(lang, "לפי מקור התקנה (Android)", "By install source (Android)"),
-        columns: [tr(lang, "מקור", "Source"), L.onboarding_done, L.answer_received, L.purchase],
+        columns: [tr(lang, "מקור", "Source"), L.onboarding_done, L.answer_received, tr(lang, "התחילו ניסיון או מנוי", "Started a trial or subscription")],
         rows: sources.map((s) => [s.source || tr(lang, "(לא ידוע)", "(unknown)"), int(s.started), int(s.answered), int(s.purchased)]),
         ltrFirstColumn: true,
         empty: tr(lang, "עדיין אין נתונים.", "No data yet."),
@@ -253,9 +260,34 @@ export function buildFunnelData(rows: FunnelRow[], now = new Date(), entryRows: 
     ],
     note: tr(
       lang,
-      "כל שלב נספר פעם אחת לכל התקנה, בלי מזהה משתמש או מכשיר. התקנות שסיימו את מסכי הפתיחה בגרסה קודמת של האפליקציה אינן נספרות. מקור ההתקנה מגיע מ-Google Play בלבד; ב-iOS הוא לא ידוע.",
-      "Each step is counted once per install, with no user or device ID. Installs that finished onboarding in an earlier version of the app are not counted. The install source comes from Google Play only; on iOS it is unknown.",
+      "כל שלב נספר פעם אחת לכל התקנה, בלי מזהה משתמש או מכשיר; התחלת ניסיון ומנוי נספרות פעם אחת לכל ניסיון או מנוי שהתחיל (מגרסה 1.0.22), כולל קוד הטבה ורכישה מחוץ לאפליקציה, בלי שחזור רכישות ובלי רכישות בדיקה (sandbox). התקנות שסיימו את מסכי הפתיחה בגרסה קודמת של האפליקציה נספרות רק בהתחלת ניסיון או מנוי. מקור ההתקנה מגיע מ-Google Play ומקישורי kidsit.ai שנפתחו באפליקציה; ב-iOS הוא לרוב לא ידוע.",
+      "Each step is counted once per install, with no user or device ID. Trial and subscription starts are counted once per started trial or subscription (app 1.0.22+), including offer codes and purchases made outside the app, and excluding restores and sandbox (test) purchases. Installs that finished onboarding in an earlier app version count only trial and subscription starts. The install source comes from Google Play and from kidsit.ai links opened in the app; on iOS it is usually unknown.",
     ),
+  };
+}
+
+/** Funnel money steps next to RevenueCat's own count for the same 28 UTC days. RevenueCat's "Active trials" in the
+ *  overview is a current total (it includes offer-code periods that began months ago), so it is not compared here:
+ *  only starts are. A null side means that source is not connected or failed. */
+export function funnelVsRevenueCatTable(counts: Partial<Record<FunnelStep, number>> | null, rcNewTrials: number | null, lang: Lang = "he"): Table {
+  const int = intFor(lang);
+  const L = stepLabels(lang);
+  const show = (n: number | null | undefined) => (typeof n === "number" && Number.isFinite(n) ? int(n) : "—");
+  const trials = counts ? counts.trial_started ?? 0 : null;
+  const rows: string[][] = [
+    [tr(lang, "ניסיונות חדשים · RevenueCat", "New trials · RevenueCat"), show(rcNewTrials)],
+    [`${L.trial_started} · ${tr(lang, "משפך", "funnel")}`, show(trials)],
+    [`${L.subscription_started} · ${tr(lang, "משפך", "funnel")}`, show(counts ? counts.subscription_started ?? 0 : null)],
+    [`${L.purchase} · ${tr(lang, "משפך", "funnel")}`, show(counts ? counts.purchase ?? 0 : null)],
+  ];
+  if (typeof rcNewTrials === "number" && typeof trials === "number") {
+    rows.push([tr(lang, "פער (RevenueCat פחות משפך)", "Gap (RevenueCat minus funnel)"), show(rcNewTrials - trials)]);
+  }
+  return {
+    title: tr(lang, "משפך מול RevenueCat · התחלות ניסיון, 28 יום", "Funnel vs RevenueCat · trial starts, 28 days"),
+    columns: [tr(lang, "מדד", "Measure"), tr(lang, "28 ימים (UTC)", "28 days (UTC)")],
+    rows,
+    empty: tr(lang, "עדיין אין נתונים.", "No data yet."),
   };
 }
 
