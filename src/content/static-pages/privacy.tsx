@@ -23,7 +23,7 @@ export const DESCRIPTION: Record<Lang, string> = {
 export const DOCS: Record<Lang, LegalDoc> = {
   en: {
     title: "Privacy Policy",
-    updated: "November 26, 2026",
+    updated: "December 17, 2026",
     intro: `Kidsit AI ("the app") is committed to protecting your privacy and the privacy of your children. This policy explains how we collect, use, and protect your information.`,
     sections: [
       {
@@ -50,7 +50,7 @@ export const DOCS: Record<Lang, LegalDoc> = {
             <ul className="mt-3 list-disc space-y-2 ps-5">
               <li>OpenAI: gpt-6-luna writes guidance and gpt-transcribe transcribes voice, as described above. OpenAI&apos;s privacy policy applies to that processing.</li>
               <li>Netlify: hosts the guidance and transcription functions. Those requests pass through Netlify. Netlify&apos;s logs can include an IP address. Anonymous insights are not sent to Netlify, and we do not copy that IP into the insights database.</li>
-              <li>RevenueCat: checks whether a subscription is active. The app sends RevenueCat an app user id, and the Netlify function can send that same id when it checks the entitlement. It also holds the Android install source and the free-answers counter described under “App usage counts, install source and free answers”. Apple or Google bills you. We never see your card number.</li>
+              <li>RevenueCat: checks whether a subscription is active. The app sends RevenueCat an app user id, and the Netlify function can send that same id when it checks the entitlement. It also holds the install source (iOS and Android) and the free-answers counter described under “App usage counts, install source and free answers”. Apple or Google bills you. We never see your card number.</li>
               <li>Insert Affiliate: if you open the app from an affiliate link, an affiliate identifier is stored on the RevenueCat subscriber. It is not sent with anonymous insights.</li>
               <li>Vercel: hosts this website (kidsit.ai) and the endpoints for anonymous insights, funnel counts, and blog comments. Vercel request logs include IP addresses for the retention period of the plan. We do not copy the IP address or the request body into our database.</li>
               <li>Neon: Postgres, connected to our Vercel project, stores anonymous insight submissions you choose to send, the daily funnel counters, and blog comments. See “Weekly digest and anonymous insights”, “App usage counts, install source and free answers”, and “Blog comments”.</li>
@@ -129,8 +129,8 @@ export const DOCS: Record<Lang, LegalDoc> = {
               moment, and seeing or closing the subscription screen. Each of these steps is sent once per install.
               Starting a trial or a subscription (including with an offer code, or from the App Store or Google Play) is
               sent once for each trial or subscription that starts, and restoring a purchase is not counted. A report contains only the step name, whether the device is iOS or Android, the app language, the
-              app version (for example 1.0.14), for the step of seeing the subscription screen which part of the app opened it (after the first moment, at the free-answer limit, when adding a child, or from settings), and, on Android, the install source (the utm_source value from the Google
-              Play link, if there was one). It contains no user, device, install, or RevenueCat identifier, no child
+              app version (for example 1.0.14), for the step of seeing the subscription screen which part of the app opened it (after the first moment, at the free-answer limit, when adding a child, or from settings), and the install source, if there was one (the utm_source value: on Android from the Google
+              Play link or a kidsit.ai link, and on iOS from a kidsit.ai link). It contains no user, device, install, or RevenueCat identifier, no child
               data, no story text, and no cookies. The server adds the day (UTC) and keeps only a daily counter for each
               combination; it does not keep a row per report. The counters are stored in Neon Postgres through Vercel.
               Vercel request logs include IP addresses for the plan&apos;s retention period, and we do not write the IP
@@ -138,7 +138,7 @@ export const DOCS: Record<Lang, LegalDoc> = {
               linked to you.
             </p>
             <p className="mt-2">
-              Android install source. If you install the Android app from a Google Play link that carries campaign
+              Install source (iOS and Android). If you install the Android app from a Google Play link that carries campaign
               parameters (for example, from this website), Google Play gives the app those parameters once after
               installation. The app keeps only the utm_source, utm_medium, utm_campaign, and utm_content values and
               drops any ad click IDs. It stores them on your device and on your RevenueCat subscriber (as media source,
@@ -318,7 +318,7 @@ export const DOCS: Record<Lang, LegalDoc> = {
   },
   he: {
     title: "מדיניות פרטיות",
-    updated: "26 בנובמבר 2026",
+    updated: "17 בדצמבר 2026",
     intro: `Kidsit AI‏ ("האפליקציה") מחויבת להגנה על פרטיותכם ועל פרטיות ילדיכם. מדיניות זו מסבירה כיצד אנו אוספים מידע, משתמשים בו ומגנים עליו.`,
     sections: [
       {
@@ -345,7 +345,7 @@ export const DOCS: Record<Lang, LegalDoc> = {
             <ul className="mt-3 list-disc space-y-2 ps-5">
               <li>OpenAI: ‏gpt-6-luna כותב את ההדרכה, ו-gpt-transcribe מתמלל קול, כמתואר לעיל. מדיניות הפרטיות של OpenAI חלה על העיבוד הזה.</li>
               <li>Netlify: מארח את פונקציות ההדרכה והתמלול. הבקשות האלה עוברות דרך Netlify. בלוגים של Netlify עשויה להופיע כתובת IP. תובנות אנונימיות אינן נשלחות ל-Netlify, ואיננו מעתיקים את כתובת ה-IP הזו למסד התובנות.</li>
-              <li>RevenueCat: בודק אם מנוי פעיל. האפליקציה שולחת ל-RevenueCat מזהה משתמש של האפליקציה, ופונקציית Netlify יכולה לשלוח את אותו מזהה כשהיא בודקת זכאות. אצלו נשמרים גם מקור ההתקנה ב-Android ומונה תשובות החינם, כמתואר בסעיף „ספירות שימוש, מקור ההתקנה ותשובות חינם”. Apple או Google מחייבות אתכם. איננו רואים את מספר כרטיס האשראי.</li>
+              <li>RevenueCat: בודק אם מנוי פעיל. האפליקציה שולחת ל-RevenueCat מזהה משתמש של האפליקציה, ופונקציית Netlify יכולה לשלוח את אותו מזהה כשהיא בודקת זכאות. אצלו נשמרים גם מקור ההתקנה (iOS ו-Android) ומונה תשובות החינם, כמתואר בסעיף „ספירות שימוש, מקור ההתקנה ותשובות חינם”. Apple או Google מחייבות אתכם. איננו רואים את מספר כרטיס האשראי.</li>
               <li>Insert Affiliate: אם פתחתם את האפליקציה מקישור שותפים, מזהה שותף נשמר אצל המנוי ב-RevenueCat. הוא אינו נשלח עם תובנות אנונימיות.</li>
               <li>Vercel: מארח את האתר הזה (kidsit.ai) ואת נקודות הקצה של התובנות האנונימיות, של ספירות המשפך ושל תגובות הבלוג. בלוגי הבקשות של Vercel מופיעות כתובות IP, למשך השמירה של התוכנית. איננו מעתיקים את כתובת ה-IP או את גוף הבקשה למסד שלנו.</li>
               <li>Neon: ‏Postgres, המחובר לפרויקט Vercel שלנו, שומר שליחות של תובנות אנונימיות שאתם בוחרים לשלוח, את מוני המשפך היומיים ואת תגובות הבלוג. ראו „סיכום שבועי ותובנות אנונימיות”, „ספירות שימוש, מקור ההתקנה ותשובות חינם” ו„תגובות בבלוג”.</li>
@@ -419,15 +419,15 @@ export const DOCS: Record<Lang, LegalDoc> = {
               האפליקציה, הוספת ילד ראשון, שליחת רגע ראשון, קבלת תשובה ראשונה, דירוג רגע, והצגה או סגירה של מסך המנוי.
               כל אחד מהשלבים האלה נשלח פעם אחת לכל התקנה. התחלת ניסיון או מנוי (כולל בקוד הטבה, או מתוך ה-App Store או
               Google Play) נשלחת פעם אחת לכל ניסיון או מנוי שמתחיל, ושחזור רכישה אינו נספר. הדיווח כולל רק את שם השלב, אם המכשיר הוא iOS או Android, את
-              שפת האפליקציה, את גרסת האפליקציה (למשל 1.0.14), בשלב הצגת מסך המנוי גם מאיזה חלק באפליקציה הוא נפתח (אחרי הרגע הראשון, בסוף התשובות בחינם, בהוספת ילד או מההגדרות), וב-Android גם את מקור ההתקנה (ערך utm_source
-              מהקישור ל-Google Play, אם היה כזה). הוא אינו כולל מזהה משתמש, מכשיר, התקנה או RevenueCat, מידע על ילדים,
+              שפת האפליקציה, את גרסת האפליקציה (למשל 1.0.14), בשלב הצגת מסך המנוי גם מאיזה חלק באפליקציה הוא נפתח (אחרי הרגע הראשון, בסוף התשובות בחינם, בהוספת ילד או מההגדרות), וגם את מקור ההתקנה, אם היה כזה (ערך utm_source: ב-Android מהקישור ל-Google Play
+              או מקישור ל-kidsit.ai, וב-iOS מקישור ל-kidsit.ai). הוא אינו כולל מזהה משתמש, מכשיר, התקנה או RevenueCat, מידע על ילדים,
               טקסט של סיפור או עוגיות. השרת מוסיף את היום (UTC) ושומר רק מונה יומי לכל צירוף; הוא לא שומר רשומה לכל
               דיווח. המונים נשמרים ב-Neon Postgres דרך Vercel. בלוגי הבקשות של Vercel מופיעות כתובות IP, לפי משך השמירה
               של התוכנית, ואיננו כותבים את כתובת ה-IP למסד. אין באפליקציה הגדרה לכבות את הספירות האלה, והן אינן
               מקושרות אליכם.
             </p>
             <p className="mt-2">
-              מקור ההתקנה ב-Android. אם התקנתם את אפליקציית Android מקישור ל-Google Play שכולל פרמטרי קמפיין (למשל מהאתר
+              מקור ההתקנה (iOS ו-Android). אם התקנתם את אפליקציית Android מקישור ל-Google Play שכולל פרמטרי קמפיין (למשל מהאתר
               הזה), Google Play מעביר את הפרמטרים האלה לאפליקציה פעם אחת אחרי ההתקנה. האפליקציה שומרת רק את הערכים
               utm_source,‏ utm_medium,‏ utm_campaign ו-utm_content, ומשמיטה מזהי לחיצה של מודעות. היא שומרת אותם במכשיר
               שלכם ואצל המנוי שלכם ב-RevenueCat (כמקור מדיה, קבוצת מודעות, קמפיין וקריאייטיב), מקושרים למזהה המשתמש של
