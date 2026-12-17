@@ -153,7 +153,7 @@ Where to turn:
 
 ## Try it next time
 
-Next time the threat is on your lips, open Kidsit and say what's happening. In about 10 seconds you get a calm swap for the moment. Your first 3 guidance answers are free, with no account and no limit on the number of children. After that, new guidance needs Premium. [App Store](https://apps.apple.com/us/app/parent-coach-ai-kidsit/id6769443099) · [Google Play](https://play.google.com/store/apps/details?id=ai.kidsit.app) · [Kidsit in English](https://kidsit.ai/en).
+Next time the threat is on your lips, open Kidsit and say what's happening. In about 10 seconds you get a calm swap for the moment. Your first 3 guidance answers are free, no account needed. After that, new guidance requires Premium. [App Store](https://apps.apple.com/us/app/parent-coach-ai-kidsit/id6769443099) · [Google Play](https://play.google.com/store/apps/details?id=ai.kidsit.app) · [Kidsit in English](https://kidsit.ai/en).
 
 ---
 

@@ -47,7 +47,7 @@ const en = {
   },
   inShort: {
     heading: "Kidsit AI in short",
-    body: "Kidsit AI is an app that gives parents calm, practical guidance for the hard moments of the day. Hold the mic, tell the app what just happened, and get a short plan with words you can say right now. It works on iPhone and Android. The first 3 guidance answers are free, with no account and no limit on the number of children; after that, a new answer needs Premium. This site is in English and Hebrew. Kidsit AI is not therapy, not medical or psychological advice, and not a substitute for a human parent coach or a licensed professional.",
+    body: "Kidsit AI is an app that gives parents calm, practical guidance for the hard moments of the day. Hold the mic, tell the app what just happened, and get a short plan with words you can say right now. It works on iPhone and Android. The first 3 guidance answers are free, with no account; after that, a new answer needs Premium. This site is in English and Hebrew. Kidsit AI is not therapy, not medical or psychological advice, and not a substitute for a human parent coach or a licensed professional.",
   },
   hero: {
     h1a: "Calm help for the",
@@ -161,7 +161,7 @@ const en = {
   },
   pricing: {
     heading: "Your first 3 guidance answers are free.",
-    sub: "No account, no limit on the number of children. After your first 3 answers, new guidance needs Premium. Cancel anytime from your App Store or Google Play subscriptions.",
+    sub: "No account needed. After your first 3 answers, new guidance needs Premium. Cancel anytime from your App Store or Google Play subscriptions.",
     toggleLabel: "Billing period",
     yearlyNote: "That’s $5.00/month, billed yearly.",
     monthlyNote: "Billed monthly.",
@@ -175,7 +175,7 @@ const en = {
       name: "Try it",
       desc: "For getting to know the coach.",
       price: "3 guidance answers free",
-      cadence: "no account, no limit on children",
+      cadence: "no account needed",
       features: ["Profile for every child", "Voice or typed moments", "Then new guidance needs Premium"],
     },
     premium: {
@@ -211,7 +211,7 @@ const en = {
       },
       {
         q: "What can I do for free?",
-        a: "Your first 3 guidance answers are free, with no account and no limit on the number of children. After that, new guidance needs Premium. If you have a subscription, cancel anytime through your App Store or Google Play subscriptions. On iPhone: Settings → [your name] → Subscriptions. On Android: Google Play → Profile → Payments & subscriptions → Subscriptions.",
+        a: "Your first 3 guidance answers are free, no account needed. After that, new guidance requires Premium. If you have a subscription, cancel anytime through your App Store or Google Play subscriptions. On iPhone: Settings → [your name] → Subscriptions. On Android: Google Play → Profile → Payments & subscriptions → Subscriptions.",
       },
       {
         q: "Is it on Android?",
@@ -279,7 +279,7 @@ const he: Dict = {
   },
   inShort: {
     heading: "Kidsit AI בקצרה",
-    body: "Kidsit AI היא אפליקציה שנותנת להורים הדרכה רגועה ומעשית לרגעים הקשים של היום. מחזיקים את המיקרופון, מספרים לאפליקציה מה קרה הרגע, ומקבלים תוכנית קצרה עם משפטים שאפשר להגיד כבר עכשיו. היא פועלת באייפון ובאנדרואיד. שלוש תשובות ההדרכה הראשונות ניתנות בחינם, בלי חשבון ובלי הגבלת מספר ילדים; אחרי זה, תשובה חדשה דורשת Premium. האתר בעברית ובאנגלית. Kidsit AI אינה תחליף לייעוץ מקצועי, רפואי או פסיכולוגי, והיא לא טיפול ולא ליווי הורים אישי.",
+    body: "Kidsit AI היא אפליקציה שנותנת להורים הדרכה רגועה ומעשית לרגעים הקשים של היום. מחזיקים את המיקרופון, מספרים לאפליקציה מה קרה הרגע, ומקבלים תוכנית קצרה עם משפטים שאפשר להגיד כבר עכשיו. היא פועלת באייפון ובאנדרואיד. שלוש תשובות ההדרכה הראשונות ניתנות בחינם, בלי חשבון; אחרי זה, תשובה חדשה דורשת Premium. האתר בעברית ובאנגלית. Kidsit AI אינה תחליף לייעוץ מקצועי, רפואי או פסיכולוגי, והיא לא טיפול ולא ליווי הורים אישי.",
   },
   hero: {
     h1a: "עזרה רגועה לרגעים",
@@ -392,7 +392,7 @@ const he: Dict = {
   },
   pricing: {
     heading: "3 תשובות ההדרכה הראשונות בחינם.",
-    sub: "בלי חשבון, בלי הגבלת מספר ילדים. אחרי 3 התשובות הראשונות, הדרכה חדשה דורשת Premium. אפשר לבטל בכל רגע דרך המנויים ב-App Store או ב-Google Play.",
+    sub: "בלי הרשמה. אחרי 3 התשובות הראשונות, הדרכה חדשה דורשת Premium. אפשר לבטל בכל רגע דרך המנויים ב-App Store או ב-Google Play.",
     toggleLabel: "תקופת חיוב",
     yearlyNote: "חיוב שנתי.",
     monthlyNote: "חיוב חודשי.",
@@ -406,8 +406,8 @@ const he: Dict = {
       name: "לנסות",
       desc: "בשביל להכיר את המאמן.",
       price: "3 תשובות בחינם",
-      cadence: "בלי חשבון, בלי הגבלת ילדים",
-      features: ["פרופיל לכל ילד, בלי הגבלה", "רגעים בקול או בהקלדה", "אחר כך, הדרכה חדשה דורשת Premium"],
+      cadence: "בלי הרשמה",
+      features: ["פרופיל לכל ילד", "רגעים בקול או בהקלדה", "אחר כך, הדרכה חדשה דורשת Premium"],
     },
     premium: {
       name: "פרימיום",
@@ -446,7 +446,7 @@ const he: Dict = {
       },
       {
         q: "מה אפשר לעשות בחינם?",
-        a: "שלוש תשובות ההדרכה הראשונות ניתנות בחינם, בלי חשבון ובלי הגבלת מספר ילדים. אחרי זה, הדרכה חדשה דורשת Premium. ביטול בכל רגע. באייפון: הגדרות ← [השם שלכם] ← מנויים. באנדרואיד: Google Play ← פרופיל ← תשלומים ומנויים ← מנויים.",
+        a: "3 תשובות ההדרכה הראשונות בחינם, בלי הרשמה. אחר כך, הדרכה חדשה דורשת Premium. ביטול בכל רגע. באייפון: הגדרות ← [השם שלכם] ← מנויים. באנדרואיד: Google Play ← פרופיל ← תשלומים ומנויים ← מנויים.",
       },
       {
         q: "יש גרסה לאנדרואיד?",

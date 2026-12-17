@@ -133,7 +133,7 @@ It's worth getting support if hitting or blow-ups keep hurting someone, scare yo
 
 ## Try it next time
 
-Next time you're not sure whether to send them to their room or stay close, open Kidsit and say what's happening. In about 10 seconds you get a calm plan with words you can use. Your first child is free, and saving moments doesn't need a subscription.
+Next time you're not sure whether to send them to their room or stay close, open Kidsit and say what's happening. In about 10 seconds you get a calm plan with words you can use. Your first 3 guidance answers are free, no account needed. After that, new guidance requires Premium.
 
 [App Store](https://apps.apple.com/us/app/parent-coach-ai-kidsit/id6769443099) · [Google Play](https://play.google.com/store/apps/details?id=ai.kidsit.app)
 

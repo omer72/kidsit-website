@@ -209,7 +209,7 @@ age_range: 2-6
 
 ## בפעם הבאה
 
-בדרך למסיבה או לארוחת חג? אם רגע המתנות נהיה מתוח, פתחו את Kidsit וספרו מה קורה. תוך כ־10 שניות תקבלו מילים רגועות להגיד לילד ולאורחים. נסו את שלוש תשובות ההדרכה הראשונות בחינם ב-Kidsit, בלי חשבון ובלי הגבלת מספר ילדים. אחרי זה, הדרכה חדשה דורשת Premium. [App Store](https://apps.apple.com/us/app/parent-coach-ai-kidsit/id6769443099) · [Google Play](https://play.google.com/store/apps/details?id=ai.kidsit.app) · [לאתר בעברית](https://kidsit.ai/he).
+בדרך למסיבה או לארוחת חג? אם רגע המתנות נהיה מתוח, פתחו את Kidsit וספרו מה קורה. תוך כ־10 שניות תקבלו מילים רגועות להגיד לילד ולאורחים. נסו את Kidsit: 3 תשובות ההדרכה הראשונות בחינם, בלי הרשמה. אחר כך, הדרכה חדשה דורשת Premium. [App Store](https://apps.apple.com/us/app/parent-coach-ai-kidsit/id6769443099) · [Google Play](https://play.google.com/store/apps/details?id=ai.kidsit.app) · [לאתר בעברית](https://kidsit.ai/he).
 
 ---
 
