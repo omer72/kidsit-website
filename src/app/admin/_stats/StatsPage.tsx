@@ -2,10 +2,11 @@ import { createHash } from "node:crypto";
 import { cookies } from "next/headers";
 import { unstable_cache } from "next/cache";
 import { configuredSecret, SESSION_COOKIE, verifySessionToken } from "@/lib/admin/auth";
-import { allSectionsFailed, loadRevenueCat, resolveConfig, type DailyPoint, type RevenueCatStats, type Section, type SegmentTotal } from "@/lib/admin/revenuecat";
+import { allSectionsFailed, loadRevenueCat, newTrialsTotal, resolveConfig, type DailyPoint, type RevenueCatStats, type Section, type SegmentTotal } from "@/lib/admin/revenuecat";
 import { loadMeta, metaAnyFailed, metaFingerprint, resolveMetaConfig, type MetaStats } from "@/lib/admin/meta";
 import { STATS_PROVIDERS, providerById, providerTitle, runProvider, type ProviderData, type ProviderResult, type Table } from "@/lib/admin/providers";
 import { fmtInt, localeOf, statsPath, tr, type Lang } from "@/lib/admin/lang";
+import { funnelVsRevenueCatTable } from "@/lib/admin/funnel";
 import { login, logout } from "./actions";
 
 // The stats page body, shared by /admin/stats (lang "he", RTL) and /admin/stats/en (lang "en", LTR). The route files
@@ -123,7 +124,7 @@ const fmtDay = (d: string, lang: Lang) => (lang === "en" ? `${d.slice(5, 7)}/${d
 const ISRAEL_TIME = (lang: Lang) => tr(lang, "שעון ישראל", "Israel time");
 
 const OVERVIEW_LABELS: Record<string, [string, string]> = {
-  active_trials: ["ניסיונות פעילים", "Active trials"],
+  active_trials: ["ניסיונות פעילים כרגע (כולל קודי הטבה)", "Active trials now (incl. offer codes)"],
   active_subscriptions: ["מנויים פעילים", "Active subscriptions"],
   mrr: ["MRR (הכנסה חודשית חוזרת)", "MRR (monthly recurring revenue)"],
   revenue: ["הכנסות, 28 ימים", "Revenue, 28 days"],
@@ -507,6 +508,8 @@ export async function StatsPage({ lang, searchParams }: { lang: Lang; searchPara
     getMeta(lang),
   ]);
   const updated = rc.state === "ok" ? rc.fetchedAt : new Date().toISOString();
+  const funnelResult = providers[STATS_PROVIDERS.findIndex((p) => p.id === "funnel")];
+  const reconcile = funnelVsRevenueCatTable(funnelResult?.state === "ok" ? funnelResult.counts ?? null : null, newTrialsTotal(rc), lang);
 
   return (
     <Shell lang={lang}>
@@ -523,6 +526,16 @@ export async function StatsPage({ lang, searchParams }: { lang: Lang; searchPara
         </form>
       </div>
       <RevenueCatView rc={rc} lang={lang} />
+      <Card title={reconcile.title}>
+        <DataTable t={reconcile} lang={lang} />
+        <Muted>
+          {tr(
+            lang,
+            "אותם 28 ימי UTC בשני הצדדים. RevenueCat סופר כל ניסיון בחנות (בלי sandbox); המשפך סופר רק מגרסת אפליקציה 1.0.22 ומעלה. „ניסיונות פעילים כרגע” למעלה הוא מצב נוכחי ולא התחלות, ולכן לא מושווה כאן.",
+            "The same 28 UTC days on both sides. RevenueCat counts every store trial (no sandbox); the funnel counts only from app 1.0.22. “Active trials now” above is a current total, not starts, so it is not compared here.",
+          )}
+        </Muted>
+      </Card>
       <div className="grid gap-4">
         {STATS_PROVIDERS.map((p, i) => (
           <ProviderCard key={p.id} title={providerTitle(p, lang)} r={providers[i]} lang={lang} />

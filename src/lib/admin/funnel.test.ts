@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { FUNNEL_PROVIDER, FUNNEL_STEP_LABELS, buildFunnelData } from "./funnel";
+import { FUNNEL_PROVIDER, FUNNEL_STEP_LABELS, FUNNEL_STEP_LABELS_EN, buildFunnelData, funnelVsRevenueCatTable } from "./funnel";
 import { EXTRA_PROVIDERS, STATS_PROVIDERS, providerById, runProvider } from "./providers";
 
 const NOW = new Date("2026-11-11T12:00:00Z");
@@ -15,8 +15,8 @@ test("no DATABASE_URL → not connected, and the provider is registered first", 
 test("no rows → zeros and dashes, never invented numbers", () => {
   const d = buildFunnelData([], NOW);
   assert.equal(d.fetchedAt, NOW.toISOString());
-  assert.deepEqual(d.totals.map((t) => t.value), ["0", "0", "0", "0"]);
-  assert.equal(d.tables[0].rows.length, 9);
+  assert.deepEqual(d.totals.map((t) => t.value), ["0", "0", "0", "0", "0", "0"]);
+  assert.equal(d.tables[0].rows.length, 11);
   assert.deepEqual(d.tables[0].rows[0], [FUNNEL_STEP_LABELS.onboarding_done, "0", "—", "0", "0"]);
   assert.deepEqual(d.tables[1].rows, []);
   assert.deepEqual(d.tables[2].rows, []);
@@ -40,7 +40,7 @@ test("steps are summed across platforms and sources, with a share of the first s
     ],
     NOW,
   );
-  assert.deepEqual(d.totals.map((t) => t.value), ["40", "20", "0", "2"]);
+  assert.deepEqual(d.totals.map((t) => t.value), ["40", "20", "0", "0", "0", "2"]);
   const byLabel = new Map(d.tables[0].rows.map((r) => [r[0], r.slice(1)]));
   assert.deepEqual(byLabel.get(FUNNEL_STEP_LABELS.onboarding_done), ["40", "100%", "20", "20"]);
   assert.deepEqual(byLabel.get(FUNNEL_STEP_LABELS.answer_received), ["20", "50%", "9", "11"]);
@@ -164,4 +164,45 @@ test("paywall entry by app version: split like the main table, with its own not-
     ["מההגדרות", "0", "6"],
     ["(לא דווח, גרסה ישנה)", "4", "0"],
   ]);
+});
+
+test("money steps: own rows and totals, the source table adds them to purchase, and raw counts are exposed", () => {
+  const d = buildFunnelData(
+    [
+      { step: "onboarding_done", platform: "ios", source: "instagram", app_version: "1.0.22", n: 4 },
+      { step: "trial_started", platform: "ios", source: "instagram", app_version: "1.0.22", n: 2 },
+      { step: "subscription_started", platform: "android", source: "instagram", app_version: "1.0.22", n: 1 },
+      { step: "purchase", platform: "android", source: "instagram", app_version: "1.0.21", n: 1 },
+    ],
+    NOW,
+  );
+  const totals = Object.fromEntries(d.totals.map((t) => [t.label, t.value]));
+  assert.equal(totals[FUNNEL_STEP_LABELS.trial_started], "2");
+  assert.equal(totals[FUNNEL_STEP_LABELS.subscription_started], "1");
+  assert.equal(totals[FUNNEL_STEP_LABELS.purchase], "1");
+  const trialRow = d.tables[0].rows.find((r) => r[0] === FUNNEL_STEP_LABELS.trial_started);
+  assert.deepEqual(trialRow, [FUNNEL_STEP_LABELS.trial_started, "2", "50%", "2", "0"]);
+  assert.deepEqual(d.tables[2].rows, [["instagram", "4", "0", "4"]]);
+  assert.equal(d.counts?.trial_started, 2);
+  assert.equal(d.counts?.onboarding_done, 4);
+});
+
+test("funnel vs RevenueCat: both sides, and the gap", () => {
+  const t = funnelVsRevenueCatTable({ trial_started: 1, subscription_started: 0, purchase: 0 }, 3, "en");
+  assert.deepEqual(t.rows, [
+    ["New trials · RevenueCat", "3"],
+    [FUNNEL_STEP_LABELS_EN.trial_started + " · funnel", "1"],
+    [FUNNEL_STEP_LABELS_EN.subscription_started + " · funnel", "0"],
+    [FUNNEL_STEP_LABELS_EN.purchase + " · funnel", "0"],
+    ["Gap (RevenueCat minus funnel)", "2"],
+  ]);
+});
+
+test("funnel vs RevenueCat: a missing side shows a dash and no gap", () => {
+  const noRc = funnelVsRevenueCatTable({ trial_started: 2 }, null, "en");
+  assert.equal(noRc.rows[0][1], "—");
+  assert.equal(noRc.rows.length, 4);
+  const noFunnel = funnelVsRevenueCatTable(null, 0, "he");
+  assert.deepEqual(noFunnel.rows.slice(1).map((r) => r[1]), ["—", "—", "—"]);
+  assert.equal(noFunnel.rows.length, 4);
 });

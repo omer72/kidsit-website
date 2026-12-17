@@ -1,4 +1,6 @@
-// Closed list of funnel steps, in funnel order. The app reports each one once per install.
+// Closed list of funnel steps, in funnel order. The app reports each one once per install, except
+// trial_started / subscription_started, which it reports once per started trial or subscription
+// (app 1.0.22+, from RevenueCat entitlements). "purchase" is what app 1.0.21 and older send instead.
 export const FUNNEL_STEPS = [
   "onboarding_done",
   "child_added",
@@ -8,6 +10,8 @@ export const FUNNEL_STEPS = [
   "paywall_shown",
   "paywall_dismissed",
   "purchase",
+  "trial_started",
+  "subscription_started",
   "review_requested",
 ] as const;
 

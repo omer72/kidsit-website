@@ -173,6 +173,13 @@ export async function loadRevenueCat(
   };
 }
 
+/** New trials over the loaded 28 UTC days (the same window as the funnel), including today's partial day.
+ *  null when RevenueCat is not connected or the trials chart failed. */
+export function newTrialsTotal(rc: RevenueCatStats): number | null {
+  if (rc.state !== "ok" || !rc.dailyNewTrials.ok) return null;
+  return rc.dailyNewTrials.data.reduce((sum, p) => sum + p.value, 0);
+}
+
 const SECTION_KEYS = [
   "overview",
   "dailyNewCustomers",

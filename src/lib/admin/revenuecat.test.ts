@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { allSectionsFailed, DEFAULT_PROJECT_ID, loadRevenueCat, mapDaily, mapOverview, mapSegmentTotals, RC_API } from "./revenuecat";
+import { allSectionsFailed, DEFAULT_PROJECT_ID, loadRevenueCat, mapDaily, mapOverview, mapSegmentTotals, newTrialsTotal, RC_API } from "./revenuecat";
 
 // Fixtures follow the real v2 response shapes (checked read-only against the Kidsit project), with made-up numbers.
 const OVERVIEW = {
@@ -145,4 +145,19 @@ test("allSectionsFailed is true only when every call failed", async () => {
     url.includes("/metrics/overview") ? respond(200, OVERVIEW) : respond(500, {}),
   );
   assert.ok(partial.state === "ok" && !allSectionsFailed(partial));
+});
+
+test("newTrialsTotal sums the 28-day trials chart, partial day included; null when it is missing", () => {
+  const base = {
+    state: "ok" as const, projectId: DEFAULT_PROJECT_ID, fetchedAt: "", currency: null,
+    overview: { ok: true as const, data: [] }, dailyNewCustomers: { ok: true as const, data: [] },
+    customersByPlatform: { ok: true as const, data: [] }, trialsByPlatform: { ok: true as const, data: [] },
+    customersBySource: { ok: true as const, data: [] }, customersByCampaign: { ok: true as const, data: [] },
+  };
+  assert.equal(newTrialsTotal({ ...base, dailyNewTrials: { ok: true, data: [
+    { date: "2026-12-16", value: 1, incomplete: false },
+    { date: "2026-12-17", value: 2, incomplete: true },
+  ] } }), 3);
+  assert.equal(newTrialsTotal({ ...base, dailyNewTrials: { ok: false, error: "x" } }), null);
+  assert.equal(newTrialsTotal({ state: "not_connected", missing: ["REVENUECAT_SECRET_KEY"] }), null);
 });
