@@ -39,10 +39,16 @@ function groupsOf(text: string): Map<string, { allow: string[]; disallow: string
   return groups;
 }
 
-test("robots: * and each AI crawler allow / and repeat the existing disallows; sitemap and schemamap present", async () => {
+test("robots: * and each AI crawler allow / and repeat the existing disallows; sitemap present, no unknown directives", async () => {
   const text = await robotsText();
   assert.match(text, /^Sitemap: https:\/\/kidsit\.ai\/sitemap\.xml$/m);
-  assert.match(text, /^schemamap: https:\/\/kidsit\.ai\/\.well-known\/schema-map\.xml$/m);
+  assert.doesNotMatch(text, /schemamap/i);
+  // Every non-empty, non-comment line is a directive robots.txt parsers know.
+  const known = /^(User-agent|Allow|Disallow|Sitemap):\s*\S/i;
+  for (const line of text.split("\n")) {
+    if (!line.trim() || line.trim().startsWith("#")) continue;
+    assert.match(line, known, "unknown robots.txt directive: " + line);
+  }
   const groups = groupsOf(text);
   assert.ok(groups.has("*"));
   for (const ua of ["*", ...AI_USER_AGENTS]) {
@@ -70,7 +76,7 @@ test("public/llms.txt is present and every kidsit.ai path is a live route", () =
   const root = new URL("../../", import.meta.url);
   const text = readFileSync(new URL("public/llms.txt", root), "utf8");
   const urls = [...text.matchAll(/\((https:\/\/[^)]+)\)/g)].map((m) => m[1]);
-  assert.equal(urls.length, 40);
+  assert.equal(urls.length, 41);
   const internal = urls.filter((u) => u.startsWith("https://kidsit.ai"));
   assert.ok(internal.includes("https://kidsit.ai/en"));
   assert.ok(internal.includes("https://kidsit.ai/he"));
@@ -89,6 +95,7 @@ test("public/llms.txt is present and every kidsit.ai path is a live route", () =
     "/.well-known/ard.json",
     "/.well-known/agent-card.json",
     "/.well-known/mcp/server-card.json",
+    "/.well-known/schema-map.xml",
     "/ask",
     "/auth.md",
   ]);

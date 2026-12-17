@@ -230,10 +230,17 @@ test("smart app banner: built pages carry exactly one tag whose app-argument is 
 
 test("site install banner is Android-only (iOS Safari gets Apple's Smart App Banner, never two top banners)", () => {
   const src = read("src/components/android-install-banner.tsx");
-  assert.match(src, /setShow\(\/Android\/i\.test\(navigator\.userAgent\) && !closed\)/);
-  assert.equal((src.match(/navigator\.userAgent/g) ?? []).length, 1); // the one Android test above is the only UA branch
+  const layout = read("src/app/[lang]/layout.tsx");
+  const css = read("src/app/globals.css");
+  // The Android check moved to a parser-blocking head script that flags html.android-banner before first paint.
+  assert.match(layout, /<script id="android-banner"[^>]*\/Android\/i\.test\(navigator\.userAgent\)[^>]*kidsit-android-banner-closed/);
+  assert.equal((src.match(/navigator\.userAgent/g) ?? []).length, 0);
+  assert.equal((layout.match(/navigator\.userAgent/g) ?? []).length, 1); // the one Android test is the only UA branch
   assert.equal(/Android/i.test(UA.iphoneSafari), false);
   assert.equal(/Android/i.test(UA.iphoneChrome), false);
-  // it still renders nothing on the server, so a Smart-App-Banner page has no banner-shaped markup before hydration
-  assert.match(src, /useState\(false\)/);
+  // The banner is server-rendered (no late insertion, no CLS) but hidden unless html.android-banner is set,
+  // so iPhone pages (Smart App Banner) never show it.
+  assert.match(css, /\.android-install-banner \{\s*display: none;/);
+  assert.match(css, /html\.android-banner \.android-install-banner \{\s*display: flex;/);
+  assert.match(src, /android-install-banner/);
 });

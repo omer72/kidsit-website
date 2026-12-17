@@ -476,3 +476,15 @@ html[lang="en"] .blog-prose a[hreflang="he"]::after {
     margin: 1.5cm;
   }
 }
+
+/* Android install banner: in the server HTML, shown only when the head script marked an Android visitor
+   (html.android-banner) before first paint, so it never pushes content down after load. */
+.android-install-banner {
+  display: none;
+}
+html.android-banner .android-install-banner {
+  display: flex;
+}
+html.android-banner .android-install-banner[hidden] {
+  display: none;
+}

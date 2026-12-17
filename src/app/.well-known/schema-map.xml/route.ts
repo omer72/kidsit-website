@@ -2,7 +2,7 @@ import { NextResponse } from "next/server";
 import { SITE_URL } from "@/lib/agent-facts";
 
 // Schema Map: a sitemap-shaped XML document (per NLWeb's Schema Feeds convention) pointing at
-// one or more Schema Feeds. robots.txt links here via a `schemamap:` directive.
+// one or more Schema Feeds. Linked from llms.txt (robots.txt no longer carries a `schemamap:` line).
 export function GET() {
   const xml =
     `<?xml version="1.0" encoding="UTF-8"?>\n` +
