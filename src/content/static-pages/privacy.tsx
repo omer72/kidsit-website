@@ -126,8 +126,9 @@ export const DOCS: Record<Lang, LegalDoc> = {
             <p>
               Anonymous funnel counts. The app reports when an install reaches certain steps for the first time:
               finishing onboarding, adding a first child, sending a first moment, receiving a first answer, rating a
-              moment, seeing or closing the subscription screen, and buying a subscription. Each step is sent once per
-              install. A report contains only the step name, whether the device is iOS or Android, the app language, the
+              moment, and seeing or closing the subscription screen. Each of these steps is sent once per install.
+              Starting a trial or a subscription (including with an offer code, or from the App Store or Google Play) is
+              sent once for each trial or subscription that starts, and restoring a purchase is not counted. A report contains only the step name, whether the device is iOS or Android, the app language, the
               app version (for example 1.0.14), for the step of seeing the subscription screen which part of the app opened it (after the first moment, at the free-answer limit, when adding a child, or from settings), and, on Android, the install source (the utm_source value from the Google
               Play link, if there was one). It contains no user, device, install, or RevenueCat identifier, no child
               data, no story text, and no cookies. The server adds the day (UTC) and keeps only a daily counter for each
@@ -142,7 +143,12 @@ export const DOCS: Record<Lang, LegalDoc> = {
               installation. The app keeps only the utm_source, utm_medium, utm_campaign, and utm_content values and
               drops any ad click IDs. It stores them on your device and on your RevenueCat subscriber (as media source,
               ad group, campaign, and creative), linked to the RevenueCat app user id, so we can see which channels lead
-              to subscriptions. The App Store has no equivalent, so the iOS app does not do this.
+              to subscriptions. On iOS and Android, if you open the app from a kidsit.ai link that carries campaign
+              parameters, the app keeps the same values and stores them on your RevenueCat subscriber in the same way,
+              and on iOS it also stores the App Store campaign token from the link. The app also stores there which
+              part of the app opened the subscription screen (after the first moment, at the free-answer limit, when
+              adding a child, or from settings), so we can see where trials and subscriptions start. There is still no
+              Kidsit account, and these values are not linked to your name.
             </p>
             <p className="mt-2">
               Free answers counter. Your first 3 guidance answers are free. To count them, our Netlify function stores
@@ -410,8 +416,9 @@ export const DOCS: Record<Lang, LegalDoc> = {
           <>
             <p>
               ספירות משפך אנונימיות. האפליקציה מדווחת כשהתקנה מגיעה בפעם הראשונה לשלבים מסוימים: סיום ההיכרות עם
-              האפליקציה, הוספת ילד ראשון, שליחת רגע ראשון, קבלת תשובה ראשונה, דירוג רגע, הצגה או סגירה של מסך המנוי,
-              ורכישת מנוי. כל שלב נשלח פעם אחת לכל התקנה. הדיווח כולל רק את שם השלב, אם המכשיר הוא iOS או Android, את
+              האפליקציה, הוספת ילד ראשון, שליחת רגע ראשון, קבלת תשובה ראשונה, דירוג רגע, והצגה או סגירה של מסך המנוי.
+              כל אחד מהשלבים האלה נשלח פעם אחת לכל התקנה. התחלת ניסיון או מנוי (כולל בקוד הטבה, או מתוך ה-App Store או
+              Google Play) נשלחת פעם אחת לכל ניסיון או מנוי שמתחיל, ושחזור רכישה אינו נספר. הדיווח כולל רק את שם השלב, אם המכשיר הוא iOS או Android, את
               שפת האפליקציה, את גרסת האפליקציה (למשל 1.0.14), בשלב הצגת מסך המנוי גם מאיזה חלק באפליקציה הוא נפתח (אחרי הרגע הראשון, בסוף התשובות בחינם, בהוספת ילד או מההגדרות), וב-Android גם את מקור ההתקנה (ערך utm_source
               מהקישור ל-Google Play, אם היה כזה). הוא אינו כולל מזהה משתמש, מכשיר, התקנה או RevenueCat, מידע על ילדים,
               טקסט של סיפור או עוגיות. השרת מוסיף את היום (UTC) ושומר רק מונה יומי לכל צירוף; הוא לא שומר רשומה לכל
@@ -424,8 +431,11 @@ export const DOCS: Record<Lang, LegalDoc> = {
               הזה), Google Play מעביר את הפרמטרים האלה לאפליקציה פעם אחת אחרי ההתקנה. האפליקציה שומרת רק את הערכים
               utm_source,‏ utm_medium,‏ utm_campaign ו-utm_content, ומשמיטה מזהי לחיצה של מודעות. היא שומרת אותם במכשיר
               שלכם ואצל המנוי שלכם ב-RevenueCat (כמקור מדיה, קבוצת מודעות, קמפיין וקריאייטיב), מקושרים למזהה המשתמש של
-              האפליקציה ב-RevenueCat, כדי שנוכל לראות אילו ערוצים מביאים מנויים. ב-App Store אין מנגנון מקביל, ולכן
-              אפליקציית iOS לא עושה זאת.
+              האפליקציה ב-RevenueCat, כדי שנוכל לראות אילו ערוצים מביאים מנויים. ב-iOS וב-Android, אם פתחתם את
+              האפליקציה מקישור ל-kidsit.ai שכולל פרמטרי קמפיין, האפליקציה שומרת את אותם ערכים אצל המנוי שלכם
+              ב-RevenueCat באותו אופן, וב-iOS גם את אסימון הקמפיין של ה-App Store מהקישור. האפליקציה שומרת שם גם מאיזה
+              חלק באפליקציה נפתח מסך המנוי (אחרי הרגע הראשון, בסוף התשובות בחינם, בהוספת ילד או מההגדרות), כדי שנוכל
+              לראות מאיפה מתחילים ניסיונות ומנויים. עדיין אין חשבון Kidsit, והערכים האלה אינם מקושרים לשמכם.
             </p>
             <p className="mt-2">
               מונה תשובות החינם. שלוש תשובות ההדרכה הראשונות ניתנות בחינם. כדי לספור אותן, פונקציית Netlify שלנו שומרת מספר אחד,
