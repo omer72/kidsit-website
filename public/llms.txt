@@ -22,6 +22,7 @@ Prices differ by store and country, so check the store listing. Articles are wri
 - [Toddler meltdown when screen time ends](https://kidsit.ai/en/blog/screen-time-meltdown)
 - [Toddler won't hug grandma: what to say](https://kidsit.ai/en/blog/toddler-wont-hug-relatives)
 - [Toddler meltdown opening presents: what to say](https://kidsit.ai/en/blog/toddler-meltdown-opening-presents)
+- [Toddler nightmares every night: what to say](https://kidsit.ai/en/blog/toddler-nightmares)
 
 ## Guides (Hebrew)
 - [מאמן הורות AI: מה זה Kidsit](https://kidsit.ai/he/blog/maan-horut-ai): what an AI parenting tool is, and what Kidsit is
@@ -35,6 +36,7 @@ Prices differ by store and country, so check the store listing. Articles are wri
 - [ריבים בין אחים](https://kidsit.ai/he/blog/rivim-bein-achim)
 - [טיים אאוט או טיים אין לפעוט](https://kidsit.ai/he/blog/tayeem-aut-o-tayeem-ein)
 - [הילד מתפרק בפתיחת מתנות](https://kidsit.ai/he/blog/yeled-mitparek-bematanot)
+- [פעוט מתעורר בלילה מסיוט](https://kidsit.ai/he/blog/siyutim-ba-layla)
 
 ## Policies
 - [Privacy policy](https://kidsit.ai/en/privacy)

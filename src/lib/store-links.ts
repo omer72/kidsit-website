@@ -88,6 +88,8 @@ const SHARED_STORE_CAMPAIGN: Record<string, string> = {
   "instead-of-threats": "instead-of-threats",
   "yeled-mitparek-bematanot": "toddler-meltdown-opening-presents",
   "toddler-meltdown-opening-presents": "toddler-meltdown-opening-presents",
+  "siyutim-ba-layla": "toddler-nightmares",
+  "toddler-nightmares": "toddler-nightmares",
 };
 
 function sharedCampaign(page: string): string | undefined {

@@ -127,6 +127,7 @@ const PAIRS: { he: string; en: string }[] = [
   { he: "tayeem-aut-o-tayeem-ein", en: "time-out-vs-time-in" },
   { he: "bimkom-iyumim", en: "instead-of-threats" },
   { he: "yeled-mitparek-bematanot", en: "toddler-meltdown-opening-presents" },
+  { he: "siyutim-ba-layla", en: "toddler-nightmares" },
 ];
 
 export function blogAlternate(lang: Lang, slug: string): { lang: Lang; slug: string; path: string } | null {
