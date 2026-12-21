@@ -5,6 +5,7 @@ import { BlogAudio } from "@/components/blog-audio";
 import { ArticleCta, splitAtCta } from "@/components/article-cta";
 import { BlogInstallBar } from "@/components/blog-install-bar";
 import { BlogComments } from "@/components/blog-comments";
+import { RelatedArticles } from "@/components/related-articles";
 import { Footer } from "@/components/footer";
 import { Navbar } from "@/components/navbar";
 import { ogFor, postShareImage } from "@/lib/seo";
@@ -155,6 +156,7 @@ export default function BlogPost({ params }: { params: { lang: Lang; slug: strin
             </section>
           ) : null}
         </article>
+        <RelatedArticles lang={lang} slug={post.slug} />
         <BlogComments lang={lang} slug={post.slug} />
       </main>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
