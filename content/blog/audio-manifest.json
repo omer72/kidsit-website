@@ -259,6 +259,16 @@
     "voice": "EXAVITQu4vr4xnSDxMaL",
     "generatedAt": "2026-11-21T20:40:54.543Z"
   },
+  "he/siyutim-ba-layla": {
+    "src": "https://kzkqlmkjzjrtpqmf.public.blob.vercel-storage.com/blog-audio/he/siyutim-ba-layla-3ba9131a.mp3",
+    "duration": 824,
+    "bytes": 6594394,
+    "hash": "3ba9131a0657e90696d43f4767fe2e9f",
+    "provider": "elevenlabs",
+    "model": "eleven_v4",
+    "voice": "EXAVITQu4vr4xnSDxMaL",
+    "generatedAt": "2026-12-21T08:56:01.738Z"
+  },
   "he/tayeem-aut-o-tayeem-ein": {
     "src": "https://kzkqlmkjzjrtpqmf.public.blob.vercel-storage.com/blog-audio/he/tayeem-aut-o-tayeem-ein-3fa08514.mp3",
     "duration": 984,
