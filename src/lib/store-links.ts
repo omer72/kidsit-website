@@ -1,4 +1,9 @@
-import { APP_STORE_PROVIDER_TOKEN as APP_STORE_PROVIDER_TOKEN_CONSTANT, APP_STORE_URL, PLAY_STORE_URL } from "../dictionaries";
+import {
+  APP_STORE_PROVIDER_TOKEN as APP_STORE_PROVIDER_TOKEN_CONSTANT,
+  APP_STORE_URL,
+  APP_STORE_URL_IL,
+  PLAY_STORE_URL,
+} from "../dictionaries";
 import { MAX_VALUE, token, type Touch } from "./attribution";
 
 export const ANDROID_PACKAGE = "ai.kidsit.app";
@@ -22,8 +27,9 @@ export const APP_LINK_ORIGIN = "https://kidsit.ai";
 export type StoreMedium = "blog" | "home";
 export type StoreKind = "apple" | "play";
 /** Where on the page the button sits. ct shortens pricing_free/pricing_premium to "pricing" and drops "article".
- *  banner = the Android install banner and the iOS Smart App Banner, inline = the in-article call to action, qr = the desktop QR code. */
-export type StorePlacement = "hero" | "pricing_free" | "pricing_premium" | "article" | "bar" | "banner" | "inline" | "qr";
+ *  banner = the Android install banner and the iOS Smart App Banner, inline = the in-article call to action, qr = the desktop QR code,
+ *  nav = the header "try it free" button, which goes through the smart link /app. */
+export type StorePlacement = "hero" | "pricing_free" | "pricing_premium" | "article" | "bar" | "banner" | "inline" | "qr" | "nav";
 export type StoreLink = {
   medium: StoreMedium;
   lang: "he" | "en";
@@ -47,6 +53,7 @@ const PL_CT: Record<StorePlacement, string> = {
   banner: "banner",
   inline: "inline",
   qr: "qr",
+  nav: "nav",
 };
 
 /** The fixed provider token from src/dictionaries.ts; only digits are accepted, anything else counts as empty (pt left out). */
@@ -154,11 +161,19 @@ export function playStoreHref(
   return url.toString();
 }
 
+/**
+ * Storefront for clickable App Store links: the Hebrew pages address an Israeli audience, so they open the Israeli
+ * storefront (/il/). English pages keep /us/. JSON-LD, llms.txt and the agent docs keep the clean APP_STORE_URL (/us/).
+ */
+export function appStoreBase(lang: "he" | "en"): string {
+  return lang === "he" ? APP_STORE_URL_IL : APP_STORE_URL;
+}
+
 export function appStoreHref(
   link: StoreLink,
   touch?: Touch | null,
   providerToken: string = resolveProviderToken(),
-  base: string = APP_STORE_URL,
+  base: string = appStoreBase(link.lang),
 ): string {
   const url = new URL(base);
   const q = new URLSearchParams();
@@ -188,7 +203,7 @@ export function storeLinkData(kind: StoreKind, link: StoreLink): Record<string, 
 }
 
 const MEDIUMS: StoreMedium[] = ["blog", "home"];
-const PLACEMENTS: StorePlacement[] = ["hero", "pricing_free", "pricing_premium", "article", "bar", "banner", "inline", "qr"];
+const PLACEMENTS: StorePlacement[] = ["hero", "pricing_free", "pricing_premium", "article", "bar", "banner", "inline", "qr", "nav"];
 
 /** Read the data-* attributes back; null if anything is missing or unknown. */
 export function storeLinkFromData(get: (name: string) => string | null): { kind: StoreKind; link: StoreLink } | null {

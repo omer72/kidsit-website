@@ -1,12 +1,14 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { APP_STORE_PROVIDER_TOKEN, APP_STORE_URL, PLAY_STORE_URL } from "../dictionaries";
+import { APP_STORE_PROVIDER_TOKEN, APP_STORE_URL, APP_STORE_URL_IL, PLAY_STORE_URL } from "../dictionaries";
 import { detectTouch } from "./attribution";
+import { headerCtaHref } from "../components/navbar";
 import {
   APP_STORE_CT_MAX,
   BLOG_INDEX_PAGE,
   HOME_PAGE,
   appStoreHref,
+  appStoreBase,
   campaignToken,
   ctFor,
   defaultCt,
@@ -38,7 +40,8 @@ test("default ct carries lang, page and placement (server-rendered links)", () =
 
 test("App Store default link: fixed pt, ct, mt=8 in App Store Connect order", () => {
   assert.equal(APP_STORE_PROVIDER_TOKEN, "128661105");
-  assert.equal(storeHref("apple", hero), `${APP_STORE_URL}?pt=128661105&ct=he-home-hero&mt=8`);
+  // Hebrew pages open the Israeli App Store storefront (/il/); English pages keep /us/.
+  assert.equal(storeHref("apple", hero), `${APP_STORE_URL_IL}?pt=128661105&ct=he-home-hero&mt=8`);
   assert.equal(storeHref("apple", bar), `${APP_STORE_URL}?pt=128661105&ct=en-kidsit-vs-chatgpt-bar&mt=8`);
   const refLink = new URL("https://apps.apple.com/app/apple-store/id6769443099?pt=128661105&ct=en-blog&mt=8");
   const ours = appStoreHref({ ...post, page: "blog" }, null, "128661105", refLink.origin + refLink.pathname);
@@ -176,4 +179,30 @@ test("shared campaign: HE/EN instead-of-threats posts use one ct and one utm_cam
   assert.equal(playReferrer(heBar), "utm_source=kidsit.ai&utm_medium=blog&utm_campaign=instead-of-threats&utm_content=bar");
   assert.equal(new URL(storeHref("apple", hePost)).searchParams.get("ct"), "instead-of-threats");
   assert.equal(new URL(storeHref("apple", enBar)).searchParams.get("ct"), "instead-of-threats-bar");
+});
+
+test("App Store storefront: Hebrew links use /il/, English links keep /us/, ct unchanged", () => {
+  assert.equal(APP_STORE_URL_IL, "https://apps.apple.com/il/app/parent-coach-ai-kidsit/id6769443099");
+  assert.equal(appStoreBase("he"), APP_STORE_URL_IL);
+  assert.equal(appStoreBase("en"), APP_STORE_URL);
+  const heIl: StoreLink = { medium: "blog", lang: "he", page: "siyutim-ba-layla", placement: "inline" };
+  assert.ok(storeHref("apple", heIl).startsWith(APP_STORE_URL_IL + "?"));
+  assert.equal(new URL(storeHref("apple", heIl)).searchParams.get("ct"), "toddler-nightmares-inline");
+  assert.ok(storeHref("apple", post).startsWith(APP_STORE_URL + "?"));
+});
+
+test("header CTA goes through the smart link /app with placement nav and the page token", () => {
+  assert.equal(
+    headerCtaHref("/he", "he"),
+    "/app?l=he&p=home&ct=he-home-nav&utm_source=kidsit.ai&utm_medium=home&utm_campaign=he-home&utm_content=nav&pl=nav",
+  );
+  assert.equal(
+    headerCtaHref("/en", "en"),
+    "/app?l=en&p=home&ct=en-home-nav&utm_source=kidsit.ai&utm_medium=home&utm_campaign=en-home&utm_content=nav&pl=nav",
+  );
+  assert.equal(new URLSearchParams(headerCtaHref("/he/blog", "he").split("?")[1]).get("p"), "blog-index");
+  const navPost = new URLSearchParams(headerCtaHref("/he/blog/siyutim-ba-layla", "he").split("?")[1]);
+  assert.equal(navPost.get("p"), "siyutim-ba-layla");
+  assert.equal(navPost.get("ct"), "toddler-nightmares-nav");
+  assert.equal(new URLSearchParams(headerCtaHref("/en/privacy", "en").split("?")[1]).get("p"), "home");
 });

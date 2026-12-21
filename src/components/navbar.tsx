@@ -6,6 +6,9 @@ import { colors } from "@/colors";
 import { m, MotionRoot, spring } from "./motion";
 import type { Dict } from "@/dictionaries";
 import { rememberLocale } from "./lang-switch";
+import { usePathname } from "next/navigation";
+import type { Lang } from "@/dictionaries";
+import { appOpenQuery, BLOG_INDEX_PAGE, HOME_PAGE, type StoreLink } from "@/lib/store-links";
 
 const Icon = ({ open }: { open: boolean }) => (
   <svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round">
@@ -24,8 +27,27 @@ export function Navbar(props: { t: Dict["nav"]; base?: string; switchTo?: string
   );
 }
 
+/**
+ * Header "try it free" / "נסו חינם": the smart store link /app (iPhone → App Store, Android → Google Play, desktop → home),
+ * relative so preview deployments stay on their own host. Page token from the path, placement "nav" (pl=nav), so the
+ * store links carry ct=<lang>-<page>-nav and Play utm_content=nav, the same scheme as every other store button.
+ */
+export function headerCtaHref(pathname: string, lang: Lang): string {
+  const parts = pathname.split("/").filter(Boolean);
+  let link: StoreLink = { medium: "home", lang, page: HOME_PAGE, placement: "nav" };
+  if (parts[1] === "blog" && parts.length === 2) link = { medium: "blog", lang, page: BLOG_INDEX_PAGE, placement: "nav" };
+  else if (parts[1] === "blog" && parts.length === 3) link = { medium: "blog", lang, page: parts[2], placement: "nav" };
+  const q = appOpenQuery(link);
+  q.set("pl", "nav");
+  return "/app?" + q.toString();
+}
+
 function NavbarInner({ t, base = "", switchTo }: { t: Dict["nav"]; base?: string; switchTo?: string }) {
   const hrefOf = (h: string) => (h.startsWith("#") ? base + h : h);
+  // The page language is the opposite of the language the switch link points to.
+  const lang: Lang = t.switchLang === "he" ? "en" : "he";
+  const pathname = usePathname();
+  const ctaHref = headerCtaHref(pathname ?? "", lang);
   const [open, setOpen] = useState(false);
   const btnRef = useRef<HTMLButtonElement>(null);
 
@@ -94,7 +116,7 @@ function NavbarInner({ t, base = "", switchTo }: { t: Dict["nav"]; base?: string
 
         <div className="flex items-center gap-2">
           <m.a
-            href={hrefOf("#pricing")}
+            href={ctaHref}
             className="inline-flex min-h-11 items-center rounded-xl border-2 border-ink bg-grape px-4 text-sm font-bold text-white shadow-sticker-sm"
             whileHover={{ y: -2, boxShadow: `4px 6px 0 0 ${colors.ink}` }}
             whileTap={{ y: 0, boxShadow: `2px 2px 0 0 ${colors.ink}` }}
