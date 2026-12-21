@@ -70,6 +70,11 @@ export function Hero({ t, lang }: { t: Dict["hero"]; lang: Lang }) {
           {t.h1b}
         </h1>
         <p className="mt-6 max-w-md text-lg font-bold text-ink/70">{t.sub}</p>
+        {t.freeOffer && (
+          <p className="mt-3 max-w-md text-base font-extrabold text-ink">
+            <bdi>{t.freeOffer}</bdi>
+          </p>
+        )}
         {/* Nagish is 60px + 10px off the physical right. px-5 already insets 20px,
             so 3.375rem more (74px total) clears the button with a few px to spare
             and still keeps both 40px badges on one line at 360 and 390. */}

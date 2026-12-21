@@ -14,6 +14,8 @@ export const APP_STORE_PROVIDER_TOKEN = "128661105";
 // Live store listings, clean and canonical. JSON-LD uses these as-is; clickable links get tracking
 // parameters from src/lib/store-links.ts (storeHref).
 export const APP_STORE_URL = "https://apps.apple.com/us/app/parent-coach-ai-kidsit/id6769443099";
+// Israeli storefront, used by clickable App Store links on the Hebrew pages (see appStoreBase in src/lib/store-links.ts).
+export const APP_STORE_URL_IL = "https://apps.apple.com/il/app/parent-coach-ai-kidsit/id6769443099";
 export const PLAY_STORE_URL = "https://play.google.com/store/apps/details?id=ai.kidsit.app";
 
 export type FaqItem = { q: string; a: string; link?: { label: string; href: string } };
@@ -59,6 +61,8 @@ const en = {
     ctaSecondary: "Watch it work",
     chipWhisper: "whisper what happened",
     chipTime: "~10 sec to a plan",
+    // Hebrew only: the free offer under the hero sub line. English leaves it unset.
+    freeOffer: undefined as string | undefined,
     screenshotAlt:
       "Kidsit AI home screen: ‘What happened with Tom?’ with a press-and-hold microphone button mid-recording",
   },
@@ -289,6 +293,7 @@ const he: Dict = {
     ctaApple: "App Store",
     ctaPlay: "Google Play",
     ctaSecondary: "צפו איך זה עובד",
+    freeOffer: "3 תשובות ההדרכה הראשונות בחינם, בלי הרשמה. אחר כך, הדרכה חדשה דורשת Premium.",
     chipWhisper: "מספרים מה קרה",
     chipTime: "כ-10 שניות לתוכנית",
     screenshotAlt:
