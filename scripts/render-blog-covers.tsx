@@ -70,6 +70,14 @@ const COVERS: Record<string, { dir: TextDir; lines: string[] }> = {
     dir: "ltr",
     lines: ["Meltdown Opening Presents?", "What to Say Before, During and After"],
   },
+  "he/siyutim-ba-layla": {
+    dir: "rtl",
+    lines: ["פעוט מתעורר בלילה מסיוט?", "מה אומרים, איך יודעים מה זה, ולמה פתאום"],
+  },
+  "en/toddler-nightmares": {
+    dir: "ltr",
+    lines: ["Toddler Nightmares Every Night?", "What to Say, How to Tell, and Why"],
+  },
 };
 
 const AFFECTED = ["he/preida-bagan", "he/kibui-masach"];
