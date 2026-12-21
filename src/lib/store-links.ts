@@ -97,6 +97,12 @@ const SHARED_STORE_CAMPAIGN: Record<string, string> = {
   "toddler-meltdown-opening-presents": "toddler-meltdown-opening-presents",
   "siyutim-ba-layla": "toddler-nightmares",
   "toddler-nightmares": "toddler-nightmares",
+  "yeled-lo-rotze-lelechet-lebeit-sefer": "child-wont-go-to-school",
+  "child-wont-go-to-school": "child-wont-go-to-school",
+  "lachatz-boker": "morning-rush-without-yelling",
+  "morning-rush-without-yelling": "morning-rush-without-yelling",
+  "yeled-lo-rotze-lishon": "child-wont-go-to-sleep",
+  "child-wont-go-to-sleep": "child-wont-go-to-sleep",
 };
 
 function sharedCampaign(page: string): string | undefined {

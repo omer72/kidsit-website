@@ -76,7 +76,7 @@ test("public/llms.txt is present and every kidsit.ai path is a live route", () =
   const root = new URL("../../", import.meta.url);
   const text = readFileSync(new URL("public/llms.txt", root), "utf8");
   const urls = [...text.matchAll(/\((https:\/\/[^)]+)\)/g)].map((m) => m[1]);
-  assert.equal(urls.length, 43);
+  assert.equal(urls.length, 49);
   const internal = urls.filter((u) => u.startsWith("https://kidsit.ai"));
   assert.ok(internal.includes("https://kidsit.ai/en"));
   assert.ok(internal.includes("https://kidsit.ai/he"));
