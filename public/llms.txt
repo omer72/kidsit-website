@@ -23,6 +23,9 @@ Prices differ by store and country, so check the store listing. Articles are wri
 - [Toddler won't hug grandma: what to say](https://kidsit.ai/en/blog/toddler-wont-hug-relatives)
 - [Toddler meltdown opening presents: what to say](https://kidsit.ai/en/blog/toddler-meltdown-opening-presents)
 - [Toddler nightmares every night: what to say](https://kidsit.ai/en/blog/toddler-nightmares)
+- [Child won't go to school: what to say](https://kidsit.ai/en/blog/child-wont-go-to-school)
+- [Morning rush with kids: out the door without yelling](https://kidsit.ai/en/blog/morning-rush-without-yelling)
+- [Child won't go to sleep: what to do tonight](https://kidsit.ai/en/blog/child-wont-go-to-sleep)
 
 ## Guides (Hebrew)
 - [מאמן הורות AI: מה זה Kidsit](https://kidsit.ai/he/blog/maan-horut-ai): what an AI parenting tool is, and what Kidsit is
@@ -37,6 +40,9 @@ Prices differ by store and country, so check the store listing. Articles are wri
 - [טיים אאוט או טיים אין לפעוט](https://kidsit.ai/he/blog/tayeem-aut-o-tayeem-ein)
 - [הילד מתפרק בפתיחת מתנות](https://kidsit.ai/he/blog/yeled-mitparek-bematanot)
 - [פעוט מתעורר בלילה מסיוט](https://kidsit.ai/he/blog/siyutim-ba-layla)
+- [ילד לא רוצה ללכת לבית ספר](https://kidsit.ai/he/blog/yeled-lo-rotze-lelechet-lebeit-sefer)
+- [לחץ בוקר: איך יוצאים מהבית בלי צעקות](https://kidsit.ai/he/blog/lachatz-boker)
+- [ילד לא רוצה לישון: מה לעשות הערב](https://kidsit.ai/he/blog/yeled-lo-rotze-lishon)
 
 ## Policies
 - [Privacy policy](https://kidsit.ai/en/privacy)

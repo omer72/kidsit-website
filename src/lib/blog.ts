@@ -128,6 +128,9 @@ const PAIRS: { he: string; en: string }[] = [
   { he: "bimkom-iyumim", en: "instead-of-threats" },
   { he: "yeled-mitparek-bematanot", en: "toddler-meltdown-opening-presents" },
   { he: "siyutim-ba-layla", en: "toddler-nightmares" },
+  { he: "yeled-lo-rotze-lelechet-lebeit-sefer", en: "child-wont-go-to-school" },
+  { he: "lachatz-boker", en: "morning-rush-without-yelling" },
+  { he: "yeled-lo-rotze-lishon", en: "child-wont-go-to-sleep" },
 ];
 
 export function blogAlternate(lang: Lang, slug: string): { lang: Lang; slug: string; path: string } | null {

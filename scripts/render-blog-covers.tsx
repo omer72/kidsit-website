@@ -78,6 +78,30 @@ const COVERS: Record<string, { dir: TextDir; lines: string[] }> = {
     dir: "ltr",
     lines: ["Toddler Nightmares Every Night?", "What to Say, How to Tell, and Why"],
   },
+  "he/yeled-lo-rotze-lelechet-lebeit-sefer": {
+    dir: "rtl",
+    lines: ["ילד לא רוצה ללכת לבית ספר?", "מה אומרים בבוקר, ואיך מבררים מה קורה"],
+  },
+  "en/child-wont-go-to-school": {
+    dir: "ltr",
+    lines: ["Child Won't Go to School?", "What to Say in the Morning, and Why"],
+  },
+  "he/lachatz-boker": {
+    dir: "rtl",
+    lines: ["לחץ בוקר:", "איך יוצאים מהבית בלי צעקות"],
+  },
+  "en/morning-rush-without-yelling": {
+    dir: "ltr",
+    lines: ["Morning Rush:", "Leaving the House Without Yelling"],
+  },
+  "he/yeled-lo-rotze-lishon": {
+    dir: "rtl",
+    lines: ["ילד לא רוצה לישון:", "מה לעשות הערב, ומה להגיד"],
+  },
+  "en/child-wont-go-to-sleep": {
+    dir: "ltr",
+    lines: ["Child Won't Go to Sleep?", "What to Do Tonight"],
+  },
 };
 
 const AFFECTED = ["he/preida-bagan", "he/kibui-masach"];
