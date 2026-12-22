@@ -8,6 +8,7 @@ primary_query: "parent coaching"
 secondary_queries: ["what is parent coaching", "when to get parent coaching", "parent coaching for young children", "parent coaching at no cost", "difference between parent coaching and therapy", "how much does parent coaching cost in Israel", "parent coaching online", "how to choose a good parent coach"]
 topic: coaching-tools
 age_range: 0-6
+tldr: ["Parent coaching focuses on parenting and on the relationship with your child.", "To choose a coach, check their specialty for your child's age, training, experience and approach.", "There are also options at no cost, such as Tiponet and upapp."]
 ---
 
 # Parent coaching: what it is, when to reach out, and which help fits you
@@ -16,13 +17,13 @@ Parent coaching is a focused process with a professional that gives parents tool
 
 > Kidsit is an AI app for the hard moment, not a parent coach and not therapy. It does not replace a professional, and you can use it alongside coaching.
 
-**In short:** according to [Midrag's price page](https://www.midrag.co.il/Content/Price/21684) (checked on 16 November 2026), a parent coaching session costs 350–500 NIS and lasts 45–60 minutes. The process is described there as usually one meeting a week for two to three months, and the number of meetings is flexible. To choose a coach, check their specialty for your child's age, training and experience, their approach, and roughly how many meetings to expect. According to Midrag, parent coaching does not require a license, so training and fit matter. These are ranges Midrag publishes, not a Kidsit price list.
+**In short:** according to Midrag's price page (checked on 16 November 2026), a parent coaching session costs 350–500 NIS and lasts 45–60 minutes. The process is described there as usually one meeting a week for two to three months, and the number of meetings is flexible. To choose a coach, check their specialty for your child's age, training and experience, their approach, and roughly how many meetings to expect. According to Midrag, parent coaching does not require a license, so training and fit matter. These are ranges Midrag publishes, not a Kidsit price list.
 
 ## What is parent coaching?
 
 The focus is the parent, not a diagnosis of the child. You arrive with something that keeps coming back: sleep, a limit, a tantrum, a fight between siblings, the morning at the daycare door. You leave with a way of acting that fits this home. You can come alone, with a partner, in a clinic or on Zoom, for private meetings or a group.
 
-According to [Midrag](https://www.midrag.co.il/Content/Tip/21078), parent coaching focuses on parenting, on the relationship with the child, and on shaping a parenting approach. It can stand on its own, for the parents only, and it can also be added to individual therapy for the child. That page describes a process of between two and three months. That is their wording, not a promise that every coach works this way.
+According to Midrag, parent coaching focuses on parenting, on the relationship with the child, and on shaping a parenting approach. It can stand on its own, for the parents only, and it can also be added to individual therapy for the child. That page describes a process of between two and three months. That is their wording, not a promise that every coach works this way.
 
 ### What is the difference between parent coaching and therapy?
 
@@ -32,7 +33,7 @@ According to [Midrag](https://www.midrag.co.il/Content/Tip/21078), parent coachi
 | Emotional or psychological therapy | The child, the parent, or the family | In-depth work, and a diagnosis when one is needed | When there is distress, strong fear, or a difficulty that is not moving |
 | Medical consultation | The child | A medical check | With a pediatrician |
 
-Midrag distinguishes coaching from couples therapy or psychological therapy: therapy, in their wording, focuses on you, and coaching focuses on the parent you are. In an article by Dr. Moran Influs Adler on [Walla Health](https://www.walla.co.il/healthy/health-news/3629618) (updated January 7, 2024), it says that when a child has significant symptoms that are hard to treat through the parents, individual therapy for the child may need to be added. When there is a concern about development, health, or safety, coaching is not enough, and neither is an app.
+Midrag distinguishes coaching from couples therapy or psychological therapy: therapy, in their wording, focuses on you, and coaching focuses on the parent you are. In an article by Dr. Moran Influs Adler on Walla Health (updated January 7, 2024), it says that when a child has significant symptoms that are hard to treat through the parents, individual therapy for the child may need to be added. When there is a concern about development, health, or safety, coaching is not enough, and neither is an app.
 
 ### Who provides parent coaching?
 
@@ -40,7 +41,7 @@ Training varies. According to Midrag, parent coaching does not require a license
 
 The Walla Health article stresses checking the training, the knowledge, and whether there is experience with the difficulty you came with. It also says that clinical, developmental, and educational psychologists, and clinical social workers who specialize in work with children, studied for years and hold a professional license supervised by the Ministry of Health. A license like that is not a condition for offering coaching, and it does mark a supervised profession. The chemistry in the first conversation matters no less than the certificate.
 
-Disclosure: Naama, a parent coach you can find <a href="https://www.midrag.co.il/SpCard/Sp/124714?areaId=1&amp;serviceId=2533&amp;sortByCategory=2433&amp;isGeneric=false" rel="noopener">on Midrag</a>, joined the Kidsit team as Head of Parenting Methodology. According to her Midrag card, she has an M.A. with distinction from the Hebrew University and from Bar-Ilan University, and she has been accompanying families since 2014. That does not make Kidsit parent coaching: the app remains an AI tool for the hard moment, and personal coaching is not provided in it.
+Disclosure: Naama, a parent coach you can find on Midrag, joined the Kidsit team as Head of Parenting Methodology. According to her Midrag card, she has an M.A. with distinction from the Hebrew University and from Bar-Ilan University, and she has been accompanying families since 2014. That does not make Kidsit parent coaching: the app remains an AI tool for the hard moment, and personal coaching is not provided in it.
 
 ## When is it worth reaching out for parent coaching?
 
@@ -55,7 +56,7 @@ In the language of an ordinary evening, it looks like this:
 - The two parents do not agree on the approach, and the child hears two messages.
 - A big change arrives: a brother or a sister, a move, a separation.
 
-If you yelled and you are looking for a repair sentence, there is a separate guide: <a href="/he/blog/tzakti-al-hayeled" hreflang="he">I yelled at my child</a>. A repair sentence is not a substitute for a process, if the yelling has become the routine.
+If you yelled and you are looking for a repair sentence, there is a separate guide for that. A repair sentence is not a substitute for a process, if the yelling has become the routine.
 
 This page does not diagnose. Diagnosed difficulties, such as attention deficit, are a reason Midrag mentions for reaching out, and the diagnosis itself stays with a professional.
 
@@ -75,7 +76,7 @@ No option fits everyone. This is a map, not a ranking.
 
 According to Midrag, a private meeting is you and the coach, or you, the child, and the coach. They describe one meeting a week, 50 minutes, in a clinic or on Zoom, and the number of meetings is flexible: some people need a long process and some are looking for a single meeting. Zoom is one format within the coaching, not a separate kind of product.
 
-The cost varies from coach to coach. According to [Midrag's price page](https://www.midrag.co.il/Content/Price/21684) (checked on 16 November 2026), a session costs 350–500 NIS and lasts 45–60 minutes. [Midrag's guide page](https://www.midrag.co.il/Content/Tip/21078) lists an average of 350–450 NIS for a private session, and 100–150 NIS for a group meeting. According to the price page, an online session usually costs about the same as a clinic session, and a meeting in your home usually costs more or includes a travel surcharge. Ask the price in the introductory conversation, including whether there is a package, and what happens between the meetings. These are ranges Midrag publishes, not a Kidsit price list.
+The cost varies from coach to coach. According to Midrag's price page (checked on 16 November 2026), a session costs 350–500 NIS and lasts 45–60 minutes. Midrag's guide page lists an average of 350–450 NIS for a private session, and 100–150 NIS for a group meeting. According to the price page, an online session usually costs about the same as a clinic session, and a meeting in your home usually costs more or includes a travel surcharge. Ask the price in the introductory conversation, including whether there is a package, and what happens between the meetings. These are ranges Midrag publishes, not a Kidsit price list.
 
 ### A workshop or a parents' group
 
@@ -83,13 +84,13 @@ According to Midrag, a workshop is content set in advance, by age or by need, wi
 
 ### Public services
 
-**Tiponet, Ministry of Health.** On the [Tiponet](https://me.health.gov.il/parenting/raising-children/infant-and-child-development/tipat-halav/tiponet/) page (March 31, 2025), Tiponet is described as an online platform for group meetings of parents, on a range of topics, led by Tipat Halav nurses. The meetings are at no cost. They are given in Hebrew and in Arabic. After registration, a link to the Zoom meeting is sent by email, and on the morning of the meeting also by text message. Topics on the page include caring for babies, sleep, nutrition, development, the relationship between siblings, and parents' well-being. You register through the page.
+**Tiponet, Ministry of Health.** On the Tiponet page (March 31, 2025), Tiponet is described as an online platform for group meetings of parents, on a range of topics, led by Tipat Halav nurses. The meetings are at no cost. They are given in Hebrew and in Arabic. After registration, a link to the Zoom meeting is sent by email, and on the morning of the meeting also by text message. Topics on the page include caring for babies, sleep, nutrition, development, the relationship between siblings, and parents' well-being. You register through the page.
 
-**Parent coaching at Maccabi, in the upapp app.** On the [parent coaching in upapp](https://www.maccabi4u.co.il/maccabi_circles/upapp/parent_trainings/) page (updated July 8, 2026) it says: up to 8 meetings per series, including an introductory meeting or several introductory meetings, with a team of specialists, at no cost. The service is given by a team of therapists that includes educational psychologists and licensed therapists. It is for parents dealing with challenges in the relationship with their children, and the page lists, among other things, parental burnout, difficulty with routine, limits, life changes, divorce, loss, gender identity, and sibling relationships. You register through mind in the upapp app. The service is available to all Maccabi members. People who are not Maccabi members are not covered by that sentence.
+**Parent coaching at Maccabi, in the upapp app.** On the parent coaching in upapp page (updated July 8, 2026) it says: up to 8 meetings per series, including an introductory meeting or several introductory meetings, with a team of specialists, at no cost. The service is given by a team of therapists that includes educational psychologists and licensed therapists. It is for parents dealing with challenges in the relationship with their children, and the page lists, among other things, parental burnout, difficulty with routine, limits, life changes, divorce, loss, gender identity, and sibling relationships. You register through mind in the upapp app. The service is available to all Maccabi members. People who are not Maccabi members are not covered by that sentence.
 
-**Keshet Early Childhood Center, Tel Aviv-Yafo Municipality.** On the [Keshet Center](https://www.tel-aviv.gov.il/Residents/HealthAndSocial/Pages/keshet.aspx) page (checked on November 2, 2026), the center provides responses for young children and their parents, with an emphasis on the relationship between the parent and the child. The intervention can be individual, including parent coaching or counseling, or in a group. Under coaching and counseling for parents it says: coaching that includes 15 meetings, and/or short-term counseling of a few meetings, according to the difficulty and the family's needs. The service is given by a social worker or an early-childhood educational counselor. The page lists a price: 35 NIS for a one-time meeting, and 350 NIS for the full coaching. This is not coaching at no cost. On the same page, a postpartum mothers' group (eight meetings, with the babies, in Kiryat Shalom and Neve Ofer, led by social workers) is described as participation at no cost. Other services on the same page, such as dyadic therapy, are listed separately and with their own price.
+**Keshet Early Childhood Center, Tel Aviv-Yafo Municipality.** On the Keshet Center page (checked on November 2, 2026), the center provides responses for young children and their parents, with an emphasis on the relationship between the parent and the child. The intervention can be individual, including parent coaching or counseling, or in a group. Under coaching and counseling for parents it says: coaching that includes 15 meetings, and/or short-term counseling of a few meetings, according to the difficulty and the family's needs. The service is given by a social worker or an early-childhood educational counselor. The page lists a price: 35 NIS for a one-time meeting, and 350 NIS for the full coaching. This is not coaching at no cost. On the same page, a postpartum mothers' group (eight meetings, with the babies, in Kiryat Shalom and Neve Ofer, led by social workers) is described as participation at no cost. Other services on the same page, such as dyadic therapy, are listed separately and with their own price.
 
-**Kol Sherut.** On the [Kol Sherut for parents](https://www.kolsherut.org.il/parents) site there is a directory of services for parents, including a parent-coaching category, and you can see where each service operates. That does not mean every service there is at no cost. Read the service's page before you reach out.
+**Kol Sherut.** On the Kol Sherut for parents site there is a directory of services for parents, including a parent-coaching category, and you can see where each service operates. That does not mean every service there is at no cost. Read the service's page before you reach out.
 
 Other health funds are not included here. Within this check, no official page of theirs was found that describes parent coaching in the same detail.
 
@@ -107,14 +108,14 @@ According to Midrag, coaching for young children is described by them as a speci
 
 These are moments that come back, and each one is already written here as a page for the moment itself. The pages give words for the moment. They do not replace a process with a coach.
 
-- Tantrums: <a href="/he/blog/hetkefei-zaam-gil-3" hreflang="he">tantrums at age 3</a> and <a href="/he/blog/ma-lehagid-hitkef-zaam" hreflang="he">what to say in a tantrum</a>.
-- Sleep: <a href="/he/blog/milchamot-shena" hreflang="he">bedtime battles</a>.
-- Goodbye at daycare: <a href="/he/blog/preida-bagan" hreflang="he">goodbye at daycare</a>.
-- Fights between siblings: <a href="/he/blog/rivim-bein-achim" hreflang="he">fights between siblings</a>.
-- Hitting: <a href="/he/blog/yeled-marbitz" hreflang="he">a child who hits</a>.
-- Limits: <a href="/he/blog/gvulot-bli-tzeakot" hreflang="he">limits without yelling</a>.
-- The end of screen time: [a child falls apart when the screen goes off](/en/blog/screen-time-meltdown).
-- A tantrum at the supermarket: <a href="/he/blog/hitkef-zaam-super" hreflang="he">a tantrum at the supermarket</a>.
+- Tantrums: tantrums at age 3 and what to say in a tantrum.
+- Sleep: bedtime battles.
+- Goodbye at daycare: goodbye at daycare.
+- Fights between siblings: fights between siblings.
+- Hitting: a child who hits.
+- Limits: limits without yelling.
+- The end of screen time: a child falls apart when the screen goes off.
+- A tantrum at the supermarket: a tantrum at the supermarket.
 
 ## How do you choose a good parent coach?
 
@@ -125,7 +126,7 @@ The introductory conversation is the place to ask, not to close. The list fits a
 - Which approach do they work in?
 - What is the goal of the process, and roughly how many meetings?
 - In person or on Zoom?
-- What happens between meetings: can you write, or do you wait until next week? [What to note between sessions and what to bring](/en/blog/prepare-for-parent-coaching-session).
+- What happens between meetings: can you write, or do you wait until next week? It helps to note what happens between sessions and bring those notes.
 - What is the cost, and what is included in it?
 
 According to Midrag, because there is no license requirement, these questions are the check. If after the conversation it is not clear what will happen in the next meeting, that is an answer in itself.
@@ -136,7 +137,7 @@ Kidsit is an AI app for the hard moment. It is not parent coaching, not counseli
 
 **Yes, inside the moment.** At six in the evening on the floor, at the daycare door, in the supermarket line. When your hands are full and there is no time to search for an article. You press and hold the microphone and say what happened.
 
-**Yes, between meetings.** If you are already meeting with a coach, you can practice at home what was said there, in the moment it happens, not only in next week's diary. [What to note between sessions and what to bring →](/en/blog/prepare-for-parent-coaching-session).
+**Yes, between meetings.** If you are already meeting with a coach, you can practice at home what was said there, in the moment it happens, not only in next week's diary.
 
 **Yes, when there is no one to turn to right now.** Not instead of the appointment. Until the appointment, or on an evening when there is no meeting.
 
@@ -144,7 +145,7 @@ Kidsit is an AI app for the hard moment. It is not parent coaching, not counseli
 
 How it works, briefly: a long press on the microphone, you say what happened, and you get a short plan. In the plan: a summary, why this might be happening, three actions with exact words, and a connecting line before bed. The recording is transcribed temporarily and is not saved. Profiles are stored on the device. There are no ads. The app is available for iPhone and for Android.
 
-More about the tool, without mixing it up with coaching: <a href="/he/blog/maan-horut-ai" hreflang="he">what an AI parenting coach is</a>.
+Just don't mix the tool up with coaching.
 
 ## When not to rely on any of these alone
 
@@ -154,7 +155,7 @@ Coaching, a workshop, a book, and an app do not replace a check when there is a 
 - A concern about development or health: talk to a pediatrician, and you can also go to Tipat Halav.
 - The parent themselves is in distress that affects functioning.
 
-The Ministry of Health publishes a page of [helplines for mental-health first aid](https://me.health.gov.il/mental-health/therapy-rehabilitation/crisis-support/first-aid/) (October 21, 2026). The page lists phone lines that operate around the clock, including ERAN at 1201, and also the mental-health support lines of the health funds. In extreme distress you can go to an emergency room at a mental-health center: according to the page, these emergency rooms operate around the clock, all year, no referral is required, and the visit does not involve a payment. If the distress comes with physical signs such as pressure in the chest, difficulty breathing, or fainting, that page says to seek urgent medical care or an emergency room according to the severity.
+The Ministry of Health publishes a page of helplines for mental-health first aid (October 21, 2026). The page lists phone lines that operate around the clock, including ERAN at 1201, and also the mental-health support lines of the health funds. In extreme distress you can go to an emergency room at a mental-health center: according to the page, these emergency rooms operate around the clock, all year, no referral is required, and the visit does not involve a payment. If the distress comes with physical signs such as pressure in the chest, difficulty breathing, or fainting, that page says to seek urgent medical care or an emergency room according to the severity.
 
 Do not copy a phone number from here to somewhere else without opening the page. The full list is on it.
 

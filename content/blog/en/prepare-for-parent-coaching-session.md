@@ -8,6 +8,7 @@ primary_query: "how to prepare for a parent coaching session"
 secondary_queries: ["what to tell your child's therapist", "behavior log for therapist", "behavior diary for parents", "how to track child behavior between therapy sessions", "what to bring to a child psychologist appointment"]
 topic: coaching-tools
 age_range: 2-10
+tldr: ["Between sessions, note two or three real moments: when, what came before, what happened and how it ended.", "Add what you tried, what helped, and one question you want answered.", "Four lines the same evening are enough to arrive prepared."]
 ---
 
 # How to prepare for a parent coaching or child therapy session: what to note between sessions
@@ -22,11 +23,11 @@ Below is a four-line template you can fill in two minutes the same evening, a sh
 
 ## Why the week is gone by session day (and it's not you)
 
-The [Child Mind Institute](https://childmind.org/article/how-to-work-well-with-your-childs-therapist/) notes that a therapist sees a child for one session a week, and that parents see the rest. What happens at home is most of the story, and it is easy to lose the details by the time you sit down.
+The Child Mind Institute notes that a therapist sees a child for one session a week, and that parents see the rest. What happens at home is most of the story, and it is easy to lose the details by the time you sit down.
 
-Israel's [Ministry of Health, on its page about how therapy with children works](https://me.health.gov.il/mental-health/therapy-rehabilitation/public-care/kids-and-teens/kids-therapy-process/), makes a similar point: the child is with the therapist for about an hour a week and the rest of the time at home with parents, and parent work is an essential part of a child's therapy.
+Israel's Ministry of Health, on its page about how therapy with children works, makes a similar point: the child is with the therapist for about an hour a week and the rest of the time at home with parents, and parent work is an essential part of a child's therapy.
 
-This page is not a guide to [which kind of help fits you](/en/blog/parent-coaching). It is for a parent who is already in a regular process and wants to arrive prepared.
+This page is not a guide to which kind of help fits you. It is for a parent who is already in a regular process and wants to arrive prepared.
 
 ## What to note between sessions
 
@@ -34,12 +35,12 @@ You do not need a clinical file. A few lines, the same evening, about one or two
 
 ### A 4-line behavior log (two minutes, same evening)
 
-For each hard moment, four lines. A phone note or a notebook is enough. The shape follows the behaviour diary from [Action for Children](https://parents.actionforchildren.org.uk/feelings-behaviour/understanding-emotions-behaviour/behaviour-diary/) (situation, behaviour, what happened next, and a short reflection), and the Child Mind Institute's suggestion to keep notes on how often, how intense, and how long a behavior lasts — in plain language, not a spreadsheet.
+For each hard moment, four lines. A phone note or a notebook is enough. The shape follows the behaviour diary from Action for Children (situation, behaviour, what happened next, and a short reflection), and the Child Mind Institute's suggestion to keep notes on how often, how intense, and how long a behavior lasts — in plain language, not a spreadsheet.
 
 <div class="behavior-log">
 
 1. **When and where** — "Tuesday, 7:40, at the daycare door."
-2. **Right before** — tired, a transition, a "no", [screen time ending](/en/blog/screen-time-meltdown).
+2. **Right before** — tired, a transition, a "no", screen time ending.
 3. **What they did, what I did** — like a camera: "Lay on the floor and screamed about 10 minutes. I raised my voice."
 4. **How it ended / what helped** — "I sat next to him; he calmed down."
 
@@ -74,7 +75,7 @@ If your child's BCBA or therapist gave you a specific sheet, use theirs. This lo
 
 ### Before a child therapist or psychologist appointment
 
-Describe what brought you, when it started, where it happens and where it doesn't, and what you have already tried. You do not need to arrive with a diagnosis. If you are still asking whether this is coaching or therapy, see [which kind of help fits you](/en/blog/parent-coaching).
+Describe what brought you, when it started, where it happens and where it doesn't, and what you have already tried. You do not need to arrive with a diagnosis. If you are still asking whether this is coaching or therapy, it helps to work out first which kind of help fits you.
 
 ### When both parents come (or one)
 
@@ -92,7 +93,7 @@ There is no monthly summary, and no archive of earlier summaries or a way to bro
 
 ### Ask your professional what to track
 
-On [HealthyChildren.org](https://www.healthychildren.org/English/family-life/health-management/Pages/making-the-most-of-your-childs-health-appointments-parent-tips.aspx), a page of parent tips for children's health appointments (last updated August 26, 2025), the American Academy of Pediatrics suggests bringing a list of questions, and asking whether there is information you should track before the next appointment. The same habit helps before a coaching or therapy session: if your professional wants a particular format, use theirs.
+On HealthyChildren.org, a page of parent tips for children's health appointments (last updated August 26, 2025), the American Academy of Pediatrics suggests bringing a list of questions, and asking whether there is information you should track before the next appointment. The same habit helps before a coaching or therapy session: if your professional wants a particular format, use theirs.
 
 ## How to use it in the session
 
@@ -116,11 +117,11 @@ Good to know: the summary covers only today or the current week and is replaced 
 
 It is not a clinical report, an analysis, a diagnosis, or a "report for your therapist." Kidsit doesn't know your family like your professional does and doesn't replace the session. What you show is your call.
 
-More about what the tool is, and where the line is: [Kidsit vs ChatGPT](/en/blog/kidsit-vs-chatgpt).
+It helps to know more about what the tool is, and where the line is.
 
 ## When not to wait for the next session
 
-If there is a safety concern, a sharp change, or a parent in distress, do not wait for the next session. Contact your treating professional or your child's pediatrician; in an emergency, local emergency services. See "When not to rely on any of these alone" on the page about [which kind of help fits you](/en/blog/parent-coaching). This page does not list phone numbers.
+If there is a safety concern, a sharp change, or a parent in distress, do not wait for the next session. Contact your treating professional or your child's pediatrician; in an emergency, local emergency services. In that case, don't rely on remote help alone. This page does not list phone numbers.
 
 ## Frequently asked questions
 

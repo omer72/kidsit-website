@@ -8,6 +8,7 @@ primary_query: "child won't go to sleep"
 secondary_queries: ["child won't go to bed", "what to do when your child refuses to sleep", "my child says I'm not tired", "toddler won't go to sleep", "bedtime refusal", "how to get my child to sleep tonight"]
 topic: screens-sleep
 age_range: 2-6
+tldr: ["Give a heads-up that play is ending, then move into a short, steady bedtime routine.", "Offer a small choice, but don't ask whether it's time for bed.", "You can't force a child to fall asleep, but you can help them settle."]
 ---
 
 # Child won't go to sleep: what to do tonight, from "time for bed" until they fall asleep
@@ -22,7 +23,7 @@ This guide is about the evening itself: from the moment you say "time for bed" u
 
 ## Why your child doesn't want to go to sleep
 
-[Huckleberry](https://huckleberrycare.com/blog/sleep-resistance-in-kids) writes that children don't resist sleep at bedtime because they want to give you a hard time. According to Huckleberry, the reasons are usually part of growing up: testing limits, seeking independence, and mastering the art of stalling, such as requests for "one more" book, drink or hug.
+Huckleberry writes that children don't resist sleep at bedtime because they want to give you a hard time. According to Huckleberry, the reasons are usually part of growing up: testing limits, seeking independence, and mastering the art of stalling, such as requests for "one more" book, drink or hug.
 
 Other possible reasons:
 
@@ -32,7 +33,7 @@ Other possible reasons:
 - **A change.** A new sibling, a move or a new daycare can unsettle bedtime for a while.
 - **Discomfort or illness.** Pain, teething or an ear infection can make settling hard. If you're unsure, check with the doctor.
 
-[Mayo Clinic](https://www.mayoclinic.org/healthy-lifestyle/childrens-health/in-depth/child-sleep/art-20044338) notes that a child will probably want to stay up if they can hear talking, laughing or sounds from other rooms.
+Mayo Clinic notes that a child will probably want to stay up if they can hear talking, laughing or sounds from other rooms.
 
 ## What to do tonight, step by step
 
@@ -44,7 +45,7 @@ Huckleberry suggests using a timer to signal when play ends and bedtime begins, 
 
 ### Turn screens off early
 
-Mayo Clinic suggests turning off electronic devices, such as tablets and TVs, about an hour before bedtime, and keeping them out of the bedroom. [NHS](https://www.nhs.uk/baby/health/sleep-and-young-children/) advises not letting your child look at laptops, tablets or phones in the thirty to sixty minutes before bed.
+Mayo Clinic suggests turning off electronic devices, such as tablets and TVs, about an hour before bedtime, and keeping them out of the bedroom. NHS advises not letting your child look at laptops, tablets or phones in the thirty to sixty minutes before bed.
 
 ### A short, steady routine
 
@@ -57,6 +58,31 @@ Offering two options, such as "the red pajamas or the blue ones?", gives your ch
 ### Name the feeling
 
 Instead of "Come on, bedtime", you can name what's hard: "It's hard to stop playing when you're having fun. It's time to rest now, and I'm here with you."
+
+## Bedtime routine: the same calm steps every night
+
+A bedtime routine is a short, fixed order of calm steps, in the same order and at about the same time, that tells your child the day is ending. It doesn't have to be long. What helps is the repetition: when your child knows what comes next, there is less room for negotiation.
+
+### A sample routine of about 20–30 minutes
+
+1. **A heads-up.** "Five more minutes, and then playtime is over." A timer can help.
+2. **A bath**, if that fits your evening. If not, washing face and hands works as a step too.
+3. **Pajamas.** This is a good spot for the small choice: "The red pajamas or the blue ones?"
+4. **Brushing teeth.** You can make it a small game: "Who brushes first, you or me?"
+5. **One or two stories**, or a short talk about the day: "What was the best part of your day?"
+6. **The same goodnight line**, a hug and a kiss, and a dim light.
+
+> "Story, then a hug, then goodnight. I love you."
+
+### How to make the routine work
+
+- **The same order every night.** You don't have to be perfect, but try not to switch the order each time.
+- **Pictures on the wall.** For younger children, you can hang a row of pictures of the steps, and your child can point to what comes next.
+- **Fewer screens, more quiet.** Turn screens off early, and slow the house down: soft light, quiet voices.
+- **The same goodnight line.** A line that repeats every night gives your child a clear ending.
+- **If your child asks for "one more"**, come back to the routine calmly: "Our bedtime routine is done. We'll do it again tomorrow night."
+
+Every child is different, and it can take a few evenings before the routine feels natural. If one evening goes off track, just go back to the routine the next night.
 
 <!-- cta -->
 
@@ -75,7 +101,7 @@ Huckleberry suggests turning down further requests by being empathetic but firm,
 ### What not to say
 
 - **Not "Do you want to go to bed?"** That leaves room for "no".
-- **Don't threaten.** A threat doesn't help a child settle. More on this: [what to say instead of threats](/en/blog/instead-of-threats).
+- **Don't threaten.** A threat doesn't help a child settle. It's better to say what will happen instead.
 - **No long arguments.** One short sentence, then carry on with the routine.
 
 Mayo Clinic suggests being firm if your child doesn't want to go to bed, calmly letting them know that bedtime means bedtime, and being consistent about it.
@@ -93,7 +119,7 @@ A few things that can help:
 
 If they've been awake for a long time, Huckleberry suggests a break: taking them out of bed for fifteen to twenty minutes of quiet activity in dim light, then redoing a shortened version of the bedtime routine and trying again.
 
-If your child wakes up scared in the night, that's a different topic: [toddler nightmares](/en/blog/toddler-nightmares).
+If your child wakes up scared in the night, that's a different topic.
 
 ## If you yelled
 
@@ -112,9 +138,9 @@ Talk to the pediatrician if:
 
 Where to turn:
 
-- **Your child's pediatrician.** Outside Israel: [find a pediatrician on HealthyChildren (AAP)](https://www.healthychildren.org/English/tips-tools/find-pediatrician/Pages/Pediatrician-Referral-Service.aspx).
-- **[Tipat Halav (Family Health Centers, Israel's Ministry of Health)](https://me.health.gov.il/en/parenting/raising-children/infant-and-child-development/tipat-halav/)**: development and parenting questions up to age six.
-- **[Parent coaching](/en/blog/parent-coaching)**: which kind of help fits you.
+- **Your child's pediatrician.** Outside Israel: find a pediatrician on HealthyChildren (AAP).
+- **Tipat Halav (Family Health Centers, Israel's Ministry of Health)**: development and parenting questions up to age six.
+- **Parent coaching**: which kind of help fits you.
 - If you, the parent, are overwhelmed: **ERAN (Israel)**, emotional first aid by phone and online, anonymous. **1201**: [eran.org.il](https://www.eran.org.il/) · Parents' line **\*9061**: [ERAN for parents](https://www.eran.org.il/eran-for-the-community/parents/).
 - In an emergency, call your local emergency services.
 
@@ -151,7 +177,7 @@ Where to turn:
 
 At eight in the evening, when your child says "I'm not tired", it's hard to remember what to say. In Kidsit, say or type what happened, for example: "Three years old, won't get into bed, says he's not tired and runs to the next room." In about ten seconds you get a short plan: a summary, why it may be happening, three actions with exact words, and a bedtime connection line.
 
-It's an everyday tool: not therapy, not medical advice, and not a human parent guide. It doesn't diagnose and doesn't replace a professional. More on what it is and where the line is: [Kidsit vs ChatGPT](/en/blog/kidsit-vs-chatgpt).
+It's an everyday tool: not therapy, not medical advice, and not a human parent guide. It doesn't diagnose and doesn't replace a professional. It helps to know more about what it is and where the line is.
 
 Your first 3 guidance answers are free, no account needed. After that, new guidance requires Premium. [App Store](https://apps.apple.com/us/app/parent-coach-ai-kidsit/id6769443099) · [Google Play](https://play.google.com/store/apps/details?id=ai.kidsit.app) · [Kidsit in English](https://kidsit.ai/en).
 

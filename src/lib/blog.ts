@@ -111,6 +111,8 @@ export type Post = PostMeta & {
   faq: FaqItem[];
   reviewer: Reviewer | null;
   sources: Source[];
+  /** 2–3 short practical lines from frontmatter `tldr` (a JSON array on one line). Empty when absent. */
+  tldr: string[];
 };
 
 function dirFor(lang: Lang): string {
@@ -256,6 +258,22 @@ function requireIsoDate(value: string | undefined, slug: string, field: string):
   return value;
 }
 
+/** Frontmatter `tldr`: a JSON array of 2–3 short lines. Missing is allowed (empty); malformed throws so a bad edit fails the build. */
+function tldrFor(slug: string, meta: Record<string, string>): string[] {
+  const raw = meta.tldr?.trim();
+  if (!raw) return [];
+  let parsed: unknown;
+  try {
+    parsed = JSON.parse(raw);
+  } catch {
+    throw new Error(`Blog post ${slug} has an invalid tldr (expected a JSON array of strings)`);
+  }
+  if (!Array.isArray(parsed) || !parsed.every((l) => typeof l === "string" && l.trim())) {
+    throw new Error(`Blog post ${slug} tldr must be a JSON array of non-empty strings`);
+  }
+  return (parsed as string[]).map((l) => l.trim());
+}
+
 function topicFor(slug: string, meta: Record<string, string>): Topic | null {
   const raw = meta.topic?.trim();
   if (!raw) return null;
@@ -365,6 +383,7 @@ function loadFile(file: string, lang: Lang): Post {
     topic: topicFor(slug, meta),
     ageRange: meta.age_range?.trim() || null,
     readingMinutes: readingMinutesFor(expanded.body),
+    tldr: tldrFor(slug, meta),
   };
 }
 
