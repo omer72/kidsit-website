@@ -24,6 +24,7 @@ export const FUNNEL_ENTRY_LABELS: Record<FunnelEntry, string> = {
   first_moment: "אחרי הרגע הראשון",
   free_limit: "סוף התשובות בחינם",
   add_child: "הוספת ילד",
+  digest: "סיכום יומי/שבועי",
   settings: "מההגדרות",
 };
 export const FUNNEL_STEP_LABELS_EN: Record<FunnelStep, string> = {
@@ -44,6 +45,7 @@ export const FUNNEL_ENTRY_LABELS_EN: Record<FunnelEntry, string> = {
   first_moment: "After the first moment",
   free_limit: "End of free answers",
   add_child: "Add child",
+  digest: "Daily/weekly summary",
   settings: "From settings",
 };
 const stepLabels = (lang: Lang) => (lang === "en" ? FUNNEL_STEP_LABELS_EN : FUNNEL_STEP_LABELS);
