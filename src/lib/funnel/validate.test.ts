@@ -91,7 +91,7 @@ test("entry is optional on paywall_shown and limited to the closed list", () => 
     const r = validateFunnelEvent({ v: 1, step: "paywall_shown", platform: "ios", app_version: "1.0.14", entry });
     assert.ok(r.ok && r.value.entry === entry, entry);
   }
-  assert.deepEqual(FUNNEL_ENTRIES, ["first_moment", "free_limit", "add_child", "settings"]);
+  assert.deepEqual(FUNNEL_ENTRIES, ["first_moment", "free_limit", "add_child", "digest", "settings"]);
   for (const entry of ["", "First_Moment", "onboarding", "paywall", "first_moment ", 1, null, true, ["settings"]]) {
     const r = validateFunnelEvent({ v: 1, step: "paywall_shown", entry });
     assert.ok(!r.ok && r.issues.some((i) => i.path === "entry" && i.code === "invalid"), JSON.stringify(entry));
@@ -132,7 +132,11 @@ test("the migration accepts the same version shape and the same entries as the v
   const { readFileSync } = await import("node:fs");
   const sql = readFileSync(new URL("../../../db/migrations/003_funnel_app_version_entry.sql", import.meta.url), "utf8");
   assert.ok(sql.includes("'^([0-9]{1,3}\\.[0-9]{1,3}(\\.[0-9]{1,3})?)?$'"));
-  for (const e of FUNNEL_ENTRIES) assert.ok(sql.includes(`'${e}'`), e);
+  // 009 widens 003's entry CHECK; the live table carries 009's list.
+  const m009 = readFileSync(new URL("../../../db/migrations/009_funnel_entry_digest.sql", import.meta.url), "utf8");
+  for (const e of FUNNEL_ENTRIES) assert.ok(m009.includes(`'${e}'`), e);
+  assert.match(m009, /DROP CONSTRAINT IF EXISTS funnel_entry_counts_entry_check/);
+  assert.doesNotMatch(m009, /DROP TABLE|DELETE FROM|TRUNCATE|UPDATE funnel/i);
   assert.match(sql, /CREATE TABLE IF NOT EXISTS funnel_entry_counts/);
   assert.doesNotMatch(sql, /DROP TABLE|DELETE FROM|TRUNCATE|UPDATE funnel/i);
 });
