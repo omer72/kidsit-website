@@ -130,7 +130,7 @@ tldr: ["קודם אמפתיה, אחר כך גבול קצר: «אני רואה ש
 
 התבנית פשוטה, אבל הרגע עצמו תמיד מסובך יותר: אח חדש, גן חדש, יום שבו הכול נשבר. ב-[Kidsit AI](https://kidsit.ai/he) מחזיקים את המיקרופון, מספרים מה קרה, ותוך כ־10 שניות מקבלים תוכנית רגועה, כולל משפט אמפתיה וגבול שמתאים לגיל ולמצב. ההקלטה מתומללת באופן זמני ולא נשמרת, ו-Kidsit היא כלי עזר יומיומי, לא טיפול.
 
-נסו את Kidsit: 3 תשובות ההדרכה הראשונות בחינם, בלי הרשמה. אחר כך, הדרכה חדשה דורשת Premium. [App Store](https://apps.apple.com/us/app/parent-coach-ai-kidsit/id6769443099) · [Google Play](https://play.google.com/store/apps/details?id=ai.kidsit.app) · [לאתר בעברית](https://kidsit.ai/he)
+נסו את Kidsit: חינם לילד אחד, ללא הגבלת זמן (כולל מענה והיסטוריה), בלי הרשמה. פרימיום מוסיף ילדים ללא הגבלה וסיכום יומי/שבועי. [App Store](https://apps.apple.com/us/app/parent-coach-ai-kidsit/id6769443099) · [Google Play](https://play.google.com/store/apps/details?id=ai.kidsit.app) · [לאתר בעברית](https://kidsit.ai/he)
 
 ---
 

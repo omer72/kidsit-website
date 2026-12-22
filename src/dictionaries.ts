@@ -29,7 +29,7 @@ const en = {
   meta: {
     title: "Kidsit AI | Calm guidance for hard parenting moments",
     description:
-      "Kidsit AI is an AI app for hard parenting moments. Say what happened, get a short plan with words to say in about 10 seconds. First 3 answers free.",
+      "Kidsit AI is an AI app for hard parenting moments. Say what happened, get a short plan with words to say in about 10 seconds. Free for one child.",
   },
   nav: {
     links: [
@@ -49,7 +49,7 @@ const en = {
   },
   inShort: {
     heading: "Kidsit AI in short",
-    body: "Kidsit AI is an app that gives parents calm, practical guidance for the hard moments of the day. Hold the mic, tell the app what just happened, and get a short plan with words you can say right now. It works on iPhone and Android. Your first 3 guidance answers are free, no account needed. After that, new guidance requires Premium. This site is in English and Hebrew. Kidsit AI is not therapy, not medical or psychological advice, and not a substitute for a human parent coach or a licensed professional.",
+    body: "Kidsit AI is an app that gives parents calm, practical guidance for the hard moments of the day. Hold the mic, tell the app what just happened, and get a short plan with words you can say right now. It works on iPhone and Android. Free for one child, with no time limit (unlimited guidance and history). Premium adds unlimited children and daily/weekly summaries. No account needed. This site is in English and Hebrew. Kidsit AI is not therapy, not medical or psychological advice, and not a substitute for a human parent coach or a licensed professional.",
   },
   hero: {
     h1a: "Calm help for the",
@@ -62,7 +62,7 @@ const en = {
     chipWhisper: "whisper what happened",
     chipTime: "~10 sec to a plan",
     // Hebrew only: the free offer under the hero sub line. English leaves it unset.
-    freeOffer: undefined as string | undefined,
+    freeOffer: "Free for one child, with no time limit (unlimited guidance and history). Premium adds unlimited children and daily/weekly summaries." as string | undefined,
     screenshotAlt:
       "Kidsit AI home screen: ‘What happened with Tom?’ with a press-and-hold microphone button mid-recording",
   },
@@ -98,7 +98,7 @@ const en = {
     ],
   },
   summary: {
-    badge: "New in app 1.0.13",
+    badge: "Premium",
     heading: "A daily or weekly summary, on the device",
     lead: "The summary is built on the device for the open child from moments already stored there, covering either the current week or today, and it does not call a model.",
     detail:
@@ -164,8 +164,8 @@ const en = {
     ],
   },
   pricing: {
-    heading: "Your first 3 guidance answers are free.",
-    sub: "No account needed. After your first 3 answers, new guidance needs Premium. Cancel anytime from your App Store or Google Play subscriptions.",
+    heading: "Free for one child, with no time limit.",
+    sub: "Unlimited guidance and history for one child, no account needed. Premium adds unlimited children and daily/weekly summaries. Cancel anytime from your App Store or Google Play subscriptions.",
     toggleLabel: "Billing period",
     yearlyNote: "That’s $5.00/month, billed yearly.",
     monthlyNote: "Billed monthly.",
@@ -176,19 +176,19 @@ const en = {
     storeApple: "App Store",
     storePlay: "Google Play",
     free: {
-      name: "Try it",
-      desc: "For getting to know the coach.",
-      price: "3 guidance answers free",
-      cadence: "no account needed",
-      features: ["Profile for every child", "Voice or typed moments", "Then new guidance needs Premium"],
+      name: "Free",
+      desc: "For one child, for as long as you like.",
+      price: "Free",
+      cadence: "one child, no time limit",
+      features: ["One child profile", "Unlimited guidance, by voice or typed", "Full history for that child"],
     },
     premium: {
       name: "Premium",
       desc: "Everything, for the whole crew.",
       badge: "Best value",
       features: [
-        "Unlimited moments",
-        "Memory for each child",
+        "Unlimited children",
+        "Daily & weekly summary",
         "Cancel anytime",
       ],
     },
@@ -211,11 +211,11 @@ const en = {
       },
       {
         q: "What is the daily or weekly summary?",
-        a: "In app 1.0.13, Settings turns it on and chooses weekly or daily. The summary is built on the device for the open child from moments already stored there, covering either the current week or today, and it does not call a model. It counts each situation by whether it helped, did not help, or has no rating, and adds up to three fixed sentences about what stands out. On the phone a local reminder can also be set, and its text is a fixed line with no child's name.",
+        a: "It is part of Premium. Settings turns it on and chooses weekly or daily. The summary is built on the device for the open child from moments already stored there, covering either the current week or today, and it does not call a model. It counts each situation by whether it helped, did not help, or has no rating, and adds up to three fixed sentences about what stands out. On the phone a local reminder can also be set, and its text is a fixed line with no child's name.",
       },
       {
         q: "What can I do for free?",
-        a: "Your first 3 guidance answers are free, no account needed. After that, new guidance requires Premium. If you have a subscription, cancel anytime through your App Store or Google Play subscriptions. On iPhone: Settings → [your name] → Subscriptions. On Android: Google Play → Profile → Payments & subscriptions → Subscriptions.",
+        a: "Kidsit AI is free for one child, with no time limit and no account needed: unlimited guidance answers and that child's history. Premium adds unlimited children and daily/weekly summaries. If you have a subscription, cancel anytime through your App Store or Google Play subscriptions. On iPhone: Settings → [your name] → Subscriptions. On Android: Google Play → Profile → Payments & subscriptions → Subscriptions.",
       },
       {
         q: "Is it on Android?",
@@ -263,7 +263,7 @@ const he: Dict = {
   meta: {
     title: "Kidsit AI | אפליקציית הדרכת הורים לרגעים הקשים, בקול",
     description:
-      "Kidsit AI היא אפליקציית AI לרגעים הקשים עם הילד: מספרים בקול מה קרה ומקבלים תוכנית קצרה עם משפטים מדויקים. 3 תשובות ראשונות בחינם. לא תחליף לאיש מקצוע.",
+      "Kidsit AI היא אפליקציית AI לרגעים הקשים עם הילד: מספרים בקול מה קרה ומקבלים תוכנית קצרה עם משפטים מדויקים. חינם לילד אחד. לא תחליף לאיש מקצוע.",
   },
   nav: {
     links: [
@@ -283,7 +283,7 @@ const he: Dict = {
   },
   inShort: {
     heading: "Kidsit AI בקצרה",
-    body: "Kidsit AI היא אפליקציה שנותנת להורים הדרכה רגועה ומעשית לרגעים הקשים של היום. מחזיקים את המיקרופון, מספרים לאפליקציה מה קרה הרגע, ומקבלים תוכנית קצרה עם משפטים שאפשר להגיד כבר עכשיו. היא פועלת באייפון ובאנדרואיד. 3 תשובות ההדרכה הראשונות בחינם, בלי הרשמה. אחר כך, הדרכה חדשה דורשת Premium. האתר בעברית ובאנגלית. Kidsit AI אינה תחליף לייעוץ מקצועי, רפואי או פסיכולוגי, והיא לא טיפול ולא ליווי הורים אישי.",
+    body: "Kidsit AI היא אפליקציה שנותנת להורים הדרכה רגועה ומעשית לרגעים הקשים של היום. מחזיקים את המיקרופון, מספרים לאפליקציה מה קרה הרגע, ומקבלים תוכנית קצרה עם משפטים שאפשר להגיד כבר עכשיו. היא פועלת באייפון ובאנדרואיד. חינם לילד אחד, ללא הגבלת זמן (כולל מענה והיסטוריה). פרימיום מוסיף ילדים ללא הגבלה וסיכום יומי/שבועי. בלי הרשמה. האתר בעברית ובאנגלית. Kidsit AI אינה תחליף לייעוץ מקצועי, רפואי או פסיכולוגי, והיא לא טיפול ולא ליווי הורים אישי.",
   },
   hero: {
     h1a: "עזרה רגועה לרגעים",
@@ -293,7 +293,7 @@ const he: Dict = {
     ctaApple: "App Store",
     ctaPlay: "Google Play",
     ctaSecondary: "צפו איך זה עובד",
-    freeOffer: "3 תשובות ההדרכה הראשונות בחינם, בלי הרשמה. אחר כך, הדרכה חדשה דורשת Premium.",
+    freeOffer: "חינם לילד אחד, ללא הגבלת זמן (כולל מענה והיסטוריה). פרימיום מוסיף ילדים ללא הגבלה וסיכום יומי/שבועי.",
     chipWhisper: "מספרים מה קרה",
     chipTime: "כ-10 שניות לתוכנית",
     screenshotAlt:
@@ -331,7 +331,7 @@ const he: Dict = {
     ],
   },
   summary: {
-    badge: "חדש באפליקציה 1.0.13",
+    badge: "פרימיום",
     heading: "סיכום יומי או שבועי, במכשיר",
     lead: "הסיכום נבנה במכשיר עבור הילד הפתוח, מהרגעים שכבר שמורים שם, לשבוע הנוכחי או להיום, בלי קריאה למודל.",
     detail: "הוא סופר כל סוג מצב לפי עזר, לא עזר או בלי דירוג, ומוסיף עד שלושה משפטים קבועים על מה שבולט.",
@@ -396,8 +396,8 @@ const he: Dict = {
     ],
   },
   pricing: {
-    heading: "3 תשובות ההדרכה הראשונות בחינם.",
-    sub: "בלי הרשמה. אחרי 3 התשובות הראשונות, הדרכה חדשה דורשת Premium. אפשר לבטל בכל רגע דרך המנויים ב-App Store או ב-Google Play.",
+    heading: "חינם לילד אחד, ללא הגבלת זמן.",
+    sub: "מענה והיסטוריה ללא הגבלה לילד אחד, בלי הרשמה. פרימיום מוסיף ילדים ללא הגבלה וסיכום יומי/שבועי. אפשר לבטל בכל רגע דרך המנויים ב-App Store או ב-Google Play.",
     toggleLabel: "תקופת חיוב",
     yearlyNote: "חיוב שנתי.",
     monthlyNote: "חיוב חודשי.",
@@ -408,19 +408,19 @@ const he: Dict = {
     storeApple: "App Store",
     storePlay: "Google Play",
     free: {
-      name: "לנסות",
-      desc: "בשביל להכיר את המאמן.",
-      price: "3 תשובות בחינם",
-      cadence: "בלי הרשמה",
-      features: ["פרופיל לכל ילד", "רגעים בקול או בהקלדה", "אחר כך, הדרכה חדשה דורשת Premium"],
+      name: "חינם",
+      desc: "לילד אחד, כל עוד תרצו.",
+      price: "חינם",
+      cadence: "ילד אחד, ללא הגבלת זמן",
+      features: ["פרופיל לילד אחד", "מענה ללא הגבלה, בקול או בהקלדה", "היסטוריה מלאה לילד"],
     },
     premium: {
       name: "פרימיום",
       desc: "הכול, לכל החבורה.",
       badge: "הכי משתלם",
       features: [
-        "רגעים ללא הגבלה",
-        "זיכרון לכל ילד",
+        "ילדים ללא הגבלה",
+        "סיכום יומי ושבועי",
         "ביטול בכל עת",
       ],
     },
@@ -447,11 +447,11 @@ const he: Dict = {
       },
       {
         q: "מה זה הסיכום היומי או השבועי?",
-        a: "באפליקציה 1.0.13 מפעילים את הסיכום בהגדרות ובוחרים שבועי או יומי. הסיכום נבנה במכשיר עבור הילד הפתוח, מהרגעים שכבר שמורים שם, לשבוע הנוכחי או להיום, בלי קריאה למודל. הוא סופר כל סוג מצב לפי עזר, לא עזר או בלי דירוג, ומוסיף עד שלושה משפטים קבועים על מה שבולט. באפליקציה אפשר גם לקבוע תזכורת מקומית עם משפט קבוע, בלי שם הילד.",
+        a: "הסיכום הוא חלק מפרימיום. מפעילים אותו בהגדרות ובוחרים שבועי או יומי. הסיכום נבנה במכשיר עבור הילד הפתוח, מהרגעים שכבר שמורים שם, לשבוע הנוכחי או להיום, בלי קריאה למודל. הוא סופר כל סוג מצב לפי עזר, לא עזר או בלי דירוג, ומוסיף עד שלושה משפטים קבועים על מה שבולט. באפליקציה אפשר גם לקבוע תזכורת מקומית עם משפט קבוע, בלי שם הילד.",
       },
       {
         q: "מה אפשר לעשות בחינם?",
-        a: "3 תשובות ההדרכה הראשונות בחינם, בלי הרשמה. אחר כך, הדרכה חדשה דורשת Premium. ביטול בכל רגע. באייפון: הגדרות ← [השם שלכם] ← מנויים. באנדרואיד: Google Play ← פרופיל ← תשלומים ומנויים ← מנויים.",
+        a: "Kidsit AI חינם לילד אחד, ללא הגבלת זמן ובלי הרשמה: מענה ללא הגבלה והיסטוריה של הילד. פרימיום מוסיף ילדים ללא הגבלה וסיכום יומי/שבועי. ביטול בכל רגע. באייפון: הגדרות ← [השם שלכם] ← מנויים. באנדרואיד: Google Play ← פרופיל ← תשלומים ומנויים ← מנויים.",
       },
       {
         q: "יש גרסה לאנדרואיד?",

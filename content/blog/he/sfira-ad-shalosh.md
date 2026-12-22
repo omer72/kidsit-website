@@ -98,7 +98,7 @@ tldr: ["ספירה עד 3 יכולה להביא ציות מהיר ברגע עצ�
 
 ברגע שהגבול צריך להיאמר עכשיו, קשה לנסח מחדש משפט שלם. ב-[**Kidsit AI**](https://kidsit.ai/he) לוחצים על המיקרופון, אומרים מה קורה, ותוך כמה שניות מקבלים: הסבר קצר, שלוש פעולות עם משפט מדויק להגיד, ומשפט חם לפני השינה. האפליקציה זוכרת את הרגעים של כל ילד.
 
-**3 תשובות ההדרכה הראשונות בחינם, בלי הרשמה. אחר כך, הדרכה חדשה דורשת Premium.** [להורדה ב-App Store](https://apps.apple.com/us/app/parent-coach-ai-kidsit/id6769443099) · [להורדה ב-Google Play](https://play.google.com/store/apps/details?id=ai.kidsit.app)
+**חינם לילד אחד, ללא הגבלת זמן (כולל מענה והיסטוריה), בלי הרשמה. פרימיום מוסיף ילדים ללא הגבלה וסיכום יומי/שבועי.** [להורדה ב-App Store](https://apps.apple.com/us/app/parent-coach-ai-kidsit/id6769443099) · [להורדה ב-Google Play](https://play.google.com/store/apps/details?id=ai.kidsit.app)
 
 ## שאלות נפוצות
 

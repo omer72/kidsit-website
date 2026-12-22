@@ -8,11 +8,11 @@ export const CTA_MARKER = "<!-- cta -->";
 const COPY = {
   he: {
     title: "רוצים משפט לרגע הזה, לילד שלכם?",
-    body: "החזיקו את המיקרופון וספרו מה קרה. Kidsit תבנה לכם תוכנית קצרה. נסו את שלוש תשובות ההדרכה הראשונות בחינם.",
+    body: "החזיקו את המיקרופון וספרו מה קרה. Kidsit תבנה לכם תוכנית קצרה. חינם לילד אחד, ללא הגבלת זמן.",
   },
   en: {
     title: "Want the sentence for this moment, for your own child?",
-    body: "Hold the mic and say what happened. Kidsit builds you a short plan. Your first 3 guidance answers are free.",
+    body: "Hold the mic and say what happened. Kidsit builds you a short plan. Free for one child, with no time limit.",
   },
 } as const;
 

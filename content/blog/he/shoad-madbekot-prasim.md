@@ -58,7 +58,7 @@ tldr: ["מדבקה על כל התנהגות טובה עובדת לטווח קצ�
 
 לפעמים הקושי הוא לנסח בשטח משוב מילולי ספציפי במקום "כל הכבוד" כללי. ב-[**Kidsit AI**](https://kidsit.ai/he) לוחצים על המיקרופון, מתארים מה קרה, ותוך כמה שניות מקבלים ניסוח מדויק שאפשר להגיד עכשיו, בלי להפוך את הרגע לעסקה.
 
-**3 תשובות ההדרכה הראשונות בחינם, בלי הרשמה. אחר כך, הדרכה חדשה דורשת Premium.** [להורדה ב-App Store](https://apps.apple.com/us/app/parent-coach-ai-kidsit/id6769443099) · [להורדה ב-Google Play](https://play.google.com/store/apps/details?id=ai.kidsit.app)
+**חינם לילד אחד, ללא הגבלת זמן (כולל מענה והיסטוריה), בלי הרשמה. פרימיום מוסיף ילדים ללא הגבלה וסיכום יומי/שבועי.** [להורדה ב-App Store](https://apps.apple.com/us/app/parent-coach-ai-kidsit/id6769443099) · [להורדה ב-Google Play](https://play.google.com/store/apps/details?id=ai.kidsit.app)
 
 ## שאלות נפוצות
 

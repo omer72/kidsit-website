@@ -10,6 +10,7 @@ export const DESCRIPTION: Record<Lang, string> = {
 
 // Drafted from what the site, the app, and the FAQ already say. Needs a legal read before it's final.
 // The Hebrew version is a translation of the English one; keep the two in sync.
+// Updated December 22, 2026: free for one child; the free-answers counter becomes a daily answers counter; 'digest' paywall entry.
 // Updated November 11, 2026: OpenAI models are gpt-6-luna (guidance) and gpt-transcribe (voice).
 // Updated November 26, 2026: disclose blog comments (name and optional email; no phone; moderation and deletion).
 // Updated November 19, 2026: funnel reports the full app version (major.minor.patch) and, on the paywall step, the entry point.
@@ -23,7 +24,7 @@ export const DESCRIPTION: Record<Lang, string> = {
 export const DOCS: Record<Lang, LegalDoc> = {
   en: {
     title: "Privacy Policy",
-    updated: "December 17, 2026",
+    updated: "December 22, 2026",
     intro: `Kidsit AI ("the app") is committed to protecting your privacy and the privacy of your children. This policy explains how we collect, use, and protect your information.`,
     sections: [
       {
@@ -50,10 +51,10 @@ export const DOCS: Record<Lang, LegalDoc> = {
             <ul className="mt-3 list-disc space-y-2 ps-5">
               <li>OpenAI: gpt-6-luna writes guidance and gpt-transcribe transcribes voice, as described above. OpenAI&apos;s privacy policy applies to that processing.</li>
               <li>Netlify: hosts the guidance and transcription functions. Those requests pass through Netlify. Netlify&apos;s logs can include an IP address. Anonymous insights are not sent to Netlify, and we do not copy that IP into the insights database.</li>
-              <li>RevenueCat: checks whether a subscription is active. The app sends RevenueCat an app user id, and the Netlify function can send that same id when it checks the entitlement. It also holds the install source (iOS and Android) and the free-answers counter described under “App usage counts, install source and free answers”. Apple or Google bills you. We never see your card number.</li>
+              <li>RevenueCat: checks whether a subscription is active. The app sends RevenueCat an app user id, and the Netlify function can send that same id when it checks the entitlement. It also holds the install source (iOS and Android) and the daily answers counter described under “App usage counts, install source and daily answers”. Apple or Google bills you. We never see your card number.</li>
               <li>Insert Affiliate: if you open the app from an affiliate link, an affiliate identifier is stored on the RevenueCat subscriber. It is not sent with anonymous insights.</li>
               <li>Vercel: hosts this website (kidsit.ai) and the endpoints for anonymous insights, funnel counts, and blog comments. Vercel request logs include IP addresses for the retention period of the plan. We do not copy the IP address or the request body into our database.</li>
-              <li>Neon: Postgres, connected to our Vercel project, stores anonymous insight submissions you choose to send, the daily funnel counters, and blog comments. See “Weekly digest and anonymous insights”, “App usage counts, install source and free answers”, and “Blog comments”.</li>
+              <li>Neon: Postgres, connected to our Vercel project, stores anonymous insight submissions you choose to send, the daily funnel counters, and blog comments. See “Weekly digest and anonymous insights”, “App usage counts, install source and daily answers”, and “Blog comments”.</li>
               <li>Google: Google Analytics 4 and store-click measurement on this website only, after you accept cookies. They do not receive what you enter in the app. Details are under “Cookies and local storage”.</li>
               <li>Meta Platforms: the Meta Pixel on this website only, after you accept analytics cookies, to measure our ads and site visits. It does not receive what you enter in the app. Details are under “Cookies and local storage”.</li>
             </ul>
@@ -120,7 +121,7 @@ export const DOCS: Record<Lang, LegalDoc> = {
       },
       {
         id: "funnel",
-        h: "App usage counts, install source and free answers",
+        h: "App usage counts, install source and daily answers",
         p: (
           <>
             <p>
@@ -129,7 +130,7 @@ export const DOCS: Record<Lang, LegalDoc> = {
               moment, and seeing or closing the subscription screen. Each of these steps is sent once per install.
               Starting a trial or a subscription (including with an offer code, or from the App Store or Google Play) is
               sent once for each trial or subscription that starts, and restoring a purchase is not counted. A report contains only the step name, whether the device is iOS or Android, the app language, the
-              app version (for example 1.0.14), for the step of seeing the subscription screen which part of the app opened it (after the first moment, at the free-answer limit, when adding a child, or from settings), and the install source, if there was one (the utm_source value: on Android from the Google
+              app version (for example 1.0.14), for the step of seeing the subscription screen which part of the app opened it (after the first moment or at the free-answer limit in older app versions, when opening the daily or weekly summary, when adding a child, or from settings), and the install source, if there was one (the utm_source value: on Android from the Google
               Play link or a kidsit.ai link, and on iOS from a kidsit.ai link). It contains no user, device, install, or RevenueCat identifier, no child
               data, no story text, and no cookies. The server adds the day (UTC) and keeps only a daily counter for each
               combination; it does not keep a row per report. The counters are stored in Neon Postgres through Vercel.
@@ -146,15 +147,16 @@ export const DOCS: Record<Lang, LegalDoc> = {
               to subscriptions. On iOS and Android, if you open the app from a kidsit.ai link that carries campaign
               parameters, the app keeps the same values and stores them on your RevenueCat subscriber in the same way,
               and on iOS it also stores the App Store campaign token from the link. The app also stores there which
-              part of the app opened the subscription screen (after the first moment, at the free-answer limit, when
+              part of the app opened the subscription screen (after the first moment or at the free-answer limit in older app versions, when opening the daily or weekly summary, when
               adding a child, or from settings), so we can see where trials and subscriptions start. There is still no
               Kidsit account, and these values are not linked to your name.
             </p>
             <p className="mt-2">
-              Free answers counter. Your first 3 guidance answers are free. To count them, our Netlify function stores
-              one number, how many free answers have been used, as an attribute on your RevenueCat subscriber, linked to
-              the RevenueCat app user id. It does not include the story, the answer, or anything about your child.
-              Subscribers are not counted.
+              Daily answers counter. Kidsit AI is free for one child with unlimited guidance, within a daily fair-use
+              limit. To apply that limit, our Netlify function stores today’s date (UTC) and how many answers you received
+              that day, as an attribute on your RevenueCat subscriber, linked to the RevenueCat app user id. It does not
+              include the story, the answer, or anything about your child. Subscribers are not counted. Older app versions
+              stored a single number, how many free answers had been used, in the same way.
             </p>
           </>
         ),
@@ -318,7 +320,7 @@ export const DOCS: Record<Lang, LegalDoc> = {
   },
   he: {
     title: "מדיניות פרטיות",
-    updated: "17 בדצמבר 2026",
+    updated: "22 בדצמבר 2026",
     intro: `Kidsit AI‏ ("האפליקציה") מחויבת להגנה על פרטיותכם ועל פרטיות ילדיכם. מדיניות זו מסבירה כיצד אנו אוספים מידע, משתמשים בו ומגנים עליו.`,
     sections: [
       {
@@ -345,7 +347,7 @@ export const DOCS: Record<Lang, LegalDoc> = {
             <ul className="mt-3 list-disc space-y-2 ps-5">
               <li>OpenAI: ‏gpt-6-luna כותב את ההדרכה, ו-gpt-transcribe מתמלל קול, כמתואר לעיל. מדיניות הפרטיות של OpenAI חלה על העיבוד הזה.</li>
               <li>Netlify: מארח את פונקציות ההדרכה והתמלול. הבקשות האלה עוברות דרך Netlify. בלוגים של Netlify עשויה להופיע כתובת IP. תובנות אנונימיות אינן נשלחות ל-Netlify, ואיננו מעתיקים את כתובת ה-IP הזו למסד התובנות.</li>
-              <li>RevenueCat: בודק אם מנוי פעיל. האפליקציה שולחת ל-RevenueCat מזהה משתמש של האפליקציה, ופונקציית Netlify יכולה לשלוח את אותו מזהה כשהיא בודקת זכאות. אצלו נשמרים גם מקור ההתקנה (iOS ו-Android) ומונה תשובות החינם, כמתואר בסעיף „ספירות שימוש, מקור ההתקנה ותשובות חינם”. Apple או Google מחייבות אתכם. איננו רואים את מספר כרטיס האשראי.</li>
+              <li>RevenueCat: בודק אם מנוי פעיל. האפליקציה שולחת ל-RevenueCat מזהה משתמש של האפליקציה, ופונקציית Netlify יכולה לשלוח את אותו מזהה כשהיא בודקת זכאות. אצלו נשמרים גם מקור ההתקנה (iOS ו-Android) ומונה התשובות היומי, כמתואר בסעיף „ספירות שימוש, מקור ההתקנה ומונה תשובות יומי”. Apple או Google מחייבות אתכם. איננו רואים את מספר כרטיס האשראי.</li>
               <li>Insert Affiliate: אם פתחתם את האפליקציה מקישור שותפים, מזהה שותף נשמר אצל המנוי ב-RevenueCat. הוא אינו נשלח עם תובנות אנונימיות.</li>
               <li>Vercel: מארח את האתר הזה (kidsit.ai) ואת נקודות הקצה של התובנות האנונימיות, של ספירות המשפך ושל תגובות הבלוג. בלוגי הבקשות של Vercel מופיעות כתובות IP, למשך השמירה של התוכנית. איננו מעתיקים את כתובת ה-IP או את גוף הבקשה למסד שלנו.</li>
               <li>Neon: ‏Postgres, המחובר לפרויקט Vercel שלנו, שומר שליחות של תובנות אנונימיות שאתם בוחרים לשלוח, את מוני המשפך היומיים ואת תגובות הבלוג. ראו „סיכום שבועי ותובנות אנונימיות”, „ספירות שימוש, מקור ההתקנה ותשובות חינם” ו„תגובות בבלוג”.</li>
@@ -411,7 +413,7 @@ export const DOCS: Record<Lang, LegalDoc> = {
       },
       {
         id: "funnel",
-        h: "ספירות שימוש, מקור ההתקנה ותשובות חינם",
+        h: "ספירות שימוש, מקור ההתקנה ומונה תשובות יומי",
         p: (
           <>
             <p>
@@ -419,7 +421,7 @@ export const DOCS: Record<Lang, LegalDoc> = {
               האפליקציה, הוספת ילד ראשון, שליחת רגע ראשון, קבלת תשובה ראשונה, דירוג רגע, והצגה או סגירה של מסך המנוי.
               כל אחד מהשלבים האלה נשלח פעם אחת לכל התקנה. התחלת ניסיון או מנוי (כולל בקוד הטבה, או מתוך ה-App Store או
               Google Play) נשלחת פעם אחת לכל ניסיון או מנוי שמתחיל, ושחזור רכישה אינו נספר. הדיווח כולל רק את שם השלב, אם המכשיר הוא iOS או Android, את
-              שפת האפליקציה, את גרסת האפליקציה (למשל 1.0.14), בשלב הצגת מסך המנוי גם מאיזה חלק באפליקציה הוא נפתח (אחרי הרגע הראשון, בסוף התשובות בחינם, בהוספת ילד או מההגדרות), וגם את מקור ההתקנה, אם היה כזה (ערך utm_source: ב-Android מהקישור ל-Google Play
+              שפת האפליקציה, את גרסת האפליקציה (למשל 1.0.14), בשלב הצגת מסך המנוי גם מאיזה חלק באפליקציה הוא נפתח (אחרי הרגע הראשון או בסוף התשובות בחינם בגרסאות קודמות של האפליקציה, בפתיחת הסיכום היומי או השבועי, בהוספת ילד או מההגדרות), וגם את מקור ההתקנה, אם היה כזה (ערך utm_source: ב-Android מהקישור ל-Google Play
               או מקישור ל-kidsit.ai, וב-iOS מקישור ל-kidsit.ai). הוא אינו כולל מזהה משתמש, מכשיר, התקנה או RevenueCat, מידע על ילדים,
               טקסט של סיפור או עוגיות. השרת מוסיף את היום (UTC) ושומר רק מונה יומי לכל צירוף; הוא לא שומר רשומה לכל
               דיווח. המונים נשמרים ב-Neon Postgres דרך Vercel. בלוגי הבקשות של Vercel מופיעות כתובות IP, לפי משך השמירה
@@ -434,13 +436,14 @@ export const DOCS: Record<Lang, LegalDoc> = {
               האפליקציה ב-RevenueCat, כדי שנוכל לראות אילו ערוצים מביאים מנויים. ב-iOS וב-Android, אם פתחתם את
               האפליקציה מקישור ל-kidsit.ai שכולל פרמטרי קמפיין, האפליקציה שומרת את אותם ערכים אצל המנוי שלכם
               ב-RevenueCat באותו אופן, וב-iOS גם את אסימון הקמפיין של ה-App Store מהקישור. האפליקציה שומרת שם גם מאיזה
-              חלק באפליקציה נפתח מסך המנוי (אחרי הרגע הראשון, בסוף התשובות בחינם, בהוספת ילד או מההגדרות), כדי שנוכל
+              חלק באפליקציה נפתח מסך המנוי (אחרי הרגע הראשון או בסוף התשובות בחינם בגרסאות קודמות של האפליקציה, בפתיחת הסיכום היומי או השבועי, בהוספת ילד או מההגדרות), כדי שנוכל
               לראות מאיפה מתחילים ניסיונות ומנויים. עדיין אין חשבון Kidsit, והערכים האלה אינם מקושרים לשמכם.
             </p>
             <p className="mt-2">
-              מונה תשובות החינם. שלוש תשובות ההדרכה הראשונות ניתנות בחינם. כדי לספור אותן, פונקציית Netlify שלנו שומרת מספר אחד,
-              כמה תשובות חינם כבר התקבלו, כמאפיין של המנוי שלכם ב-RevenueCat, מקושר למזהה המשתמש של האפליקציה
-              ב-RevenueCat. הוא אינו כולל את הסיפור, את התשובה או מידע על הילד. אצל מנויים לא סופרים.
+              מונה תשובות יומי. Kidsit AI חינם לילד אחד עם מענה ללא הגבלה, במסגרת מגבלת שימוש הוגן יומית. כדי להחיל אותה,
+              פונקציית Netlify שלנו שומרת את התאריך של היום (UTC) וכמה תשובות קיבלתם באותו יום, כמאפיין של המנוי שלכם
+              ב-RevenueCat, מקושר למזהה המשתמש של האפליקציה ב-RevenueCat. הוא אינו כולל את הסיפור, את התשובה או מידע על
+              הילד. אצל מנויים לא סופרים. גרסאות קודמות של האפליקציה שמרו באותו אופן מספר אחד, כמה תשובות חינם כבר התקבלו.
             </p>
           </>
         ),

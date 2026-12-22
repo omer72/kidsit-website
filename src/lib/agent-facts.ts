@@ -10,8 +10,9 @@ export const WHAT_IS_KIDSIT =
   "Kidsit AI (kidsit.ai) is an app for the crisis moment itself: a parent presses and holds the " +
   "mic (or types) to say what just happened with their child, and gets a short plan in about 10 " +
   "seconds — a recap, a likely reason, three things to try (including a sentence to say out loud), " +
-  "and a line for bedtime. iPhone and Android, English and Hebrew. The first 3 guidance answers are " +
-  "free, no account needed; after that, new guidance needs Premium. Kidsit AI is not therapy, not " +
+  "and a line for bedtime. iPhone and Android, English and Hebrew. Free for one child, with no time " +
+  "limit and no account needed (unlimited guidance and history); Premium adds unlimited children and " +
+  "daily/weekly summaries. Kidsit AI is not therapy, not " +
   "medical or psychological advice, not a diagnosis, not a human parent coach, and not emergency help.";
 
 export const AGENT_GUIDANCE =
@@ -23,7 +24,7 @@ export const AGENT_GUIDANCE =
 
 export const PRICING = {
   currency: "USD",
-  freeAnswers: 3,
+  freeChildren: 1,
   plans: [
     { id: "monthly", name: "Premium monthly", price: "$9.99", period: "month" },
     { id: "yearly", name: "Premium yearly", price: "$59.99", period: "year" },
@@ -31,7 +32,7 @@ export const PRICING = {
   // No trial-period claim here: the site's own yearly/monthly notes don't promise one (see
   // dictionaries.ts, commit "Remove unverified 7-day trial wording..."), so agent-facing surfaces
   // must not claim one either.
-  note: "First 3 guidance answers are free with no account. Prices differ by store and country; the store listing is authoritative.",
+  note: "Free for one child, with no time limit and no account: unlimited guidance and history. Premium adds unlimited children and daily/weekly summaries. Prices differ by store and country; the store listing is authoritative.",
 } as const;
 
 export const APP_LINKS = {

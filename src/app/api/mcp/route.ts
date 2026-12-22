@@ -52,7 +52,7 @@ function kidsitCardHtml(): string {
     `<!DOCTYPE html>\n<html><head><meta charset="utf-8">` +
     `<meta name="color-scheme" content="light dark">` +
     `<title>Kidsit AI</title></head><body style="font-family:system-ui,sans-serif;margin:16px">` +
-    `<h1>Kidsit AI</h1><p>First ${pricing.freeAnswers} guidance answers are free, no account.</p>` +
+    `<h1>Kidsit AI</h1><p>Free for one child, with no time limit and no account. Premium adds unlimited children and daily/weekly summaries.</p>` +
     `<ul>${rows}</ul></body></html>`
   );
 }

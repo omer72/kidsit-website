@@ -62,7 +62,7 @@ function homeOffers(lang: Lang) {
       {
         "@type": "Offer",
         name: "Free",
-        description: "שלוש תשובות ההדרכה הראשונות בחינם, בלי חשבון",
+        description: "חינם לילד אחד, ללא הגבלת זמן (כולל מענה והיסטוריה), בלי חשבון",
         ...p.freeIls,
       },
       paidOffer("Premium monthly (Google Play, Israel)", PLAY_STORE_URL, p.playIlMonthly.price, p.playIlMonthly.priceCurrency, "MON"),
@@ -75,7 +75,7 @@ function homeOffers(lang: Lang) {
     {
       "@type": "Offer",
       name: "Free",
-      description: "First 3 guidance answers free, no account",
+      description: "Free for one child, with no time limit (unlimited guidance and history), no account",
       ...p.freeUsd,
     },
     paidOffer("Premium monthly (App Store)", APP_STORE_URL, p.appleUsdMonthly.price, p.appleUsdMonthly.priceCurrency, "MON"),

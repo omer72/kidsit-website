@@ -177,7 +177,7 @@ tldr: ["בשיא הסערה: פחות מילים, קול נמוך, ובטיחו�
 
 Busy single mom1 כתבה ב־App Store שהעצות מעשיות וזמינות בדיוק כשצריך אותן. OzzyL10 הוסיף שהאפליקציה עוזרת גם ברגע עצמו וגם להבין את התמונה שמאחורי ההתנהגות. זה בדיוק הגשר בין רשימת משפטים כללית לבין המילים שמתאימות *לילד שלכם* הערב.
 
-נסו את Kidsit: 3 תשובות ההדרכה הראשונות בחינם, בלי הרשמה. אחר כך, הדרכה חדשה דורשת Premium. [App Store](https://apps.apple.com/us/app/parent-coach-ai-kidsit/id6769443099) · [Google Play](https://play.google.com/store/apps/details?id=ai.kidsit.app) · [לאתר בעברית](https://kidsit.ai/he)
+נסו את Kidsit: חינם לילד אחד, ללא הגבלת זמן (כולל מענה והיסטוריה), בלי הרשמה. פרימיום מוסיף ילדים ללא הגבלה וסיכום יומי/שבועי. [App Store](https://apps.apple.com/us/app/parent-coach-ai-kidsit/id6769443099) · [Google Play](https://play.google.com/store/apps/details?id=ai.kidsit.app) · [לאתר בעברית](https://kidsit.ai/he)
 
 ---
 
