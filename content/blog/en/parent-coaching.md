@@ -111,7 +111,7 @@ These are moments that come back, and each one has its own words for the moment.
 - Tantrums, including what to say in the moment.
 - Sleep, and evenings that start with "one more drink" and "one more story".
 - Goodbye at the daycare door.
-- Fights between siblings: fights between siblings.
+- Fights between siblings.
 - Hitting.
 - Setting limits without yelling.
 - The moment the screen goes off.
