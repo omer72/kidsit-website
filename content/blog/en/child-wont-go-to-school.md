@@ -8,6 +8,7 @@ primary_query: "child won't go to school"
 secondary_queries: ["child doesn't want to go to school", "my child refuses to go to school", "school refusal", "child crying before school", "child complains of stomachache before school", "school anxiety child"]
 topic: boundaries-family
 age_range: 5-12
+tldr: ["On the morning itself, say little, calmly: \"I can see this is hard for you. We're going to school, and I'm with you.\"", "Save the conversation for a calm time, in the afternoon or evening.", "If the refusal keeps coming back, talk to the teacher and the school counselor."]
 ---
 
 # Child won't go to school? What to say in the morning, how to find out what's going on, and when to involve the school
@@ -20,11 +21,11 @@ It's half past seven. The backpack is by the door, and your child is still in pa
 
 ## What to say in the morning when your child won't leave
 
-There isn't time for a long talk in the morning, and it usually doesn't help anyway. [HealthyChildren.org, from the American Academy of Pediatrics](https://www.healthychildren.org/English/health-issues/conditions/emotional-problems/Pages/School-Avoidance.aspx), suggests keeping discussions about physical symptoms or anxieties to a minimum on school mornings, and, for example, not asking your child how they feel.
+There isn't time for a long talk in the morning, and it usually doesn't help anyway. HealthyChildren.org, from the American Academy of Pediatrics, suggests keeping discussions about physical symptoms or anxieties to a minimum on school mornings, and, for example, not asking your child how they feel.
 
 ### Three steps, before the words
 
-1. **Lower your voice.** [Raising Children Network](https://raisingchildren.net.au/school-age/school-learning/school-refusal/school-refusal) says that if your child sees you worried, stressed or frustrated, it can make their anxiety worse.
+1. **Lower your voice.** Raising Children Network says that if your child sees you worried, stressed or frustrated, it can make their anxiety worse.
 2. **Don't get pulled into an argument.** One or two sentences, then keep getting ready.
 3. **Leave room for small choices.** Raising Children Network suggests direct statements, or choices that don't give your child the chance to say no, such as "Will you have your breakfast or your shower first?"
 
@@ -45,17 +46,17 @@ Raising Children Network suggests a similar line: "I can see you're worried abou
 - **Not "there's nothing to be scared of".** A child who is upset needs to know you take their feelings seriously. Try "I can see this feels scary to you" instead.
 - **Not "why do you do this to me every morning".** In a calm moment, ask instead: "What's the hardest part of school for you right now?"
 - **Don't compare them to a sibling or a friend.** It adds shame to the distress.
-- **Don't threaten.** A threat doesn't teach a child how to cope. Noticing each small step works better. More swaps for threats: [what to say instead of threats](/en/blog/instead-of-threats).
+- **Don't threaten.** A threat doesn't teach a child how to cope. Noticing each small step works better. You can prepare a few swaps for threats ahead of time.
 
 ### When they cry and won't move
 
-Sometimes a child cries, lies on the floor or shuts themselves in their room. [Raising Children Network](https://raisingchildren.net.au/school-age/school-learning/school-refusal/school-refusal) describes children who cry, yell or scream, hide, refuse to move, or beg not to go. In that moment you don't have to solve the problem. Stay close, say little, and give them time to calm down. If the crying turns into a full meltdown, stay close and keep your words few and calm until it passes.
+Sometimes a child cries, lies on the floor or shuts themselves in their room. Raising Children Network describes children who cry, yell or scream, hide, refuse to move, or beg not to go. In that moment you don't have to solve the problem. Stay close, say little, and give them time to calm down. If the crying turns into a full meltdown, stay close and keep your words few and calm until it passes.
 
 <!-- cta -->
 
 ## Why your child doesn't want to go to school
 
-There's no single reason. [HealthyChildren.org](https://www.healthychildren.org/English/health-issues/conditions/emotional-problems/Pages/School-Avoidance.aspx) uses "school avoidance", sometimes called school refusal or school phobia, for a child who regularly resists going to school.
+There's no single reason. HealthyChildren.org uses "school avoidance", sometimes called school refusal or school phobia, for a child who regularly resists going to school.
 
 ### Possible reasons
 
@@ -65,7 +66,7 @@ There's no single reason. [HealthyChildren.org](https://www.healthychildren.org/
 - **Worries about using the bathroom at school.** HealthyChildren lists anxieties over toileting in a public bathroom.
 - **Something happening at home.** Raising Children Network suggests thinking about whether something at home is making it hard for your child to leave, such as a recent move, or worry about someone at home.
 
-[Kids Helpline](https://www.kidshelpline.com.au/parents/issues/school-refusal/) writes that school refusal isn't a case of your child being "difficult", and that the core issue is your child's emotional distress about school. Keep in mind that children can't always explain what's bothering them. HealthyChildren says school-avoiding children may have a hard time telling you what is causing their discomfort.
+Kids Helpline writes that school refusal isn't a case of your child being "difficult", and that the core issue is your child's emotional distress about school. Keep in mind that children can't always explain what's bothering them. HealthyChildren says school-avoiding children may have a hard time telling you what is causing their discomfort.
 
 ### A stomachache or headache in the morning
 
@@ -77,7 +78,7 @@ HealthyChildren says the longer a child stays home, the more difficult their eve
 
 ## How to find out what's going on, without an interrogation
 
-In the afternoon or evening, when nobody is rushing, you can ask. [Kids Helpline](https://www.kidshelpline.com.au/parents/issues/school-refusal/) suggests being curious and non-judgmental, and not pushing too hard, because it might take time for your child to sort out their thoughts and feelings.
+In the afternoon or evening, when nobody is rushing, you can ask. Kids Helpline suggests being curious and non-judgmental, and not pushing too hard, because it might take time for your child to sort out their thoughts and feelings.
 
 Questions you could try, in Kidsit's wording:
 
@@ -120,8 +121,8 @@ Consider getting help if:
 Where to turn:
 
 - **The teacher and the school counselor** at your child's school.
-- **Your child's pediatrician.** Outside Israel: [find a pediatrician on HealthyChildren (AAP)](https://www.healthychildren.org/English/tips-tools/find-pediatrician/Pages/Pediatrician-Referral-Service.aspx).
-- **[Parent coaching](/en/blog/parent-coaching)**: which kind of help fits you.
+- **Your child's pediatrician.** Outside Israel: find a pediatrician on HealthyChildren (AAP).
+- **Parent coaching**: which kind of help fits you.
 - If you, the parent, are overwhelmed: **ERAN (Israel)**, emotional first aid by phone and online, anonymous. **1201**: [eran.org.il](https://www.eran.org.il/) · Parents' line **\*9061**: [ERAN for parents](https://www.eran.org.il/eran-for-the-community/parents/).
 - In an emergency, call your local emergency services.
 
@@ -158,7 +159,7 @@ Where to turn:
 
 At half past seven in the morning it's hard to remember what to say. In Kidsit, say or type what happened, for example: "Seven years old, won't get dressed, says his stomach hurts and he's not going to school." In about ten seconds you get a short plan: a summary, why it may be happening, three actions with exact words, and a connection line.
 
-It's an everyday tool: not therapy, not medical advice, and not a human parent guide. It doesn't diagnose and doesn't replace a professional. More on what it is and where the line is: [Kidsit vs ChatGPT](/en/blog/kidsit-vs-chatgpt).
+It's an everyday tool: not therapy, not medical advice, and not a human parent guide. It doesn't diagnose and doesn't replace a professional. It helps to know more about what it is and where the line is.
 
 Your first 3 guidance answers are free, no account needed. After that, new guidance requires Premium. [App Store](https://apps.apple.com/us/app/parent-coach-ai-kidsit/id6769443099) · [Google Play](https://play.google.com/store/apps/details?id=ai.kidsit.app) · [Kidsit in English](https://kidsit.ai/en).
 

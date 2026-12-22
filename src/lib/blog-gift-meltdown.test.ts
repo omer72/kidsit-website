@@ -24,9 +24,10 @@ test("gift post HE: one rehearsal line in the prose, the pull quote and the FAQ;
   assert.ok(!en.includes("what you really thought"));
 });
 
-test("gift post: the full-meltdown cross-links stay inside each language and the targets exist", () => {
-  assert.ok(he.includes("](/he/blog/kibui-masach)"));
-  assert.ok(en.includes("](/en/blog/screen-time-meltdown)"));
+test("gift post: no cross-links to other posts remain, and any blog link stays inside its language", () => {
+  // Links to other blog posts were removed from all post bodies; any internal blog link left must stay in its own language.
+  assert.ok(!he.includes("](/he/blog/kibui-masach)"));
+  assert.ok(!en.includes("](/en/blog/screen-time-meltdown)"));
   assert.ok(!/\]\(\/en\//.test(he), "HE post links an EN page");
   assert.ok(!/\]\(\/he\//.test(en), "EN post links a HE page");
   for (const [lang, body] of [["he", he], ["en", en]] as const) {

@@ -8,6 +8,7 @@ primary_query: "morning rush with kids"
 secondary_queries: ["getting kids out the door without yelling", "morning routine for kids", "calm school mornings", "how to get kids ready in the morning", "child won't get up in the morning", "morning meltdowns"]
 topic: boundaries-family
 age_range: 3-10
+tldr: ["Most of the work happens the night before: clothes, bag and food ready, and a fixed order for the morning.", "In the morning, wake them gently, offer a small choice, and give a heads-up before each change.", "If you did yell, you can repair it later, even in a few words."]
 ---
 
 # Morning rush: how to leave the house without yelling, and what to say when your child stalls
@@ -20,7 +21,7 @@ It's ten past seven. One child is still in bed, another is looking for a shoe, a
 
 ## Why mornings are so hard
 
-Mornings ask a child for a lot of quick changes: out of bed, out of pajamas, into clothes, breakfast, out the door. [Huckleberry](https://huckleberrycare.com/blog/how-to-get-your-kids-out-the-door-on-time-without-the-morning-meltdown) writes that many children struggle with shifting from one activity to another, and that the resistance can show up as stalling, whining or meltdowns. According to Huckleberry, these reactions are often less about defiance and more about needing help with emotional regulation.
+Mornings ask a child for a lot of quick changes: out of bed, out of pajamas, into clothes, breakfast, out the door. Huckleberry writes that many children struggle with shifting from one activity to another, and that the resistance can show up as stalling, whining or meltdowns. According to Huckleberry, these reactions are often less about defiance and more about needing help with emotional regulation.
 
 Other things that make mornings harder, according to Huckleberry:
 
@@ -51,7 +52,7 @@ Huckleberry suggests starting the day with soft lighting and calming music, inst
 
 ### A fixed order they can see
 
-[Boys Town National Research Hospital](https://www.boystownhospital.org/knowledge-center/making-mornings-manageable) suggests listing the morning tasks in the order they are to be done, and posting the list where your child can see it, using drawings and pictures for younger children. A list might include getting dressed, eating breakfast, brushing teeth, and putting on a coat and grabbing the backpack by the door.
+Boys Town National Research Hospital suggests listing the morning tasks in the order they are to be done, and posting the list where your child can see it, using drawings and pictures for younger children. A list might include getting dressed, eating breakfast, brushing teeth, and putting on a coat and grabbing the backpack by the door.
 
 ### Give a heads-up before a change
 
@@ -113,9 +114,9 @@ Most hard mornings are part of life with children, not a sign of a problem. Talk
 
 Where to turn:
 
-- **Your child's pediatrician.** Outside Israel: [find a pediatrician on HealthyChildren (AAP)](https://www.healthychildren.org/English/tips-tools/find-pediatrician/Pages/Pediatrician-Referral-Service.aspx).
+- **Your child's pediatrician.** Outside Israel: find a pediatrician on HealthyChildren (AAP).
 - **The teacher or school counselor** at daycare or school.
-- **[Parent coaching](/en/blog/parent-coaching)**: which kind of help fits you.
+- **Parent coaching**: which kind of help fits you.
 - If you, the parent, are overwhelmed: **ERAN (Israel)**, emotional first aid by phone and online, anonymous. **1201**: [eran.org.il](https://www.eran.org.il/) · Parents' line **\*9061**: [ERAN for parents](https://www.eran.org.il/eran-for-the-community/parents/).
 - In an emergency, call your local emergency services.
 
@@ -152,7 +153,7 @@ Where to turn:
 
 At ten past seven it's hard to remember what to say. In Kidsit, say or type what happened, for example: "Five years old, won't get dressed, we're looking for a shoe, and I'm already late." In about ten seconds you get a short plan: a summary, why it may be happening, three actions with exact words, and a connection line.
 
-It's an everyday tool: not therapy, not medical advice, and not a human parent guide. It doesn't diagnose and doesn't replace a professional. More on what it is and where the line is: [Kidsit vs ChatGPT](/en/blog/kidsit-vs-chatgpt).
+It's an everyday tool: not therapy, not medical advice, and not a human parent guide. It doesn't diagnose and doesn't replace a professional. It helps to know more about what it is and where the line is.
 
 Your first 3 guidance answers are free, no account needed. After that, new guidance requires Premium. [App Store](https://apps.apple.com/us/app/parent-coach-ai-kidsit/id6769443099) · [Google Play](https://play.google.com/store/apps/details?id=ai.kidsit.app) · [Kidsit in English](https://kidsit.ai/en).
 

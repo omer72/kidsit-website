@@ -8,6 +8,7 @@ primary_query: "toddler nightmares every night"
 secondary_queries: ["toddler wakes up screaming from nightmare", "2 year old nightmares", "what to say to toddler after a nightmare", "toddler wakes up scared at night", "nightmare vs night terror toddler", "toddler scared of the dark", "toddler nightmares suddenly"]
 topic: screens-sleep
 age_range: 2-5
+tldr: ["Go to them quickly, turn on a dim light, and say quietly: \"I'm here. You're safe.\"", "Hug them if they want, and stay nearby until they settle.", "Don't say \"it's nothing\", and don't quiz them about the dream in the middle of the night."]
 ---
 
 # Toddler nightmares every night? What to say, how to tell what it was, and why it suddenly started
@@ -20,13 +21,13 @@ It's two in the morning. A scream comes from the bedroom, then small feet run do
 
 ## What to say the moment your toddler wakes up scared
 
-When your toddler wakes up scared, get there and comfort them first. The [American Academy of Pediatrics, on HealthyChildren.org](https://www.healthychildren.org/English/ages-stages/preschool/Pages/Nightmares-and-Night-Terrors.aspx), says that if your child has a bad dream, the best response is to comfort them.
+When your toddler wakes up scared, get there and comfort them first. The American Academy of Pediatrics, on HealthyChildren.org, says that if your child has a bad dream, the best response is to comfort them.
 
 ### Three steps before the words
 
 1. **Get there quickly.** HealthyChildren.org advises going to your child as quickly as you can.
-2. **Turn on a dim light.** [Nemours KidsHealth](https://kidshealth.org/en/parents/nightmare.html) notes that a nightlight or a hall light can help kids feel safe in a dark room.
-3. **Use a quiet, low voice, and hug them if they want.** [Better Health Channel](https://www.betterhealth.vic.gov.au/health/healthyliving/sleep-children-and-nightmares) suggests cuddling and reassuring your child, and talking calmly and gently.
+2. **Turn on a dim light.** Nemours KidsHealth notes that a nightlight or a hall light can help kids feel safe in a dark room.
+3. **Use a quiet, low voice, and hug them if they want.** Better Health Channel suggests cuddling and reassuring your child, and talking calmly and gently.
 
 ### The words
 
@@ -38,17 +39,17 @@ A two-year-old often can't tell you what they dreamed. They need to hear that yo
 
 > "That scared you. It's okay to be scared."
 
-Two sources suggest similar lines. Nemours KidsHealth offers: "You had a bad dream, but now you're awake and everything is OK." [Children's Land](https://www.childrensland.com/blog/toddler-wakes-up-screaming) suggests a calm, simple phrase: "You're safe. I'm here. Time to sleep."
+Two sources suggest similar lines. Nemours KidsHealth offers: "You had a bad dream, but now you're awake and everything is OK." Children's Land suggests a calm, simple phrase: "You're safe. I'm here. Time to sleep."
 
 ### What not to say
 
-- **Don't say "it's nothing."** The Hebrew guide by [Shoshi Hershko](https://shoshy.co.il/blog/%D7%A1%D7%99%D7%95%D7%98%D7%99-%D7%9C%D7%99%D7%9C%D7%94-%D7%90%D7%A6%D7%9C-%D7%99%D7%9C%D7%93%D7%99%D7%9D/) explains that to the child the nightmare feels very real, even after they wake.
-- **Don't laugh at the fear or call it silly.** [Gadalta](https://gadalta.org.il/nightmares-heb/), a Hebrew translation of Raising Children Network, advises not laughing at the nightmare or calling the worry silly, because nightmares can seem very real to young children.
+- **Don't say "it's nothing."** The Hebrew guide by Shoshi Hershko explains that to the child the nightmare feels very real, even after they wake.
+- **Don't laugh at the fear or call it silly.** Gadalta, a Hebrew translation of Raising Children Network, advises not laughing at the nightmare or calling the worry silly, because nightmares can seem very real to young children.
 - **Don't get angry.** Better Health Channel warns that showing anger or tension will only upset your child more.
 
 ### Should I ask about the dream?
 
-Not in the middle of the night. Nemours KidsHealth says there's no need to talk more than briefly about the nightmare in the small hours. [KidsCo](https://www.kidsco.org.uk/toddler-scared-of-the-dark/) also advises avoiding asking about the dream after a bad dream, and keeping your voice quiet and the lights low.
+Not in the middle of the night. Nemours KidsHealth says there's no need to talk more than briefly about the nightmare in the small hours. KidsCo also advises avoiding asking about the dream after a bad dream, and keeping your voice quiet and the lights low.
 
 If they want to tell you, listen. Talk more in the morning.
 
@@ -56,7 +57,7 @@ If they want to tell you, listen. Talk more in the morning.
 
 Comfort comes first. Then: take them back to their own bed, or let them stay? The sources disagree, and there is no single right way for every family.
 
-[Cleveland Clinic](https://health.clevelandclinic.org/nightmares-in-children) says bed-sharing is a preference for some families, but if you want your child to sleep independently, it advises staying in their room for a bit rather than bringing them into your bed. Better Health Channel says not to allow them to sleep with you, because it can suggest that their own bed is what causes the nightmare.
+Cleveland Clinic says bed-sharing is a preference for some families, but if you want your child to sleep independently, it advises staying in their room for a bit rather than bringing them into your bed. Better Health Channel says not to allow them to sleep with you, because it can suggest that their own bed is what causes the nightmare.
 
 One line you could use, in Kidsit's wording:
 
@@ -131,11 +132,11 @@ So there's no agreed age when this is "supposed" to start. Occasional nightmares
 
 ### Changes and stress
 
-Nemours KidsHealth says some nightmares may happen when a child has stress or is dealing with a change, such as moving, a new school, or a new sibling. Better Health Channel also lists a new sibling, moving house or starting school. If this sounds like your family, [toddler won't hug grandma](/en/blog/toddler-wont-hug-relatives) covers another family moment.
+Nemours KidsHealth says some nightmares may happen when a child has stress or is dealing with a change, such as moving, a new school, or a new sibling. Better Health Channel also lists a new sibling, moving house or starting school. If this sounds like your family, other family moments can bring up similar feelings.
 
 ### Tiredness and scary media
 
-Cleveland Clinic says nightmares are more likely when a child is overtired or stressed. [Huckleberry](https://huckleberrycare.com/blog/toddler-nightmares-why-they-happen-and-what-to-do) says the same about overtiredness and stress, and suggests keeping bedtime media comforting rather than scary.
+Cleveland Clinic says nightmares are more likely when a child is overtired or stressed. Huckleberry says the same about overtiredness and stress, and suggests keeping bedtime media comforting rather than scary.
 
 ### "But they slept well until now"
 
@@ -149,7 +150,7 @@ Nemours KidsHealth says that talking about the dream in daylight, or drawing it,
 
 Before the next bedtime:
 
-- **A steady bedtime routine.** For winding down in the evening, see [toddler meltdown when screen time ends](/en/blog/screen-time-meltdown).
+- **A steady bedtime routine.** A calm wind-down in the evening helps.
 - **Less screen time and scary content before bed.**
 - **A comfort object in bed**, such as a stuffed animal or a blanket.
 
@@ -169,9 +170,9 @@ If there is immediate danger, get urgent help.
 
 Where to turn:
 
-- **Your child's pediatrician.** Outside Israel: [find a pediatrician on HealthyChildren (AAP)](https://www.healthychildren.org/English/tips-tools/find-pediatrician/Pages/Pediatrician-Referral-Service.aspx).
-- **[Tipat Halav (Family Health Centers, Israel's Ministry of Health)](https://me.health.gov.il/en/parenting/raising-children/infant-and-child-development/tipat-halav/)**: development and parenting questions up to age 6.
-- **[Parent coaching](/en/blog/parent-coaching)**: which kind of help fits you.
+- **Your child's pediatrician.** Outside Israel: find a pediatrician on HealthyChildren (AAP).
+- **Tipat Halav (Family Health Centers, Israel's Ministry of Health)**: development and parenting questions up to age 6.
+- **Parent coaching**: which kind of help fits you.
 - If you, the parent, are overwhelmed: **ERAN (Israel)**, emotional first aid by phone and online, anonymous. **1201**: [eran.org.il](https://www.eran.org.il/) · Parents' line **\*9061**: [ERAN for parents](https://www.eran.org.il/eran-for-the-community/parents/).
 - In an emergency, call your local emergency services.
 
@@ -212,7 +213,7 @@ Where to turn:
 
 At two in the morning it's hard to remember what to say. In Kidsit, say or type what happened, for example: "Two and a half, woke up screaming, ran to our room and said something scary happened." In about 10 seconds you get a short plan: a summary, why it may be happening, three actions with exact words, and a bedtime connection line.
 
-It's an everyday tool: not therapy, not medical advice, and not a human parent guide. It doesn't diagnose and doesn't replace a professional. More on what it is and where the line is: [Kidsit vs ChatGPT](/en/blog/kidsit-vs-chatgpt).
+It's an everyday tool: not therapy, not medical advice, and not a human parent guide. It doesn't diagnose and doesn't replace a professional. It helps to know more about what it is and where the line is.
 
 Your first 3 guidance answers are free, no account needed. After that, new guidance requires Premium. [App Store](https://apps.apple.com/us/app/parent-coach-ai-kidsit/id6769443099) · [Google Play](https://play.google.com/store/apps/details?id=ai.kidsit.app) · [Kidsit in English](https://kidsit.ai/en).
 

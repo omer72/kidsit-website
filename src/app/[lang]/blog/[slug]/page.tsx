@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { BlogAudio } from "@/components/blog-audio";
+import { BlogTldr } from "@/components/blog-tldr";
 import { ArticleCta, splitAtCta } from "@/components/article-cta";
 import { BlogInstallBar } from "@/components/blog-install-bar";
 import { BlogComments } from "@/components/blog-comments";
@@ -135,6 +136,7 @@ export default function BlogPost({ params }: { params: { lang: Lang; slug: strin
             title={post.title}
             audio={audio ? { src: audio.src, label: listenLabel(lang, audio.duration) } : null}
           />
+          <BlogTldr lines={post.tldr} lang={lang} />
           <div className="blog-prose mt-8 text-ink/85" dangerouslySetInnerHTML={{ __html: htmlBefore }} />
           {/* Posts with a <!-- cta --> marker get the call to action right after their practical advice; the rest get it after the text. */}
           <ArticleCta lang={lang} slug={post.slug} />
