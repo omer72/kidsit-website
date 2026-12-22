@@ -111,7 +111,7 @@ This page covers the tool itself, not threat sentences like counting to three, s
 
 ## Where Kidsit fits
 
-Say what's happening, by voice or typing, and [Kidsit](https://kidsit.ai/en) gives you a calm plan in about 10 seconds: a quick recap, why it's probably happening, three actions with exact words, and a bedtime line, saved on your phone under that child. An optional daily/weekly summary is included in the app. Kidsit is not therapy, medical advice or a human coach, and doesn't diagnose. See Kidsit vs. ChatGPT for how it compares.
+Say what's happening, by voice or typing, and [Kidsit](https://kidsit.ai/en) gives you a calm plan in about 10 seconds: a quick recap, why it's probably happening, three actions with exact words, and a bedtime line, saved on your phone under that child. An optional daily/weekly summary is included in the app. Kidsit is not therapy, medical advice or a human coach, and doesn't diagnose. It is built for the hard moment, not for general questions.
 
 ## When it's more than a hard moment
 

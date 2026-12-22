@@ -74,13 +74,13 @@ Instead of "I'm leaving without you": "Time to go. I'll hold your hand to the ca
 | "Stop screaming or we're turning around!" (and you won't) | "I can't drive safely with screaming. I'm pulling over until it's quieter." | A real, doable consequence instead of an empty one. |
 | "If you don't eat, no dessert ever again!" | "Dinner's on the table till we clear. Next food is the evening snack." | Calm structure, no food-as-punishment. |
 
-The screen-off moment itself has its own separate guide.
+The same idea works for the screen-off moment itself.
 
 <!-- cta -->
 
 ## How this page differs from the other limits pages
 
-This page is narrow: it replaces the threat sentence itself. It does not re-teach how to set limits in general, and it is not about holding a "no" without negotiating. There is also a separate guide on time-out versus time-in.
+This page is narrow: it replaces the threat sentence itself. It does not re-teach how to set limits in general, and it is not about holding a "no" without negotiating. Time-out versus time-in is a separate question.
 
 ## Where Kidsit fits
 

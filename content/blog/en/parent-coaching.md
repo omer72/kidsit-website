@@ -56,7 +56,7 @@ In the language of an ordinary evening, it looks like this:
 - The two parents do not agree on the approach, and the child hears two messages.
 - A big change arrives: a brother or a sister, a move, a separation.
 
-If you yelled and you are looking for a repair sentence, there is a separate guide for that. A repair sentence is not a substitute for a process, if the yelling has become the routine.
+If you yelled and you are looking for a repair sentence, a short, honest apology is enough to start. A repair sentence is not a substitute for a process, if the yelling has become the routine.
 
 This page does not diagnose. Diagnosed difficulties, such as attention deficit, are a reason Midrag mentions for reaching out, and the diagnosis itself stays with a professional.
 
@@ -106,16 +106,16 @@ Kidsit is an AI tool. You say out loud what just happened, and you get a short p
 
 According to Midrag, coaching for young children is described by them as a specialty from about age 2 until elementary school, and the division is not absolute and depends on the child. In practice, the conversation keeps returning to the moments of every day. The coach helps you understand what is behind the behavior, and build a steady response.
 
-These are moments that come back, and each one is already written here as a page for the moment itself. The pages give words for the moment. They do not replace a process with a coach.
+These are moments that come back, and each one has its own words for the moment. They do not replace a process with a coach.
 
-- Tantrums: tantrums at age 3 and what to say in a tantrum.
-- Sleep: bedtime battles.
-- Goodbye at daycare: goodbye at daycare.
+- Tantrums, including what to say in the moment.
+- Sleep, and evenings that start with "one more drink" and "one more story".
+- Goodbye at the daycare door.
 - Fights between siblings: fights between siblings.
-- Hitting: a child who hits.
-- Limits: limits without yelling.
-- The end of screen time: a child falls apart when the screen goes off.
-- A tantrum at the supermarket: a tantrum at the supermarket.
+- Hitting.
+- Setting limits without yelling.
+- The moment the screen goes off.
+- A tantrum at the supermarket, in front of other people.
 
 ## How do you choose a good parent coach?
 

@@ -96,7 +96,7 @@ Keep one ongoing chat per child, so you are not starting from zero every time. D
 
 This prompt works. What Kidsit saves you is writing it in the middle of the moment.
 
-For more ready language, think about the moment the tablet goes off.
+For more ready-made lines, start with the moment the tablet goes off.
 
 ## When to use which (or both)
 
@@ -113,7 +113,7 @@ Kidsit for the moment itself; ChatGPT when you have time to think, plan, or writ
 
 Neither ChatGPT nor Kidsit diagnoses a child. Neither is therapy. Neither knows your family the way a professional who meets you does.
 
-If you are worried about your child's safety, development, or health, or you are struggling yourself, talk to your pediatrician or a licensed professional. For a wider look at which kind of help fits you, there is a separate guide. If you already see a coach or therapist, it helps to prepare for each session.
+If you are worried about your child's safety, development, or health, or you are struggling yourself, talk to your pediatrician or a licensed professional. It helps to work out which kind of help fits you. If you already see a coach or therapist, it helps to prepare for each session.
 
 Kidsit includes a fixed disclaimer and About notice that points to a pediatrician, a qualified professional, or emergency services. That is a static notice in the app. The AI is instructed to suggest a pediatrician or a qualified professional when a concern comes up, but it does not diagnose and cannot be relied on to catch every risk. This page is not saying Kidsit is "safer." If you need help, reach a person who can give it. In an emergency, contact local emergency services.
 
