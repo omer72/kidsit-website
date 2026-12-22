@@ -17,8 +17,8 @@ test("App Store IL listing URL uses the repo appStoreId", () => {
 });
 
 test("Hebrew premium prices: Play IL and verified App Store IL, labeled in JSON-LD per store", () => {
-  assert.equal(PREMIUM_PRICE.he.play.monthly, "₪29.90");
-  assert.equal(PREMIUM_PRICE.he.play.yearly, "₪175");
+  assert.equal(PREMIUM_PRICE.he.play.monthly, "₪34.90");
+  assert.equal(PREMIUM_PRICE.he.play.yearly, "₪199.90");
   assert.equal(PREMIUM_PRICE.he.appStore.monthly, "₪34.90");
   assert.equal(PREMIUM_PRICE.he.appStore.yearly, "₪199.90");
   assert.equal(PREMIUM_PRICE.en.monthly, "$9.99");
@@ -26,8 +26,8 @@ test("Hebrew premium prices: Play IL and verified App Store IL, labeled in JSON-
 
   const heByName = Object.fromEntries(HE_JSONLD_OFFERS.map((o) => [o.name, o]));
   assert.deepEqual(heByName["Free"], { "@type": "Offer", price: "0", priceCurrency: "ILS", name: "Free" });
-  assert.equal(heByName["Premium yearly (Google Play, Israel)"].price, "175");
-  assert.equal(heByName["Premium monthly (Google Play, Israel)"].price, "29.90");
+  assert.equal(heByName["Premium yearly (Google Play, Israel)"].price, "199.90");
+  assert.equal(heByName["Premium monthly (Google Play, Israel)"].price, "34.90");
   assert.equal(heByName["Premium yearly (App Store, Israel)"].price, "199.90");
   assert.equal(heByName["Premium monthly (App Store, Israel)"].price, "34.90");
   for (const offer of HE_JSONLD_OFFERS) {

@@ -155,12 +155,12 @@ test("offers use the verified price constants and no other prices", () => {
 
   const prices = read("src/lib/premium-prices.ts");
   assert.match(prices, /en: \{ monthly: "\$9\.99", yearly: "\$59\.99" \}/);
-  assert.match(prices, /play: \{ monthly: "₪29\.90", yearly: "₪175" \}/);
+  assert.match(prices, /play: \{ monthly: "₪34\.90", yearly: "₪199\.90" \}/);
   assert.match(prices, /appStore: \{ monthly: "₪34\.90", yearly: "₪199\.90" \}/);
   assert.equal(p.appleUsdMonthly.price, "9.99");
   assert.equal(p.appleUsdYearly.price, "59.99");
-  assert.equal(p.playIlMonthly.price, "29.90");
-  assert.equal(p.playIlYearly.price, "175");
+  assert.equal(p.playIlMonthly.price, "34.90");
+  assert.equal(p.playIlYearly.price, "199.90");
   assert.equal(p.playUsYearly.price, "59.00");
 });
 
