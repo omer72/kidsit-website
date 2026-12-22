@@ -8,6 +8,7 @@ primary_query: "toddler meltdown when screen time ends"
 secondary_queries: ["how to end screen time without a fight", "what to say when screen time is over", "toddler tantrum when TV is turned off", "child screams when iPad is taken away"]
 topic: screens-sleep
 age_range: 2-6
+tldr: ["Say one line at eye level, then go quiet: \"It's hard when it ends. The screen is off. I'm right here.\"", "If they won't let go: \"I'm taking it now and keeping it safe,\" then put it out of reach.", "Don't hand the screen back to buy quiet."]
 ---
 
 # Toddler Meltdown When Screen Time Ends? Exact Words for Before, During and After

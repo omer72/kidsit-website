@@ -8,6 +8,7 @@ primary_query: "what to say instead of threats"
 secondary_queries: ["how to stop threatening my child", "empty threats parenting", "alternatives to threats toddler", "when then statements toddler", "if you don't parenting", "threatening to leave child at park"]
 topic: boundaries-family
 age_range: 2-6
+tldr: ["Instead of \"If you don't…, then…\", say the same limit as a plan: \"When your shoes are on, we'll go to the park.\"", "Offer a choice you're fine with, or say what you'll do: \"I'm turning the screen off now.\"", "If you need a consequence, make it small, linked to the act, and something you will actually do."]
 ---
 
 # What to say instead of threats: swap "if you don't…" for words that actually work
@@ -18,11 +19,11 @@ age_range: 2-6
 
 ## Why threats stop working
 
-A threat puts the focus on the punishment, not on what to do now. The [CDC's "Tips for Giving Directions"](https://www.cdc.gov/parenting-toddlers/directions/good-directions.html) (30 April 2026) says to tell the child what to do, not just what to stop.
+A threat puts the focus on the punishment, not on what to do now. The CDC's "Tips for Giving Directions" (30 April 2026) says to tell the child what to do, not just what to stop.
 
-Threats also escalate: small, then bigger, then impossible ("no birthday!"). When a threat is empty and not carried out, children learn that words don't mean much. [Caring for Kids](https://caringforkids.cps.ca/handouts/behavior-and-development/positive-discipline-for-young-children) (updated January 2020) puts it simply: say what you mean, mean what you say, and follow through.
+Threats also escalate: small, then bigger, then impossible ("no birthday!"). When a threat is empty and not carried out, children learn that words don't mean much. Caring for Kids (updated January 2020) puts it simply: say what you mean, mean what you say, and follow through.
 
-Harsh words and shaming are ineffective and harmful, according to [HealthyChildren (AAP)](https://www.healthychildren.org/english/family-life/family-dynamics/communication-discipline/pages/disciplining-your-child.aspx) (updated 5 November 2018). No research claims beyond that, and no promise that a different sentence will "stop" the moment.
+Harsh words and shaming are ineffective and harmful, according to HealthyChildren (AAP) (updated 5 November 2018). No research claims beyond that, and no promise that a different sentence will "stop" the moment.
 
 ## Four swaps
 
@@ -30,7 +31,7 @@ The same limit, said as a plan:
 
 1. **When / then:** "When your shoes are on, we'll go to the park."
 2. **A real choice** (only if both options are OK for you): "Shoes by yourself, or should I help?"
-3. **Here's what I'm going to do:** "I'm turning the screen off now." Or: "I'm going to help your feet walk to the car." Israel's Ministry of Health parenting page [on stepping out of the anger cycle](https://me.health.gov.il/parenting/learn-more/family-parental-welfare/anger-management/) (15 January 2025, Hebrew) says to say what you will do to help the child keep the limit, and what *is* allowed.
+3. **Here's what I'm going to do:** "I'm turning the screen off now." Or: "I'm going to help your feet walk to the car." Israel's Ministry of Health parenting page on stepping out of the anger cycle (15 January 2025, Hebrew) says to say what you will do to help the child keep the limit, and what *is* allowed.
 4. **One small consequence,** said once, linked to the act, that you'll actually carry out: "If the blocks get thrown, the blocks go up for today." The CDC suggests asking yourself first if you have the time and energy to follow through.
 
 ### Threat or consequence?
@@ -73,13 +74,13 @@ Instead of "I'm leaving without you": "Time to go. I'll hold your hand to the ca
 | "Stop screaming or we're turning around!" (and you won't) | "I can't drive safely with screaming. I'm pulling over until it's quieter." | A real, doable consequence instead of an empty one. |
 | "If you don't eat, no dessert ever again!" | "Dinner's on the table till we clear. Next food is the evening snack." | Calm structure, no food-as-punishment. |
 
-For the screen-off moment itself, there is a separate guide: [screen-time meltdowns](/en/blog/screen-time-meltdown).
+The same idea works for the screen-off moment itself.
 
 <!-- cta -->
 
 ## How this page differs from the other limits pages
 
-This page is narrow: it replaces the threat sentence itself. It does not re-teach how to set limits in general, and it is not about holding a "no" without negotiating. For time-out versus time-in there is a separate guide: [Time-out or time-in](/en/blog/time-out-vs-time-in). For one specific family situation, see [toddler won't hug grandma](/en/blog/toddler-wont-hug-relatives).
+This page is narrow: it replaces the threat sentence itself. It does not re-teach how to set limits in general, and it is not about holding a "no" without negotiating. Time-out versus time-in is a separate question.
 
 ## Where Kidsit fits
 
@@ -89,7 +90,7 @@ Afterwards, in Settings you can turn on a **daily or weekly summary**, included 
 
 The summary covers today or the current week only, and it can't be exported, sent or printed. You can open it on your phone. There are no past summaries.
 
-Kidsit is not therapy, not medical advice and not a human parent coach. It doesn't diagnose and doesn't replace a professional. More on [what Kidsit is, versus ChatGPT](/en/blog/kidsit-vs-chatgpt).
+Kidsit is not therapy, not medical advice and not a human parent coach. It doesn't diagnose and doesn't replace a professional. It helps to know more about what Kidsit is.
 
 ## When it's more than a hard moment
 
@@ -105,10 +106,10 @@ Threats slip out of every parent. It's worth getting support if:
 
 Where to turn:
 
-- **Your child's pediatrician** (in Israel, through your HMO). Outside Israel: [find a pediatrician on HealthyChildren (AAP)](https://www.healthychildren.org/English/tips-tools/find-pediatrician/Pages/Pediatrician-Referral-Service.aspx).
-- **[Tipat Halav (Family Health Centers, Israel's Ministry of Health)](https://me.health.gov.il/en/parenting/raising-children/infant-and-child-development/tipat-halav/)** — development and parenting questions up to age 6.
-- **[Parent coaching](/en/blog/parent-coaching)** — which kind of help fits you.
-- **[How to prepare for a parent coaching session](/en/blog/prepare-for-parent-coaching-session)** — if you start working with a coach or therapist.
+- **Your child's pediatrician** (in Israel, through your HMO). Outside Israel: find a pediatrician on HealthyChildren (AAP).
+- **Tipat Halav (Family Health Centers, Israel's Ministry of Health)** — development and parenting questions up to age 6.
+- **Parent coaching** — which kind of help fits you.
+- **How to prepare for a parent coaching session** — if you start working with a coach or therapist.
 - If you, the parent, are overwhelmed: **ERAN (Israel)**, emotional first aid by phone and online, anonymous. **1201**: [eran.org.il](https://www.eran.org.il/) · Parents' line **\*9061**: [ERAN for parents](https://www.eran.org.il/eran-for-the-community/parents/).
 - In an emergency, call your local emergency services.
 

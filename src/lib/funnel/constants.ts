@@ -22,8 +22,9 @@ export const FUNNEL_BODY_MAX_BYTES = 512;
 export const FUNNEL_FIELDS = ["v", "step", "platform", "lang", "app_version", "source", "entry"] as const;
 
 // Which screen opened the paywall. Closed list, and only on the paywall_shown step; any other step
-// that carries `entry` is rejected.
-export const FUNNEL_ENTRIES = ["first_moment", "free_limit", "add_child", "settings"] as const;
+// that carries `entry` is rejected. first_moment and free_limit come from apps before the free-for-one-child
+// model (they still send them); digest is the daily/weekly summary, Premium from that model on.
+export const FUNNEL_ENTRIES = ["first_moment", "free_limit", "add_child", "digest", "settings"] as const;
 export type FunnelEntry = (typeof FUNNEL_ENTRIES)[number];
 export const FUNNEL_ENTRY_STEP: FunnelStep = "paywall_shown";
 

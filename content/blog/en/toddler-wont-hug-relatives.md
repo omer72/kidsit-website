@@ -8,6 +8,7 @@ primary_query: "toddler won't hug grandparents"
 secondary_queries: ["should I make my child hug relatives", "child doesn't want to kiss grandma", "kids forced hugs holidays", "how to tell grandparents my child doesn't want hugs", "toddler shy with relatives", "child won't say hello to family"]
 topic: boundaries-family
 age_range: 2-7
+tldr: ["You don't have to make your child hug or kiss relatives. Offer a choice: \"Wave or high-five?\"", "If they need time, let them stay with you and say hi when ready.", "Tell the relative warmly and briefly: \"He's warming up, give him ten minutes.\""]
 ---
 
 # Toddler won't hug grandma: what to say to your child, and what to say to grandma
@@ -18,7 +19,7 @@ Grandma opens her arms, your toddler disappears behind your leg, and someone say
 
 ## Do you have to make them?
 
-No. [Raising Children Network](https://raisingchildren.net.au/school-age/connecting-communicating/tough-topics/sexual-consent-how-to-talk-with-children-teens) says young children can be told it's their body, and they can decide who hugs, kisses or tickles them — and that they can say no. [The Conversation](https://theconversation.com/why-you-shouldnt-force-the-kids-to-hug-granny-at-christmas-108059) (20 December 2018) and a pediatrician writing in [Psychology Today](https://www.psychologytoday.com/us/blog/the-well-child/202512/doctors-orders-your-kids-dont-have-to-hug-anyone) (December 2025) agree: don't force it, and offer another way to say hello.
+No. Raising Children Network says young children can be told it's their body, and they can decide who hugs, kisses or tickles them — and that they can say no. The Conversation (20 December 2018) and a pediatrician writing in Psychology Today (December 2025) agree: don't force it, and offer another way to say hello.
 
 Shyness, a new place, noise, or not remembering the person since last time are ordinary reasons to pull back. Many warm up in 10–20 minutes — an editorial observation, not a statistic. Manners can still be a wave, a high-five, or saying hi.
 
@@ -86,7 +87,7 @@ In Settings you can turn on a **daily or weekly summary**, included in the app. 
 
 The summary covers today or the current week only, and it can't be exported, sent or printed. You can open it on your phone. There are no past summaries.
 
-Kidsit is not therapy, not medical advice and not a human parent coach. It doesn't diagnose and doesn't replace a professional. More on [what Kidsit is, versus ChatGPT](/en/blog/kidsit-vs-chatgpt).
+Kidsit is not therapy, not medical advice and not a human parent coach. It doesn't diagnose and doesn't replace a professional. It helps to know more about what Kidsit is.
 
 ## When it's more than a hard moment
 
@@ -102,10 +103,10 @@ Pulling away from hugs at family events is common. Take a closer look if:
 
 Where to turn:
 
-- **Your child's pediatrician** (in Israel, through your HMO). Outside Israel: [find a pediatrician on HealthyChildren (AAP)](https://www.healthychildren.org/English/tips-tools/find-pediatrician/Pages/Pediatrician-Referral-Service.aspx).
-- **[Tipat Halav (Family Health Centers, Israel's Ministry of Health)](https://me.health.gov.il/en/parenting/raising-children/infant-and-child-development/tipat-halav/)** — development and parenting questions up to age 6.
-- **[Parent coaching](/en/blog/parent-coaching)** — which kind of help fits you.
-- **[How to prepare for a parent coaching session](/en/blog/prepare-for-parent-coaching-session)** — if you start working with a coach or therapist.
+- **Your child's pediatrician** (in Israel, through your HMO). Outside Israel: find a pediatrician on HealthyChildren (AAP).
+- **Tipat Halav (Family Health Centers, Israel's Ministry of Health)** — development and parenting questions up to age 6.
+- **Parent coaching** — which kind of help fits you.
+- **How to prepare for a parent coaching session** — if you start working with a coach or therapist.
 - If you, the parent, are overwhelmed: **ERAN (Israel)**, emotional first aid by phone and online, anonymous. **1201**: [eran.org.il](https://www.eran.org.il/) · Parents' line **\*9061**: [ERAN for parents](https://www.eran.org.il/eran-for-the-community/parents/).
 - In an emergency, call your local emergency services.
 
