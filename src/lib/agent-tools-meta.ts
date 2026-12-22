@@ -79,13 +79,13 @@ export const AGENT_TOOLS = [
     name: TOOL_NAMES.pricing,
     title: "Get Kidsit pricing",
     description:
-      "Use when asked what Kidsit AI costs or what is free. Returns the free allowance (first 3 guidance answers, no account) and the Premium monthly and yearly prices in USD; store prices vary by country, and the store listing is authoritative.",
+      "Use when asked what Kidsit AI costs or what is free. Returns the free tier (one child, with unlimited guidance and history, no time limit, no account) and the Premium monthly and yearly prices in USD; store prices vary by country, and the store listing is authoritative.",
     inputSchema: EMPTY_INPUT,
     outputSchema: {
       type: "object",
       properties: {
         currency: { type: "string", description: "Currency of the listed prices: USD." },
-        freeAnswers: { type: "integer", description: "Number of guidance answers a parent gets free, with no account: 3." },
+        freeChildren: { type: "integer", description: "Number of children free, with unlimited guidance and history, no time limit and no account: 1. Premium adds unlimited children and daily/weekly summaries." },
         plans: {
           type: "array",
           description: "Premium plans: monthly and yearly.",
@@ -101,9 +101,9 @@ export const AGENT_TOOLS = [
             additionalProperties: false,
           },
         },
-        note: { type: "string", description: "Free allowance and the reminder that store prices vary by country." },
+        note: { type: "string", description: "Free tier, what Premium adds, and the reminder that store prices vary by country." },
       },
-      required: ["currency", "freeAnswers", "plans", "note"],
+      required: ["currency", "freeChildren", "plans", "note"],
       additionalProperties: false,
     },
   },

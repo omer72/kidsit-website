@@ -167,7 +167,7 @@ If there is a safety concern, a sharp change, or a parent in distress, do not wa
 
 ## Start now
 
-Next time there's a hard moment, tell Kidsit what happened. Your first 3 guidance answers are free, no account needed. After that, new guidance requires Premium. Turn on the daily or weekly summary in Settings, and open it before your session to remember. [App Store](https://apps.apple.com/us/app/parent-coach-ai-kidsit/id6769443099) · [Google Play](https://play.google.com/store/apps/details?id=ai.kidsit.app) · [Kidsit in English](https://kidsit.ai/en).
+Next time there's a hard moment, tell Kidsit what happened. Free for one child, with no time limit and no account needed (unlimited guidance and history). Premium adds unlimited children and daily/weekly summaries. Turn on the daily or weekly summary in Settings, and open it before your session to remember. [App Store](https://apps.apple.com/us/app/parent-coach-ai-kidsit/id6769443099) · [Google Play](https://play.google.com/store/apps/details?id=ai.kidsit.app) · [Kidsit in English](https://kidsit.ai/en).
 
 ---
 

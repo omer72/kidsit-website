@@ -214,7 +214,7 @@ At two in the morning it's hard to remember what to say. In Kidsit, say or type 
 
 It's an everyday tool: not therapy, not medical advice, and not a human parent guide. It doesn't diagnose and doesn't replace a professional. More on what it is and where the line is: [Kidsit vs ChatGPT](/en/blog/kidsit-vs-chatgpt).
 
-Your first 3 guidance answers are free, no account needed. After that, new guidance requires Premium. [App Store](https://apps.apple.com/us/app/parent-coach-ai-kidsit/id6769443099) · [Google Play](https://play.google.com/store/apps/details?id=ai.kidsit.app) · [Kidsit in English](https://kidsit.ai/en).
+Free for one child, with no time limit and no account needed (unlimited guidance and history). Premium adds unlimited children and daily/weekly summaries. [App Store](https://apps.apple.com/us/app/parent-coach-ai-kidsit/id6769443099) · [Google Play](https://play.google.com/store/apps/details?id=ai.kidsit.app) · [Kidsit in English](https://kidsit.ai/en).
 
 ---
 

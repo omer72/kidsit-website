@@ -1,6 +1,6 @@
 # Kidsit AI
 
-> Kidsit AI (kidsit.ai) is an AI app for hard parenting moments with young children. A parent presses and holds the mic (or types), says what just happened, and gets a short plan in about 10 seconds: a recap, a likely reason, three things to try (including a sentence to say out loud) and a line for bedtime. It runs on iPhone and Android, in English and Hebrew. The first 3 guidance answers are free, with no account; after that, new guidance needs Premium.
+> Kidsit AI (kidsit.ai) is an AI app for hard parenting moments with young children. A parent presses and holds the mic (or types), says what just happened, and gets a short plan in about 10 seconds: a recap, a likely reason, three things to try (including a sentence to say out loud) and a line for bedtime. It runs on iPhone and Android, in English and Hebrew. Free for one child, with no time limit and no account (unlimited guidance and history); Premium adds unlimited children and daily/weekly summaries.
 
 Kidsit AI is not therapy, not medical or psychological advice, and not a human parent coach or parent-coaching service. It does not diagnose. Moments and child profiles are stored on the device; voice is transcribed transiently and not kept; no ads; nothing a parent says is used to train models. Not to be confused with kidsit.com or kidsit.de (babysitter and nanny marketplaces).
 

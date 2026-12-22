@@ -43,7 +43,7 @@ export function pricingMd(): string {
       "last-updated": new Date().toISOString().slice(0, 10),
     }) +
     `# Kidsit AI pricing\n\n` +
-    `First ${PRICING.freeAnswers} guidance answers are free, no account needed.\n\n${plans}\n\n${PRICING.note}\n`
+    `${PRICING.note}\n\n${plans}\n`
   );
 }
 

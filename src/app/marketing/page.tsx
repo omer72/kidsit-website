@@ -77,7 +77,7 @@ export default function MarketingPage() {
             >
               Press it when it happens — start free
             </a>
-            <span className="font-body text-[13px] text-[#8c8a81]">3 free answers. No card.</span>
+            <span className="font-body text-[13px] text-[#8c8a81]">Free for one child. No card.</span>
           </div>
 
           <p className="mt-8 max-w-[460px] font-body text-[13px] leading-[1.6] text-[#8c8a81]">
@@ -199,7 +199,7 @@ export default function MarketingPage() {
             href="#"
             className="inline-flex items-center gap-3 rounded-full bg-[#e8402e] px-9 py-4 font-body text-[15px] font-semibold text-white transition hover:bg-[#d13522]"
           >
-            Start free — 3 answers on us
+            Start free — one child, no time limit
           </a>
           <span className="font-body text-[13px] text-[#8c8a81]">
             No credit card. Not a replacement for professional care.

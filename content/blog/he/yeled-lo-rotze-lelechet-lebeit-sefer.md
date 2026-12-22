@@ -164,7 +164,7 @@ Raising Children Network כותבת שהדרך הטובה ביותר להחזי�
 
 זה כלי עזר יומיומי. Kidsit היא לא טיפול, לא ייעוץ רפואי ולא מדריך הורים אנושי. היא לא מאבחנת ולא מחליפה איש מקצוע. עוד על מה הכלי הזה כן ואיפה הגבול: [Kidsit מול ChatGPT](/he/blog/kidsit-vs-chatgpt).
 
-נסו את Kidsit: 3 תשובות ההדרכה הראשונות בחינם, בלי הרשמה. אחר כך, הדרכה חדשה דורשת Premium. [App Store](https://apps.apple.com/us/app/parent-coach-ai-kidsit/id6769443099) · [Google Play](https://play.google.com/store/apps/details?id=ai.kidsit.app) · [לאתר בעברית](https://kidsit.ai/he).
+נסו את Kidsit: חינם לילד אחד, ללא הגבלת זמן (כולל מענה והיסטוריה), בלי הרשמה. פרימיום מוסיף ילדים ללא הגבלה וסיכום יומי/שבועי. [App Store](https://apps.apple.com/us/app/parent-coach-ai-kidsit/id6769443099) · [Google Play](https://play.google.com/store/apps/details?id=ai.kidsit.app) · [לאתר בעברית](https://kidsit.ai/he).
 
 ---
 

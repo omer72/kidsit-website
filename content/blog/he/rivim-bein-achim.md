@@ -82,7 +82,7 @@ age_range: 3-8
 
 עם שני ילדים או יותר, מה שעובד עם אחד לא תמיד עובד עם השני. ב-[**Kidsit AI**](https://kidsit.ai/he) לכל ילד יש פרופיל משלו. מספרים מה קרה ("הגדול בן 6 דחף את הקטנה בת 3 בגלל הלגו") ומקבלים הסבר קצר, שלושה דברים לנסות ומה להגיד, ומשפט חם לפני השינה. האפליקציה זוכרת את הרגעים של כל ילד ומתאימה את עצמה לאורך זמן.
 
-נסו את Kidsit: 3 תשובות ההדרכה הראשונות בחינם, בלי הרשמה. אחר כך, הדרכה חדשה דורשת Premium. [App Store](https://apps.apple.com/us/app/parent-coach-ai-kidsit/id6769443099) · [Google Play](https://play.google.com/store/apps/details?id=ai.kidsit.app)
+נסו את Kidsit: חינם לילד אחד, ללא הגבלת זמן (כולל מענה והיסטוריה), בלי הרשמה. פרימיום מוסיף ילדים ללא הגבלה וסיכום יומי/שבועי. [App Store](https://apps.apple.com/us/app/parent-coach-ai-kidsit/id6769443099) · [Google Play](https://play.google.com/store/apps/details?id=ai.kidsit.app)
 
 ---
 

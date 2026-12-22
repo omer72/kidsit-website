@@ -16,11 +16,11 @@ const link = "text-grape underline underline-offset-2";
 export const ABOUT_IN_SHORT: Record<Lang, { heading: string; body: string }> = {
   en: {
     heading: "Kidsit AI in short",
-    body: "Hold the mic, tell the app what just happened, and get a short plan with words you can say right now. It works on iPhone and Android. Your first 3 guidance answers are free, no account needed. After that, new guidance requires Premium. This site is in English and Hebrew. Kidsit AI is not therapy, not medical or psychological advice, and not a substitute for a human parent coach or a licensed professional.",
+    body: "Hold the mic, tell the app what just happened, and get a short plan with words you can say right now. It works on iPhone and Android. Free for one child, with no time limit and no account needed (unlimited guidance and history). Premium adds unlimited children and daily/weekly summaries. This site is in English and Hebrew. Kidsit AI is not therapy, not medical or psychological advice, and not a substitute for a human parent coach or a licensed professional.",
   },
   he: {
     heading: "Kidsit AI בקצרה",
-    body: "מחזיקים את המיקרופון, מספרים לאפליקציה מה קרה הרגע, ומקבלים תוכנית קצרה עם משפטים שאפשר להגיד כבר עכשיו. היא פועלת באייפון ובאנדרואיד. 3 תשובות ההדרכה הראשונות בחינם, בלי הרשמה. אחר כך, הדרכה חדשה דורשת Premium. האתר בעברית ובאנגלית. Kidsit AI אינה תחליף לייעוץ מקצועי, רפואי או פסיכולוגי, והיא לא טיפול ולא ליווי הורים אישי.",
+    body: "מחזיקים את המיקרופון, מספרים לאפליקציה מה קרה הרגע, ומקבלים תוכנית קצרה עם משפטים שאפשר להגיד כבר עכשיו. היא פועלת באייפון ובאנדרואיד. חינם לילד אחד, ללא הגבלת זמן (כולל מענה והיסטוריה), בלי הרשמה. פרימיום מוסיף ילדים ללא הגבלה וסיכום יומי/שבועי. האתר בעברית ובאנגלית. Kidsit AI אינה תחליף לייעוץ מקצועי, רפואי או פסיכולוגי, והיא לא טיפול ולא ליווי הורים אישי.",
   },
 };
 
@@ -35,7 +35,7 @@ export const DOCS: Record<Lang, (path: string) => LegalDoc> = {
       {
         id: "what",
         h: "What Kidsit AI does",
-        p: "Hold the mic, tell the app what just happened, and get a short plan with words you can say right now. It is built by a parent, for parents, and it works on iPhone and Android. Your first 3 guidance answers are free, no account needed. After that, new guidance requires Premium.",
+        p: "Hold the mic, tell the app what just happened, and get a short plan with words you can say right now. It is built by a parent, for parents, and it works on iPhone and Android. Free for one child, with no time limit and no account needed (unlimited guidance and history). Premium adds unlimited children and daily/weekly summaries.",
       },
       {
         id: "not",
@@ -71,7 +71,7 @@ export const DOCS: Record<Lang, (path: string) => LegalDoc> = {
       {
         id: "what",
         h: "מה Kidsit AI עושה",
-        p: "מחזיקים את המיקרופון, מספרים לאפליקציה מה קרה הרגע, ומקבלים תוכנית קצרה עם משפטים שאפשר להגיד כבר עכשיו. היא נבנתה על ידי הורה, בשביל הורים, ופועלת באייפון ובאנדרואיד. 3 תשובות ההדרכה הראשונות בחינם, בלי הרשמה. אחר כך, הדרכה חדשה דורשת Premium.",
+        p: "מחזיקים את המיקרופון, מספרים לאפליקציה מה קרה הרגע, ומקבלים תוכנית קצרה עם משפטים שאפשר להגיד כבר עכשיו. היא נבנתה על ידי הורה, בשביל הורים, ופועלת באייפון ובאנדרואיד. חינם לילד אחד, ללא הגבלת זמן (כולל מענה והיסטוריה), בלי הרשמה. פרימיום מוסיף ילדים ללא הגבלה וסיכום יומי/שבועי.",
       },
       {
         id: "not",

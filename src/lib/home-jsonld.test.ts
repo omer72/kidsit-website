@@ -21,8 +21,8 @@ const TITLE = {
 } as const;
 
 const META = {
-  en: "Kidsit AI is an AI app for hard parenting moments. Say what happened, get a short plan with words to say in about 10 seconds. First 3 answers free.",
-  he: "Kidsit AI היא אפליקציית AI לרגעים הקשים עם הילד: מספרים בקול מה קרה ומקבלים תוכנית קצרה עם משפטים מדויקים. 3 תשובות ראשונות בחינם. לא תחליף לאיש מקצוע.",
+  en: "Kidsit AI is an AI app for hard parenting moments. Say what happened, get a short plan with words to say in about 10 seconds. Free for one child.",
+  he: "Kidsit AI היא אפליקציית AI לרגעים הקשים עם הילד: מספרים בקול מה קרה ומקבלים תוכנית קצרה עם משפטים מדויקים. חינם לילד אחד. לא תחליף לאיש מקצוע.",
 } as const;
 
 function graphOf(lang: "en" | "he") {
@@ -52,8 +52,8 @@ test("homepage titles are unchanged; meta descriptions match the brief", () => {
   assert.equal(dictionaries.he.meta.title, TITLE.he);
   assert.equal(dictionaries.en.meta.description, META.en);
   assert.equal(dictionaries.he.meta.description, META.he);
-  assert.equal(META.en.length, 147);
-  assert.equal(META.he.length, 151);
+  assert.equal(META.en.length, 145);
+  assert.equal(META.he.length, 142);
   const layout = read("src/app/[lang]/layout.tsx");
   assert.match(layout, /title: t\.title/);
   assert.match(layout, /description: t\.description/);
