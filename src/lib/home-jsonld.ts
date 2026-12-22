@@ -17,8 +17,8 @@ export const APP_SCREENSHOTS = [`${SITE}/app-response.png`, `${SITE}/app-history
 export const HOME_OFFER_PRICES = {
   freeIls: { price: "0", priceCurrency: "ILS" },
   freeUsd: { price: "0", priceCurrency: "USD" },
-  playIlMonthly: { price: "29.90", priceCurrency: "ILS" },
-  playIlYearly: { price: "175", priceCurrency: "ILS" },
+  playIlMonthly: { price: "34.90", priceCurrency: "ILS" },
+  playIlYearly: { price: "199.90", priceCurrency: "ILS" },
   appleIlMonthly: { price: "34.90", priceCurrency: "ILS" },
   appleIlYearly: { price: "199.90", priceCurrency: "ILS" },
   appleUsdMonthly: { price: "9.99", priceCurrency: "USD" },
