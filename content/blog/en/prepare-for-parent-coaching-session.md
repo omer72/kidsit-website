@@ -108,7 +108,7 @@ Your professional leads. If they want a different format, use theirs. This is on
 
 ## Where Kidsit can help you remember (and where it can't)
 
-When a hard moment happens, tell Kidsit by voice or typing; the moment is saved on your phone under that child. In Settings, turn on the **daily or weekly summary** and choose daily or weekly. It is built on the phone from saved moments: for each kind of situation it shows how many times things helped, didn't help or weren't rated, plus up to three fixed sentences about patterns that stand out. The details of each moment are in History (the list of that child's moments).
+When a hard moment happens, tell Kidsit by voice or typing; the moment is saved on your phone under that child. With Premium, turn on the **daily or weekly summary** in Settings and choose daily or weekly. It is built on the phone from saved moments: for each kind of situation it shows how many times things helped, didn't help or weren't rated, plus up to three fixed sentences about patterns that stand out. The details of each moment are in History (the list of that child's moments).
 
 Use it to remember before the session, and if you want, open the summary on your phone and show it to your coach or therapist.
 
@@ -148,7 +148,7 @@ If there is a safety concern, a sharp change, or a parent in distress, do not wa
   },
   {
     "q": "Can an app help me remember what happened? Does Kidsit replace a parent coach?",
-    "a": "Kidsit does not replace a parent coach, a therapist or therapy. It's an AI app for the hard moment: you say what happened, and the moment is saved on your phone. In Settings you can turn on a daily or weekly summary that shows, for each kind of situation, how many times things helped, didn't help or weren't rated, plus up to three sentences about patterns. Use it to remember before the session, and if you want, open the summary on your phone and show it to your coach or therapist. It isn't a clinical report or a diagnosis."
+    "a": "Kidsit does not replace a parent coach, a therapist or therapy. It's an AI app for the hard moment: you say what happened, and the moment is saved on your phone. With Premium, Settings can turn on a daily or weekly summary that shows, for each kind of situation, how many times things helped, didn't help or weren't rated, plus up to three sentences about patterns. Use it to remember before the session, and if you want, open the summary on your phone and show it to your coach or therapist. It isn't a clinical report or a diagnosis."
   },
   {
     "q": "Should I tell my child I'm keeping notes?",
@@ -167,7 +167,7 @@ If there is a safety concern, a sharp change, or a parent in distress, do not wa
 
 ## Start now
 
-Next time there's a hard moment, tell Kidsit what happened. Free for one child, with no time limit and no account needed (unlimited guidance and history). Premium adds unlimited children and daily/weekly summaries. Turn on the daily or weekly summary in Settings, and open it before your session to remember. [App Store](https://apps.apple.com/us/app/parent-coach-ai-kidsit/id6769443099) · [Google Play](https://play.google.com/store/apps/details?id=ai.kidsit.app) · [Kidsit in English](https://kidsit.ai/en).
+Next time there's a hard moment, tell Kidsit what happened. Free for one child, with no time limit and no account needed (unlimited guidance and history). Premium adds unlimited children and daily/weekly summaries. With Premium, turn on the daily or weekly summary in Settings, and open it before your session to remember. [App Store](https://apps.apple.com/us/app/parent-coach-ai-kidsit/id6769443099) · [Google Play](https://play.google.com/store/apps/details?id=ai.kidsit.app) · [Kidsit in English](https://kidsit.ai/en).
 
 ---
 
