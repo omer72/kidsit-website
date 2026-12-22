@@ -340,14 +340,14 @@
     "generatedAt": "2026-12-21T21:00:05.724Z"
   },
   "he/yeled-lo-rotze-lishon": {
-    "src": "https://kzkqlmkjzjrtpqmf.public.blob.vercel-storage.com/blog-audio/he/yeled-lo-rotze-lishon-02694237.mp3",
-    "duration": 462,
-    "bytes": 3697936,
-    "hash": "02694237c347061b52cbcef57456cd50",
+    "src": "https://kzkqlmkjzjrtpqmf.public.blob.vercel-storage.com/blog-audio/he/yeled-lo-rotze-lishon-8103c5d1.mp3",
+    "duration": 457,
+    "bytes": 3653006,
+    "hash": "8103c5d1bca7dbb20bc6342973160db0",
     "provider": "elevenlabs",
     "model": "eleven_v4",
     "voice": "EXAVITQu4vr4xnSDxMaL",
-    "generatedAt": "2026-12-21T21:01:54.777Z"
+    "generatedAt": "2026-12-22T05:15:55.302Z"
   },
   "he/yeled-marbitz": {
     "src": "https://kzkqlmkjzjrtpqmf.public.blob.vercel-storage.com/blog-audio/he/yeled-marbitz-25544535.mp3",
