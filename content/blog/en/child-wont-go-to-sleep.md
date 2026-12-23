@@ -1,6 +1,6 @@
 ---
 date: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-23
 slug: /en/blog/child-wont-go-to-sleep
 title_tag: "Child Won't Go to Sleep? What to Do Tonight | Kidsit AI"
 meta_description: "Child says they are not tired and won't get into bed? What to do tonight, what to say, what helps if they don't fall asleep, and when to call the doctor."
@@ -8,16 +8,16 @@ primary_query: "child won't go to sleep"
 secondary_queries: ["child won't go to bed", "what to do when your child refuses to sleep", "my child says I'm not tired", "toddler won't go to sleep", "bedtime refusal", "how to get my child to sleep tonight"]
 topic: screens-sleep
 age_range: 2-6
-tldr: ["Give a heads-up that play is ending, then move into a short, steady bedtime routine.", "Offer a small choice, but don't ask whether it's time for bed.", "You can't force a child to fall asleep, but you can help them settle."]
+tldr: ["Give a heads-up that play is ending, then move into a short, steady bedtime routine that ends with a moment of connection.", "Offer a small choice, but don't ask whether it's time for bed.", "You can't force a child to fall asleep, but you can help them settle."]
 ---
 
 # Child won't go to sleep: what to do tonight, from "time for bed" until they fall asleep
 
 It's eight in the evening. The pajamas are on the bed, and your child is in the middle of a game. "I'm not tired," they say, and run to the next room. You're tired, and tomorrow starts early. Many children don't want to go to sleep, especially in the middle of something fun. It doesn't mean something is wrong with them, or with you. It's a transition, and transitions are hard for young children.
 
-**In short:** Give a heads-up that play is about to end, then move into a short, steady routine: pajamas, brushing teeth, a story. Offer a small choice, such as which pajamas or which book, but don't ask whether it's time for bed. Acknowledge the feeling, "It's hard to stop playing," and hold the limit calmly. You can't force a child to fall asleep. You can help them settle.
+**In short:** Give a heads-up that play is about to end, then move into a short, steady routine: pajamas, brushing teeth, a story. Offer a small choice, such as which pajamas or which book, but don't ask whether it's time for bed. Before the lights go down, take two minutes of closeness and kind words, because bedtime is also a goodbye. Acknowledge the feeling, "It's hard to stop playing," and hold the limit calmly. You can't force a child to fall asleep. You can help them settle.
 
-This guide is about the evening itself: from the moment you say "time for bed" until your child falls asleep. A child who is already in bed and keeps getting up is a different moment.
+This guide is about the evening itself: from the moment you say "time for bed" until your child falls asleep. It fits children of about two to six. A child who is already in bed and keeps getting up is a different moment.
 
 > Kidsit is an AI app for the hard moment. It is not therapy, not medical advice, and not a human parent guide.
 
@@ -70,9 +70,24 @@ A bedtime routine is a short, fixed order of calm steps, in the same order and a
 3. **Pajamas.** This is a good spot for the small choice: "The red pajamas or the blue ones?"
 4. **Brushing teeth.** You can make it a small game: "Who brushes first, you or me?"
 5. **One or two stories**, or a short talk about the day: "What was the best part of your day?"
-6. **The same goodnight line**, a hug and a kiss, and a dim light.
+6. **A moment of connection.** Eye contact, a hand on the heart or back, and one kind, specific word about the day.
+7. **The same goodnight line**, a hug and a kiss, and a dim light.
 
 > "Story, then a hug, then goodnight. I love you."
+
+### A moment of connection before goodnight
+
+Going to sleep is a goodbye: your child is leaving the day, the game and you, for a few hours. So before the dim light, take two minutes of closeness with no agenda: eye contact, a hand on the heart or back, and kind, specific words about the day. Not a general "good boy" or "good girl", but something real:
+
+> "I saw how you helped your sister today."
+
+> "I'm proud of you for trying again."
+
+Then a bridge to tomorrow:
+
+> "I love you even while you're asleep. I'll see you in the morning, and I'll hug you again."
+
+This connection doesn't make the evening longer. It's what makes the goodbye feel safe, so it can also shorten the pushback. The last words of the day are the ones that stay with your child into the night.
 
 ### How to make the routine work
 
@@ -165,6 +180,10 @@ Where to turn:
   {
     "q": "Why doesn't my child want to go to sleep?",
     "a": "There can be several reasons: finding it hard to say goodbye to the day and the family, a hard switch from play to sleep, being overtired or not tired enough, a change such as a new sibling or daycare, or discomfort. Usually it isn't defiance."
+  },
+  {
+    "q": "Why does a moment of connection before bed matter?",
+    "a": "Because going to sleep is a goodbye: your child is leaving the day and you for a few hours. Two minutes of closeness and kind, specific words about the day make that goodbye feel safe, so getting into bed is easier. The last words of the day stay with them into the night."
   },
   {
     "q": "Should I stay in the room until my child falls asleep?",
