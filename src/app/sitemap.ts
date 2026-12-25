@@ -13,6 +13,7 @@ const PAGES = [
   { path: "/accessibility", lastModified: "2026-10-19" },
   { path: "/about", lastModified: "2026-11-19" },
   { path: "/editorial-policy", lastModified: "2026-11-19" },
+  { path: "/developers", lastModified: "2026-12-08" },
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {

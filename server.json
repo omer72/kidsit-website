@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.omer72/kidsit-ai",
+  "description": "Read-only Kidsit AI tools: blog search, pricing, app links, and contact info.",
+  "repository": {
+    "url": "https://github.com/omer72/kidsit-website",
+    "source": "github",
+    "id": "1293251139"
+  },
+  "version": "1.0.0",
+  "websiteUrl": "https://kidsit.ai",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://kidsit.ai/api/mcp"
+    }
+  ]
+}
